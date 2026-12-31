@@ -1,0 +1,4 @@
+DirectoryIndex index.php index.html
+<FilesMatch "^(config\.local\.php|seed\.php|bootstrap\.php|research-view\.php)$">
+  Require all denied
+</FilesMatch>

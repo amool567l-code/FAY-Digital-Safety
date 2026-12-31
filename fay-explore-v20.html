@@ -1,0 +1,746 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>فَيْء | اختيار المسارات V20</title><style>*{box-sizing:border-box}body{margin:0;background:#F7F2E8;font-family:Tahoma,Arial,sans-serif;color:#103F35}footer{position:relative;overflow:hidden;background:#103F35;color:#F7F2E8;padding:42px 24px 22px;text-align:center} .footer-pattern{position:absolute;left:0;top:0;width:500px;height:500px;pointer-events:none;opacity:.19;z-index:0}.brand,.columns,.social,.copyright{position:relative;z-index:1}@media(max-width:520px){.footer-pattern{width:300px;height:300px;opacity:.12}}.brand{display:flex;align-items:center;justify-content:center;gap:22px;margin:0 auto 38px}.brand svg{width:112px;height:auto;flex:none}.brand h1{margin:0 0 9px;font-size:32px}.brand p{margin:0;color:#D4AC59;font-size:20px;line-height:1.6}.columns{display:grid;grid-template-columns:repeat(3,1fr);gap:35px;max-width:800px;margin:auto;position:relative}.columns h2{color:#D4AC59;font-size:20px;margin:0 0 20px}.columns p{font-size:15px;margin:0 0 13px;line-height:1.5}.social{display:flex;justify-content:center;gap:28px;color:#D4AC59;margin:26px 0}.social svg{width:25px;height:25px}.copyright{border-top:1px solid #ffffff30;max-width:1050px;margin:auto;padding-top:20px;color:#B9DFC9;font-size:13px;line-height:1.7}@media(max-width:520px){footer{padding:30px 12px 18px}.brand{gap:10px}.brand svg{width:75px}.brand h1{font-size:24px}.brand p{font-size:15px}.columns{gap:8px}.columns h2{font-size:14px;min-height:34px;margin-bottom:10px}.columns p{font-size:12px}.social{gap:22px}}
+:root{--green:#103F35;--leaf:#21785C;--cream:#F7F2E8;--gold:#D4AC59;--mint:#B9DFC9}
+html{scroll-behavior:smooth}button,a{-webkit-tap-highlight-color:transparent}button{font:inherit;cursor:pointer}a{color:inherit}button:focus-visible,a:focus-visible{outline:3px solid #D4AC59;outline-offset:4px}[hidden]{display:none!important}
+.surface{background:linear-gradient(to bottom,#F7F2E8 0%,#F7F2E8 23%,#E9EDDE 48%,#BCD7C4 77%,#103F35 100%);padding:28px 24px 58px}
+.fay-header{max-width:1160px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:18px;padding:4px 0 22px;flex-wrap:wrap}
+.fh-logo{display:flex;align-items:center;gap:10px;font-size:clamp(17px,2vw,23px);font-weight:bold;white-space:nowrap;line-height:1.4}.fh-logo svg{width:65px;height:55px;flex-shrink:0}
+.fh-controls{display:flex;align-items:center;gap:8px;direction:ltr}.fh-controls button{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;flex-shrink:0;border:1px solid #21785C;background:#21785C;color:#F7F2E8;border-radius:50%;font-size:14px;font-weight:600;padding:0;cursor:pointer}.fh-controls button.lang{width:auto;padding:0 13px;font-size:13px;border-radius:22px}.fh-controls svg{width:20px;height:20px}.fh-controls button:hover,.fh-controls button[aria-pressed=true],.fh-controls button[aria-expanded=true]{background:#103F35;border-color:#D4AC59}
+.shell{max-width:1160px;margin:auto}.back{display:inline-flex;align-items:center;gap:7px;text-decoration:none;font-weight:bold;font-size:14px;margin:0 0 20px;padding:10px 0}
+.support-hero{position:relative;overflow:hidden;isolation:isolate;display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:30px;background:linear-gradient(125deg,#103F35,#21785C);color:#F7F2E8;border-radius:24px;padding:38px 54px;text-align:start;min-height:320px}
+.hero-pattern{position:absolute;z-index:-1;fill:#B9DFC9;opacity:.08;width:340px;pointer-events:none}.hero-pattern.left{left:0;top:0}.hero-pattern.right{right:0;bottom:0;transform:rotate(180deg)}
+.path-label{color:#E7C77B;font-weight:bold;font-size:15px;display:flex;align-items:center;gap:10px}.path-label svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+.support-hero h1{font-size:clamp(31px,4.4vw,49px);line-height:1.5;margin:9px 0 12px}.support-hero p{max-width:570px;font-size:17px;line-height:1.95;margin:0 0 21px;color:#F7F2E8}
+.hero-art{position:relative;height:280px;display:grid;place-items:end center}.hero-art .robot{width:164px;height:215px;max-width:62%;height:auto;z-index:1}.hero-umbrella{position:absolute;top:0;left:50%;transform:translateX(-50%);width:min(90%,270px);height:auto}.hero-art .robot{animation:robotIn .7s ease both}@keyframes robotIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.listen{display:inline-flex;align-items:center;gap:9px;border:1px solid #B9DFC9;background:#F7F2E815;color:#F7F2E8;padding:10px 17px;border-radius:999px;font-size:14px}.listen svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.8}.listen:hover{background:#F7F2E829}.audio-msg{font-size:13px!important;color:#F7F2E8!important;margin-top:10px!important}
+main{padding:44px 0 0;text-align:center;position:relative}.section-title{font-size:clamp(26px,3.5vw,36px);margin:0 0 12px}.intro{font-size:17px;line-height:1.8;margin:0 0 26px;color:#315B4D}
+.choices{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;max-width:960px;margin:auto}
+.choice{display:flex;flex-direction:column;align-items:center;justify-content:center;position:relative;background:#fffdf7;border:1px solid #B9DFC9;color:#103F35;border-radius:22px;padding:29px 18px 23px;min-height:224px;box-shadow:0 10px 26px #103f3509;transition:transform .2s,border-color .2s,background .2s}
+.choice>svg{width:70px;height:70px;stroke:#21785C;fill:none;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;overflow:visible;transition:transform .25s}.choice strong{display:block;font-size:21px;margin:16px 0 8px}.choice span{display:block;font-size:14px;line-height:1.85;color:#41665c}.choice:hover{transform:translateY(-4px);border-color:#21785C}.choice:hover>svg{transform:translateY(-3px)}.choice[aria-pressed=true]{border:2px solid #21785C;background:#E4EFE8;box-shadow:0 0 0 3px #21785C17}
+.guidance{max-width:960px;margin:25px auto 0;text-align:start;background:#fffdf7;border:1px solid #B9DFC9;border-radius:22px;padding:24px 28px;box-shadow:0 12px 28px #103f3510;animation:reveal .35s ease both}.guidance h3{margin:0 0 11px;font-size:24px}.guidance p,.guidance li{font-size:16px;line-height:1.9}.guidance ul{padding-inline-start:25px;margin:10px 0 20px}.guidance .primary{display:inline-flex;background:#21785C;color:#F7F2E8;border:0;border-radius:10px;padding:12px 19px;font-weight:bold}.guidance .secondary{display:inline-flex;border:1px solid #B9DFC9;background:transparent;border-radius:10px;padding:11px 18px;color:#103F35;margin-inline-start:6px}.guidance .tip{margin-top:12px;padding:14px;border-radius:10px;background:#E4EFE8}
+@keyframes reveal{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.safe-note{background:#F7F2E8;border:1px solid #B9DFC9;border-radius:15px;margin:30px auto 5px;max-width:960px;display:flex;align-items:center;gap:15px;padding:17px 22px;text-align:start;line-height:1.8;font-size:14px}.safe-note svg{flex:none;width:29px;height:29px;fill:none;stroke:#21785C;stroke-width:2}
+#accessPanel{background:#fffdf7;border:1px solid #B9DFC9;border-radius:16px;padding:14px;margin:0 auto 16px;text-align:center;max-width:1160px}#accessPanel button{border:1px solid #21785C;border-radius:9px;background:#F7F2E8;color:#103F35;padding:9px 13px;margin:3px}#accessPanel button[aria-pressed=true]{background:#103F35;color:#F7F2E8}
+.reduce-motion *{animation:none!important;transition:none!important;scroll-behavior:auto!important}.large-text .choice span,.large-text .support-hero p,.large-text .guidance p,.large-text .guidance li,.large-text .safe-note{font-size:1.2em}.high-contrast .surface{background:#fff}.high-contrast .choice{border-color:#103F35;background:#fff}
+@media(max-width:720px){.surface{padding:16px 14px 42px}.fay-header{padding:0 0 16px;gap:12px}.fh-logo svg{width:48px;height:42px}.fh-controls button{width:36px;height:36px}.fh-controls{gap:5px}.fh-controls button.lang{padding:0 8px;font-size:12px}.support-hero{grid-template-columns:1fr;gap:15px;text-align:center;padding:25px 20px 16px;min-height:0}.path-label{justify-content:center}.support-hero p{margin:0 auto 17px;font-size:16px}.hero-art{height:220px}.hero-art .robot{width:135px}.hero-umbrella{width:210px}.choices{grid-template-columns:1fr;gap:14px}.choice{min-height:190px}.choice>svg{width:62px;height:62px}main{padding-top:32px}.guidance{padding:20px}.safe-note{padding:14px}.back{margin-bottom:10px}}
+@media(max-width:420px){.fay-header{justify-content:center;gap:9px}.fh-logo{flex-basis:100%;justify-content:center}.fh-controls{justify-content:center}.choice strong{font-size:19px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* Page after home, same approved identity. */
+.surface{padding-bottom:64px}
+.support-hero{grid-template-columns:1.1fr .9fr;min-height:330px}
+.support-hero h1{font-size:clamp(36px,4.7vw,54px)}
+.mode-panel{max-width:960px;margin:0 auto;text-align:center;padding:40px 0 0}
+.mode-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;max-width:680px;margin:auto}
+.mode-card{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:12px;background:#fffdf7;border:1px solid #B9DFC9;color:#103F35;border-radius:20px;padding:25px 16px;min-height:185px;box-shadow:0 9px 25px #103f3509;transition:transform .2s,border-color .2s}
+.mode-card .mode-icon{display:grid;place-items:center;width:65px;height:65px;border-radius:50%;background:#E4EFE8;color:#21785C}.mode-icon svg{width:34px;height:34px;stroke:currentColor;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.mode-card strong{font-size:23px}.mode-card .mode-desc{font-size:14px;line-height:1.7;color:#41665c}.mode-card:hover{border-color:#21785C;transform:translateY(-3px)}.mode-card[aria-pressed=true]{border:2px solid #21785C;background:#E4EFE8;box-shadow:0 0 0 3px #21785c19}
+.route-panel{max-width:1040px;margin:48px auto 0;text-align:center;animation:reveal .5s ease both}
+.route-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.route-card{position:relative;border:1px solid #B9DFC9;border-radius:22px;background:#fffdf7;color:#103F35;min-height:217px;padding:25px 20px 22px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:9px;box-shadow:0 8px 25px #103f350d;cursor:pointer;text-decoration:none;text-align:center;transition:transform .2s,border-color .2s}
+.route-card>svg{width:70px;height:70px;stroke:#21785C;fill:none;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;overflow:visible;transition:transform .22s}
+.route-card strong{font-size:21px}.route-card>span:not(.route-arrow){font-size:14px;color:#41665c;line-height:1.8}.route-card:hover{transform:translateY(-4px);border-color:#21785C}.route-card:hover>svg{transform:translateY(-4px)}.route-arrow{color:#21785C;font-size:20px;line-height:1.2}
+.route-note{margin:18px auto 0;background:#F7F2E8;border:1px solid #B9DFC9;color:#103F35;border-radius:12px;max-width:700px;padding:12px 18px;font-size:14px;line-height:1.8}
+#changeMode{margin-top:16px;padding:10px 16px;border-radius:10px;border:1px solid #21785C;background:#F7F2E8;color:#103F35;font-weight:bold}
+@media(max-width:720px){.support-hero{grid-template-columns:1fr;min-height:0}.support-hero h1{font-size:34px}.mode-panel{padding-top:30px}.mode-grid{gap:12px}.mode-card{min-height:164px;padding:19px 8px}.mode-card strong{font-size:19px}.mode-card .mode-desc{font-size:12px}.route-panel{margin-top:32px}.route-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.route-card{min-height:192px;padding:20px 12px}.route-card strong{font-size:18px}.route-card>svg{width:58px;height:58px}}
+@media(max-width:360px){.route-grid{grid-template-columns:1fr}.mode-card .mode-desc{font-size:11px}}
+
+/* V02: restore the approved gold accents and refine the communication icons. */
+.support-hero h1 em{color:#D4AC59;font-style:normal;white-space:nowrap}
+.support-hero .listen{background:#D4AC59;color:#103F35;border:1px solid #D4AC59;font-weight:bold;box-shadow:0 6px 18px #092c2430}
+.support-hero .listen:hover{background:#E7C77B;border-color:#E7C77B;color:#103F35}
+.support-hero .listen svg{stroke:#103F35}
+.mode-card{min-height:204px;padding:25px 16px 23px;gap:12px;border:1px solid #C9B984;background:#FFFDF7;box-shadow:0 10px 26px #103f3510}
+.mode-card .mode-icon{position:relative;width:91px;height:91px;display:grid;place-items:center;border-radius:50%;background:linear-gradient(145deg,#21785C,#103F35);color:#F7F2E8;border:1px solid #D4AC59;box-shadow:0 0 0 4px #D4AC5925,0 7px 16px #103F3527;transition:transform .25s}
+.mode-card .mode-icon svg{width:56px;height:56px;stroke:#F7F2E8;stroke-width:2.5;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.mode-card .mode-icon .icon-detail{stroke:#D4AC59;stroke-width:2.3}
+.mode-card:hover{border-color:#B58B3C;box-shadow:0 12px 28px #103f351c}
+.mode-card:hover .mode-icon{transform:translateY(-3px) scale(1.04)}
+.mode-card[aria-pressed=true]{border:2px solid #B58B3C;background:#F4F7ED;box-shadow:0 0 0 3px #D4AC5930}
+.mode-card[aria-pressed=true] .mode-icon{box-shadow:0 0 0 4px #D4AC5955,0 7px 16px #103F3527}
+.mode-card strong{color:#103F35}
+.route-card{border-color:#C9B984}
+.route-card>svg{width:76px;height:76px}
+.route-arrow{color:#8D6928}
+@media(max-width:720px){.mode-card{min-height:184px;padding:20px 8px}.mode-card .mode-icon{width:76px;height:76px}.mode-card .mode-icon svg{width:46px;height:46px}.route-card>svg{width:64px;height:64px}}
+@media(prefers-reduced-motion:reduce){.mode-card .mode-icon{transition:none}}
+
+/* V03: two freestanding communication choices, short labels and gentle motion. */
+.mode-grid{max-width:570px;gap:clamp(24px,6vw,84px);align-items:start}
+.mode-card{padding:10px 0 0;gap:20px;min-height:0;border:0;background:transparent;box-shadow:none;border-radius:16px;overflow:visible}
+.mode-card:hover,.mode-card[aria-pressed=true]{border:0;background:transparent;box-shadow:none;transform:none}
+.mode-card .mode-icon{width:106px;height:106px;box-shadow:0 0 0 5px #D4AC5929,0 10px 24px #103F352d;animation:modeFloat 3.1s ease-in-out infinite;will-change:transform}
+.mode-card[data-mode=text] .mode-icon{animation-delay:-1.55s}
+.mode-card .mode-icon svg{width:63px;height:63px}
+.mode-card strong{display:block;min-width:155px;color:#F7F2E8;background:#21785C;border:1px solid #D4AC59;border-radius:10px;padding:11px 23px;font-size:20px;line-height:1.4;box-shadow:0 7px 15px #103F3519;transition:background .2s,color .2s}
+.mode-card:hover strong,.mode-card:focus-visible strong,.mode-card[aria-pressed=true] strong{background:#D4AC59;color:#103F35;border-color:#D4AC59}
+.mode-card:hover .mode-icon,.mode-card:focus-visible .mode-icon{animation-play-state:paused}
+.mode-card:focus-visible{outline-offset:9px}
+@keyframes modeFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+.support-hero .listen{font-size:13px;padding:8px 14px;border-radius:999px}
+#audioMsg{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media(max-width:720px){.mode-grid{gap:20px}.mode-card{min-height:0;gap:15px;padding:9px 0 0}.mode-card .mode-icon{width:88px;height:88px}.mode-card .mode-icon svg{width:54px;height:54px}.mode-card strong{min-width:115px;max-width:100%;font-size:18px;padding:10px 15px}}
+@media(max-width:360px){.mode-grid{gap:12px}.mode-card strong{min-width:102px}}
+
+/* V04: header-level audio fallback; a calmer, more compact interaction area. */
+.surface{background:linear-gradient(to bottom,#F7F2E8 0%,#F7F2E8 38%,#E4EFE8 68%,#B9DFC9 84%,#103F35 100%);padding-bottom:clamp(76px,8vw,115px)}
+#audioNotice{max-width:1160px;margin:0 auto 12px;display:flex;justify-content:flex-end}
+#audioNotice .listen{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border:1px solid #B9DFC9;border-radius:999px;background:#fffdf7;color:#103F35;font:bold 12px/1.5 Tahoma,Arial,sans-serif;box-shadow:0 3px 10px #103F3509;cursor:pointer}
+#audioNotice .listen:hover{background:#E4EFE8;border-color:#21785C}
+#audioNotice svg{color:#21785C;width:18px;height:18px;stroke:currentColor;flex:none}
+.support-hero .welcome-caption{background:#103F3555;border-inline-start:3px solid #D4AC59;border-radius:7px;padding:9px 13px;color:#F7F2E8;font-size:14px;line-height:1.8}
+.mode-panel{max-width:730px;padding:44px 0 0}
+.mode-panel .intro{margin-bottom:31px}
+.mode-grid{max-width:460px;gap:clamp(28px,7vw,70px)}
+.mode-card{gap:16px;padding:8px 0 0;border-radius:16px}
+.mode-card .mode-icon{width:100px;height:100px;background:linear-gradient(145deg,#21785C,#103F35);border:1.5px solid #D4AC59;box-shadow:0 0 0 6px #D4AC5924,0 12px 25px #103F3524;animation:gentleIcon 4.2s ease-in-out infinite}
+.mode-card[data-mode=text] .mode-icon{animation-delay:-2.1s}
+.mode-card .mode-icon svg{width:61px;height:61px}
+.mode-card .mode-icon .icon-detail{animation:goldSignal 2.6s ease-in-out infinite}
+.mode-card[data-mode=text] .icon-detail{animation-delay:-1.3s}
+.mode-card strong{position:relative;min-width:142px;background:#fffdf7;color:#103F35;border:1px solid #B58B3C;padding:10px 23px;border-radius:13px;box-shadow:0 6px 15px #103F3510;font-size:19px}
+.mode-card strong::after{content:"";display:inline-block;width:7px;height:7px;border-top:1.8px solid currentColor;border-inline-end:1.8px solid currentColor;transform:rotate(225deg);margin-inline-start:10px;vertical-align:3px}
+html[lang=en] .mode-card strong::after{transform:rotate(45deg)}
+.mode-card:hover strong,.mode-card:focus-visible strong,.mode-card[aria-pressed=true] strong{background:#21785C;color:#F7F2E8;border-color:#D4AC59}
+.mode-card[aria-pressed=true] .mode-icon{box-shadow:0 0 0 6px #D4AC5955,0 12px 25px #103F3524}
+@keyframes gentleIcon{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+@keyframes goldSignal{0%,100%{opacity:.65}50%{opacity:1}}
+.route-panel{margin-top:46px}
+@media(max-width:720px){.surface{padding-bottom:70px}.mode-panel{padding-top:32px}.mode-panel .intro{margin-bottom:22px}.mode-grid{gap:20px;max-width:360px}.mode-card{gap:14px}.mode-card .mode-icon{width:85px;height:85px}.mode-card .mode-icon svg{width:52px;height:52px}.mode-card strong{min-width:112px;padding:9px 14px;font-size:17px}#audioNotice{justify-content:center}}
+@media(prefers-reduced-motion:reduce){.mode-card .mode-icon,.mode-card .icon-detail{animation:none!important}}
+
+/* V05: progressive inline communication, without a separate recording page. */
+.mode-grid{max-width:780px;gap:24px;align-items:start}
+.mode-column{display:flex;flex-direction:column;align-items:center;min-width:0}
+.mode-card{width:100%;max-width:215px}
+.input-panel{width:100%;margin-top:23px;text-align:start;background:#FFFDF7;border:1px solid #D4AC5970;border-radius:18px;box-shadow:0 10px 24px #103F3510;padding:18px;animation:reveal .35s ease both}
+.input-panel h3{text-align:center;font-size:17px;margin:0 0 14px}
+.input-actions{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.input-action{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;padding:14px 8px;border:1px solid #B9DFC9;border-radius:12px;background:#F7F2E8;color:#103F35;font-weight:bold;font-size:14px;line-height:1.5;min-height:84px}
+.input-action svg{width:27px;height:27px;fill:none;stroke:#21785C;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.input-action:hover,.input-action:focus-visible{border-color:#D4AC59;background:#E4EFE8}
+.input-state{margin:14px 0 0;text-align:center;padding:13px 10px;background:#E4EFE8;color:#103F35;border-radius:12px;line-height:1.7;font-size:13px;overflow-wrap:anywhere}
+.demo-mic{display:grid;place-items:center;width:63px;height:63px;border-radius:50%;background:#21785C;color:#F7F2E8;border:2px solid #D4AC59;margin:auto;cursor:pointer}.demo-mic svg{width:30px;height:30px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}.demo-mic[aria-pressed=true]{background:#103F35;box-shadow:0 0 0 6px #D4AC593b}
+#recordLabel{font-weight:bold;margin:10px 0 4px}
+.record-wave{height:20px;display:flex;align-items:center;justify-content:center;gap:4px;margin-bottom:4px}.record-wave i{height:4px;width:3px;background:#A8792C;border-radius:3px}.record-wave.active i{animation:waveV05 .7s alternate infinite}.record-wave.active i:nth-child(2){animation-delay:-.25s}.record-wave.active i:nth-child(3){animation-delay:-.5s}.record-wave.active i:nth-child(4){animation-delay:-.15s}@keyframes waveV05{to{height:18px}}
+.example-group{margin-top:12px;text-align:center}.example-group p{font-size:13px;font-weight:bold;margin:0 0 7px}.example-group button{border:1px solid #B9DFC9;background:#fffdf7;color:#103F35;border-radius:999px;padding:7px 10px;margin:3px;font-size:12px;cursor:pointer}
+.text-entry{margin-top:14px;display:flex;flex-direction:column;gap:8px}.text-entry label{font-size:15px;font-weight:bold}.text-entry textarea{min-width:0;width:100%;resize:vertical;border:1px solid #B9DFC9;border-radius:11px;padding:10px 12px;font:inherit;font-size:15px;line-height:1.8;background:#fff;color:#103F35}.text-entry small,.input-state small{font-size:12px;color:#41665c;line-height:1.7}
+.submit-request{padding:11px 10px;background:#21785C;color:#F7F2E8;border:1px solid #21785C;border-radius:10px;font-size:14px;font-weight:bold}
+.result-panel{max-width:700px;margin:30px auto 0;background:#fffdf7;border:1px solid #D4AC59;border-radius:21px;padding:23px 20px;text-align:center;animation:reveal .35s ease both;box-shadow:0 10px 25px #103F3510}
+.result-mark{display:grid;place-items:center;margin:0 auto 8px;background:#21785C;width:46px;height:46px;border-radius:50%;border:1px solid #D4AC59}.result-mark svg{width:25px;height:25px;fill:none;stroke:#F7F2E8;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.result-kicker{font-size:13px;color:#41665c;margin:7px 0}.result-panel h2{font-size:27px;margin:8px 0}.result-panel p{line-height:1.8}.result-link,.manual-btn,.plain-btn{display:inline-flex;justify-content:center;align-items:center;padding:11px 17px;border-radius:11px;border:1px solid #B9DFC9;color:#103F35;font-weight:bold;background:#F7F2E8;font-size:14px;text-decoration:none;cursor:pointer}
+.result-link{background:#21785C;color:#F7F2E8;border-color:#21785C;margin:8px}.result-pending{font-size:13px;color:#41665c}.plain-btn{margin:8px}.manual-area{text-align:center;margin:25px auto 0}.manual-btn{background:#fffdf7;border-color:#B58B3C}
+@media(max-width:720px){.mode-grid{max-width:480px;gap:18px}.mode-grid.has-selection{grid-template-columns:1fr}.mode-grid.has-selection .mode-column.is-active{order:-1}.mode-grid.has-selection .mode-column:not(.is-active) .mode-icon{width:58px;height:58px}.mode-grid.has-selection .mode-column:not(.is-active) .mode-icon svg{width:37px;height:37px}.input-panel{max-width:380px}.mode-panel{max-width:100%}}
+
+/* V06: one shared, symmetrical input workspace with distinct recording/review states. */
+.mode-panel{max-width:840px;padding-top:42px}
+.mode-grid,.mode-grid.has-selection{grid-template-columns:repeat(2,minmax(0,1fr));max-width:460px;gap:clamp(25px,7vw,68px);align-items:center;margin:auto}
+.mode-card{width:100%;max-width:none;justify-self:center;padding:9px 0 0}
+.mode-card .mode-icon{width:96px;height:96px}
+.mode-card[aria-pressed=true] .mode-icon{box-shadow:0 0 0 6px #D4AC5940,0 12px 25px #103F3524}
+.input-panel{max-width:720px;width:100%;margin:30px auto 0;padding:30px;box-shadow:0 14px 32px #103F3512;border:1px solid #B9DFC9;border-radius:22px;background:#FFFDF7;text-align:center}
+.input-panel h3{font-size:23px;line-height:1.55;margin:0 0 24px;color:#103F35}
+.input-actions{max-width:560px;margin:auto;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.input-action{flex-direction:row;gap:12px;justify-content:center;padding:16px 12px;min-height:65px;background:#F7F2E8;border:1px solid #B9DFC9;border-radius:12px;font-size:16px}
+.input-action[aria-pressed=true]{background:#21785C;border-color:#D4AC59;color:#F7F2E8}
+.input-action[aria-pressed=true] svg{stroke:#F7F2E8}
+.recording-stage{max-width:560px;margin:22px auto 0;padding:24px 15px;background:#F2F6F0;border:1px solid #DCE9DF;border-radius:16px;display:flex;flex-direction:column;align-items:center;gap:4px}
+.demo-mic{width:80px;height:80px;background:#21785C;box-shadow:0 0 0 5px #D4AC5927;transition:transform .2s,background .2s;color:#F7F2E8}
+.demo-mic svg{width:35px;height:35px}.demo-mic .stop-icon{display:none}
+.demo-mic[aria-pressed=true]{background:#103F35;box-shadow:0 0 0 8px #D4AC5940}
+.demo-mic[aria-pressed=true]>svg:first-child{display:none}.demo-mic[aria-pressed=true] .stop-icon{display:block}
+.demo-mic:hover{transform:scale(1.04)}
+#recordLabel{font-size:16px;margin:12px 0 2px}
+.record-wave{height:27px;gap:5px;margin:3px 0}.record-wave i{width:4px;color:#D4AC59}
+#recordTimer{font-size:17px;line-height:1.8;font-variant-numeric:tabular-nums;font-weight:bold;color:#103F35;letter-spacing:1px}
+.recording-stage small{display:block;max-width:450px;font-size:12px;margin-top:9px;line-height:1.7;color:#41665c}
+.feedback{max-width:560px;margin:18px auto 0;background:#F2F6F0;line-height:1.7;padding:12px 14px}
+.review-stage{max-width:560px;margin:24px auto 0;border-top:1px solid #DCE9DF;padding:20px 0 0;text-align:start;animation:reveal .3s ease both}
+.review-head{display:flex;gap:12px;align-items:center;margin:0 0 15px}
+.review-symbol{width:47px;height:47px;flex:none;background:#E4EFE8;border:1px solid #D4AC59;color:#21785C;border-radius:50%;display:grid;place-items:center}.review-symbol svg{width:25px;height:25px;stroke:currentColor;fill:none;stroke-width:1.8}
+.review-stage h4{font-size:18px;margin:0 0 4px;color:#103F35}.review-stage p{font-size:13px;margin:0;color:#41665c;line-height:1.7}
+.review-stage audio{width:100%;height:52px;display:block;margin:10px 0 18px}
+.review-actions{display:grid;grid-template-columns:1fr 1.25fr 1.65fr;gap:8px}
+.review-actions button{display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:11px 9px;min-height:45px;font:600 13px/1.5 Tahoma,Arial,sans-serif;border-radius:10px;cursor:pointer}
+.secondary-review{background:#FFFDF7;color:#103F35;border:1px solid #B9DFC9}.secondary-review svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}.secondary-review:hover{background:#E4EFE8}
+.primary-review{background:#21785C;color:#F7F2E8;border:1px solid #D4AC59}.primary-review:hover{background:#103F35}
+.review-stage>small{display:block;color:#41665c;font-size:12px;line-height:1.7;margin-top:10px;text-align:center}
+.example-group{max-width:560px;margin:18px auto 0;padding:15px 10px;border-radius:12px;background:#F2F6F0}
+.text-entry{max-width:560px;margin:22px auto 0;text-align:start}.text-entry textarea{min-height:115px;font-size:16px;padding:13px 14px;background:#F8FAF7}.text-entry-footer{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}.text-entry-footer small{flex:1;min-width:160px}.submit-request{padding:12px 17px;flex-shrink:0}
+@media(max-width:720px){.mode-panel{padding-top:32px}.input-panel{margin-top:25px;padding:21px 14px;border-radius:18px}.input-panel h3{font-size:20px;margin-bottom:18px}.input-actions{gap:10px}.input-action{font-size:13px;gap:6px;padding:13px 8px;min-height:59px}.input-action svg{width:23px;height:23px}.mode-card .mode-icon{width:83px;height:83px}.review-actions{grid-template-columns:1fr 1fr}.primary-review{grid-column:1/-1}.text-entry-footer .submit-request{width:100%}.text-entry-footer small{text-align:center}}
+
+/* V07: integrated communication rows */
+.mode-panel{max-width:840px;padding-top:30px}
+.mode-panel .intro{margin-bottom:24px}
+.mode-grid,.mode-grid.has-selection{max-width:800px;gap:14px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.mode-grid .mode-card,.mode-grid .mode-card:hover,.mode-grid .mode-card[aria-pressed=true]{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;justify-content:stretch;text-align:start;gap:15px;padding:16px 19px;margin:0;min-height:108px;max-width:none;background:#F7F4E9;border:1px solid #96B5A4;border-radius:18px;box-shadow:0 5px 15px #103F350e;transform:none;transition:background .25s,border-color .25s,box-shadow .25s}
+.mode-grid .mode-card:hover,.mode-grid .mode-card:focus-visible{border-color:#B58B3C;box-shadow:0 8px 18px #103F3520;background:#FFFDF7}
+.mode-grid .mode-card[aria-pressed=true]{background:#F9F7EF;border-color:#B58B3C;box-shadow:0 0 0 2px #D4AC5955}
+.mode-grid .mode-card .mode-icon{width:70px;height:70px;box-shadow:none;animation:none}
+.mode-grid .mode-card .mode-icon svg{width:43px;height:43px}
+.mode-copy{display:flex;flex-direction:column;gap:4px;min-width:0;align-items:flex-start}
+.mode-grid .mode-card strong,.mode-grid .mode-card:hover strong,.mode-grid .mode-card:focus-visible strong,.mode-grid .mode-card[aria-pressed=true] strong{background:none;color:#103F35;border:0;box-shadow:none;min-width:0;padding:0;font-size:22px;line-height:1.5;border-radius:0;text-align:start}
+.mode-grid .mode-card strong::after{content:none}
+.mode-hint{font-size:13px;line-height:1.75;color:#315B4D}
+.mode-chevron{width:9px;height:9px;border-bottom:2px solid #21785C;border-inline-end:2px solid #21785C;transform:rotate(45deg);margin-inline-end:4px;transition:transform .25s}
+.mode-card[aria-pressed=true] .mode-chevron{transform:rotate(225deg)}
+.manual-area{margin:22px auto 0}
+.manual-btn{background:#F7F2E8!important;border:0!important;padding:10px 15px;text-decoration:underline;text-underline-offset:5px;color:#103F35;min-height:44px;box-shadow:none}
+.manual-btn:hover{color:#21785C}
+@media(max-width:720px){
+ .mode-panel{padding-top:20px}.mode-grid,.mode-grid.has-selection{max-width:470px;grid-template-columns:1fr;gap:12px}
+ .mode-grid .mode-card,.mode-grid .mode-card:hover,.mode-grid .mode-card[aria-pressed=true]{min-height:88px;padding:12px 15px;gap:12px;border-radius:15px}
+ .mode-grid .mode-card .mode-icon{width:58px;height:58px}
+ .mode-grid .mode-card .mode-icon svg{width:36px;height:36px}
+ .mode-grid .mode-card strong,.mode-grid .mode-card:hover strong,.mode-grid .mode-card:focus-visible strong,.mode-grid .mode-card[aria-pressed=true] strong{font-size:19px}
+ .mode-hint{font-size:13px}
+}
+
+/* V08: continuous footer transition and tonally matched communication surfaces */
+.surface{background:linear-gradient(to bottom,#F7F2E8 0%,#F7F2E8 38%,#E4EFE8 64%,#B9DFC9 78%,#6A9E87 87%,#103F35 97%,#103F35 100%)}
+footer{background:#103F35;border:0;margin:0}
+.footer-pattern{mask-image:linear-gradient(to bottom,transparent 0%,rgba(0,0,0,.25) 13%,#000 42%,#000 78%,transparent 100%);-webkit-mask-image:linear-gradient(to bottom,transparent 0%,rgba(0,0,0,.25) 13%,#000 42%,#000 78%,transparent 100%)}
+.mode-grid .mode-card{background:#D9E9DF;border-color:#9BBBA8;box-shadow:0 5px 15px #103F350c}
+.mode-grid .mode-card:hover,.mode-grid .mode-card:focus-visible{background:#E1EEE5;border-color:#B58B3C}
+.mode-grid .mode-card[aria-pressed=true]{background:#C8E3D2;border-color:#B58B3C;box-shadow:0 0 0 2px #D4AC5955}
+.manual-btn{background:#D9E9DF!important;color:#103F35;text-decoration:none;border:1px solid #B9DFC9!important}
+.manual-btn:hover{color:#103F35;background:#E1EEE5!important}
+.high-contrast .surface{background:#fff}
+.high-contrast .mode-grid .mode-card,.high-contrast .manual-btn{background:#fff!important;border:2px solid #103F35!important}
+
+/* V09: voice activity, subtle replayable reveal, and consistent icon motion */
+#soundBtn{position:relative;overflow:hidden}
+#soundBtn .sound-wave{display:none;width:23px;height:23px;overflow:visible}
+#soundBtn .sound-wave path{stroke:#F7F2E8;stroke-width:1.8;stroke-linecap:round;fill:none;transform-box:fill-box;transform-origin:center}
+#soundBtn .sound-wave path:nth-child(2n){stroke:#D4AC59}
+html.is-speaking #soundBtn>svg:not(.sound-wave):not(.sound-progress){display:none}
+html.is-speaking #soundBtn .sound-wave{display:block}
+html.is-speaking #soundBtn .sound-wave path{animation:fayWave .65s ease-in-out infinite alternate}
+html.is-speaking #soundBtn .sound-wave path:nth-child(2){animation-delay:-.3s}
+html.is-speaking #soundBtn .sound-wave path:nth-child(3){animation-delay:-.5s}
+html.is-speaking #soundBtn .sound-wave path:nth-child(4){animation-delay:-.15s}
+html.is-speaking #soundBtn .sound-wave path:nth-child(5){animation-delay:-.4s}
+html.is-speaking #soundBtn{border-color:#D4AC59;box-shadow:0 0 0 3px #D4AC5936}
+@keyframes fayWave{0%{transform:scaleY(.35)}100%{transform:scaleY(1.35)}}
+.robot .talk-mouth{display:none}
+html.is-speaking .robot .mouth{display:none}
+html.is-speaking .robot .talk-mouth{display:block;transform-box:fill-box;transform-origin:center;animation:fayTalk .42s ease-in-out infinite}
+@keyframes fayTalk{0%,100%{transform:scale(1,.3)}25%{transform:scale(.85,1)}55%{transform:scale(1.2,.6)}75%{transform:scale(.93,.85)}}
+.mode-grid .mode-card .mode-icon{animation:fayIcon 3.8s ease-in-out infinite}
+.mode-grid .mode-card[data-mode=text] .mode-icon{animation-delay:-1.9s}
+.mode-grid .mode-card .icon-detail{animation:goldSignal 2.6s ease-in-out infinite}
+.fh-controls button:not(#soundBtn) svg{animation:fayIconSmall 4.2s ease-in-out infinite}
+.route-card>svg,.input-action>svg{animation:fayIcon 4.2s ease-in-out infinite}
+.route-card:nth-child(even)>svg,.input-action:nth-child(even)>svg{animation-delay:-2.1s}
+@keyframes fayIcon{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
+@keyframes fayIconSmall{0%,100%{transform:translateY(0)}50%{transform:translateY(-1.5px)}}
+[data-fay-reveal]{transition:opacity .55s ease,translate .55s cubic-bezier(.2,.7,.25,1)}
+[data-fay-reveal].fay-away:not(:focus-within){opacity:0;translate:0 var(--fay-enter-offset,16px)}
+.reduce-motion [data-fay-reveal],.reduce-motion [data-fay-reveal].fay-away{opacity:1!important;translate:none!important;transition:none!important}
+@media(prefers-reduced-motion:reduce){[data-fay-reveal],[data-fay-reveal].fay-away{opacity:1!important;translate:none!important;transition:none!important}.mode-grid .mode-card .mode-icon,.mode-grid .mode-card .icon-detail,.fh-controls svg,.route-card>svg,.input-action>svg,.robot .talk-mouth,#soundBtn .sound-wave path{animation:none!important}}
+#audioNotice{align-items:center;flex-wrap:wrap;gap:8px}#audioNotice .audio-msg{color:#103F35!important;margin:0!important;line-height:1.5;text-align:center}
+/* V11 | Branded processing transition */
+#processingDialog{width:min(90vw,390px);max-width:calc(100vw - 32px);margin:auto;border:1px solid #C9A052;border-radius:26px;padding:32px 22px 26px;background:linear-gradient(145deg,#F7F2E8,#DCECE2);color:#103F35;text-align:center;box-shadow:0 20px 70px #103F354f;overflow:hidden}
+#processingDialog::backdrop{background:#103F3566;backdrop-filter:blur(5px);-webkit-backdrop-filter:blur(5px)}
+#processingDialog[open]{animation:fayProcessingEnter .24s ease-out both}
+#processingDialog.fay-fallback{display:block;position:fixed;inset:0;z-index:9999}
+#processingDialog h2{font-size:clamp(20px,5vw,25px);margin:8px 0 9px;line-height:1.5}
+#processingDialog p{font-size:15px;line-height:1.8;color:#315B4D;margin:0 0 8px}
+.processing-emblem{position:relative;width:152px;height:124px;margin:0 auto 10px;display:grid;place-items:center}
+.processing-emblem svg{width:138px;height:auto;overflow:visible;position:relative;z-index:1}
+.processing-halo{position:absolute;inset:4px 14px;border:1px solid #D4AC5977;border-radius:50%;box-shadow:0 0 26px #D4AC5940;opacity:.8;animation:fayHalo .9s ease both}
+.processing-piece{transform-box:fill-box;transform-origin:center;animation:fayAssemble .5s cubic-bezier(.18,.75,.32,1) both}
+.processing-tree{--piece-x:0px;--piece-y:-12px;animation-delay:0s}
+.processing-trunk{--piece-x:-10px;--piece-y:7px;animation-delay:.10s}
+.processing-child{--piece-x:12px;--piece-y:9px;animation-delay:.20s}
+.processing-shadow{--piece-x:0px;--piece-y:7px;animation-delay:.28s}
+.processing-line{display:flex;justify-content:center;gap:5px;margin:17px 0 0}
+.processing-line i{width:6px;height:6px;background:#21785C;border-radius:50%;animation:fayDot .65s ease-in-out infinite alternate}
+.processing-line i:nth-child(2){background:#B58B3C;animation-delay:.12s}
+.processing-line i:nth-child(3){animation-delay:.24s}
+@keyframes fayAssemble{from{opacity:0;transform:translate(var(--piece-x),var(--piece-y)) scale(.93)}to{opacity:1;transform:translate(0,0) scale(1)}}
+@keyframes fayProcessingEnter{from{opacity:0;transform:translateY(9px) scale(.97)}to{opacity:1;transform:none}}
+@keyframes fayHalo{from{opacity:0;transform:scale(.8)}to{opacity:.8;transform:scale(1)}}
+@keyframes fayDot{from{opacity:.35;transform:translateY(1px)}to{opacity:1;transform:translateY(-2px)}}
+@media(prefers-reduced-motion:reduce){#processingDialog,#processingDialog *{animation:none!important;transition:none!important}}
+.reduce-motion #processingDialog,.reduce-motion #processingDialog *{animation:none!important;transition:none!important}
+.high-contrast #processingDialog{background:#fff;border:2px solid #103F35}
+
+#processingOverlay[hidden]{display:none!important}
+#processingOverlay{position:fixed;inset:0;z-index:2147483000;display:grid;place-items:center;padding:16px;background:rgba(16,63,53,.48);backdrop-filter:blur(5px);-webkit-backdrop-filter:blur(5px);box-sizing:border-box}
+#processingOverlay #processingDialog{position:relative;inset:auto;width:min(100%,390px);max-width:100%;margin:0;display:block;box-sizing:border-box;outline:none}
+#processingOverlay:not([hidden]) #processingDialog{animation:fayProcessingEnter .28s ease-out both}
+#processingOverlay .processing-line i{animation-duration:.9s}
+#processingOverlay .processing-piece{animation-duration:.9s}
+#processingOverlay .processing-trunk{animation-delay:.2s}
+#processingOverlay .processing-child{animation-delay:.4s}
+#processingOverlay .processing-shadow{animation-delay:.6s}
+.reduce-motion #processingOverlay #processingDialog,.reduce-motion #processingOverlay .processing-piece,.reduce-motion #processingOverlay .processing-line i{animation:none!important}
+@media(prefers-reduced-motion:reduce){#processingOverlay #processingDialog,#processingOverlay .processing-piece,#processingOverlay .processing-line i{animation:none!important}}
+
+/* Actual media progress, not an estimated animation. */
+#soundBtn .sound-progress{display:block!important;position:absolute;inset:0;width:100%!important;height:100%!important;pointer-events:none;overflow:visible;opacity:0;transform:rotate(-90deg);animation:none!important}
+#soundBtn.is-audio-active .sound-progress{opacity:1}
+#soundBtn .sound-progress .ring-track{stroke:#F7F2E850;fill:none;stroke-width:2.4}
+#soundBtn .sound-progress .ring-value{stroke:#D4AC59;fill:none;stroke-width:2.8;stroke-linecap:round;stroke-dasharray:100;stroke-dashoffset:100}
+#soundBtn.is-audio-active{border-color:#D4AC59}
+</style></head><body>
+<div class="surface"><header class="fay-header"><div class="fh-logo"><svg viewbox="0 0 240 190"><ellipse class="shadow" cx="120" cy="176" fill="#b6d7c5" rx="99" ry="11"></ellipse><g class="tree" fill="#21785C"><path d="M8 91Q15 54 51 43Q62 10 108 19Q145 -3 171 28Q218 34 232 91Q120 62 8 91Z"></path><path d="M111 75Q97 127 64 165" fill="none" stroke="#21785C" stroke-linecap="round" stroke-width="16"></path></g><g class="child"><circle cx="148" cy="112" fill="#c9a052" r="15"></circle><path d="M118 170V158a30 30 0 0 1 60 0v12Z" fill="#21785C"></path></g></svg><span>فَيْء | <bdi>FAY’</bdi></span></div><div class="fh-controls"><button type="button" id="accessBtn" aria-label="إمكانية الوصول" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="4" r="2"/><path d="M4 8.5 12 10l8-1.5M12 10v5m0 0-4 6m4-6 4 6"/></svg></button><button type="button" id="soundBtn" aria-label="تشغيل الصوت" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 9h4l5-4v14l-5-4H3z M16 8q5 4 0 8 M19 5q8 7 0 14"/></svg><svg class="sound-wave" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6"/><path d="M8 6v12"/><path d="M12 4v16"/><path d="M16 7v10"/><path d="M20 9v6"/></svg><svg class="sound-progress" viewBox="0 0 44 44" aria-hidden="true"><circle class="ring-track" cx="22" cy="22" r="19.5"/><circle id="soundProgress" class="ring-value" cx="22" cy="22" r="19.5" pathLength="100"/></svg></button><button type="button" id="captionBtn" aria-label="النص الترحيبي" aria-pressed="false">CC</button><button class="lang" id="langBtn" type="button" aria-label="اللغة">EN | عربي</button></div></header><div id="audioNotice" hidden><button id="listenBtn" class="listen" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9h4l5-4v14l-5-4H3z M16 8q5 4 0 8 M19 5q8 7 0 14"/></svg><span data-key="listen">اضغط هنا للاستماع</span></button><p id="audioMsg" class="audio-msg" role="status" hidden></p></div><div id="accessPanel" hidden><strong data-key="access">إمكانية الوصول</strong><br><button id="motionBtn" type="button" aria-pressed="false" data-key="motion">تقليل الحركة</button><button id="textBtn" type="button" aria-pressed="false" data-key="large">تكبير النص</button><button id="contrastBtn" type="button" aria-pressed="false" data-key="contrast">تباين أعلى</button></div><div class="shell">
+<a class="back" id="backHome" href="fay-home-ui-v11.html"><span aria-hidden="true" id="backArrow">→</span><span data-key="back">العودة للرئيسية</span></a>
+<section class="support-hero" aria-labelledby="welcomeTitle"><svg class="hero-pattern left" viewBox="0 0 500 500" aria-hidden="true"><path d="M0 0H350A175 175 0 0 1 175 175H0Z M0 350H175A150 150 0 0 1 25 500H0Z M175 500V325A175 175 0 0 1 350 150V325A175 175 0 0 1 175 500Z"/></svg><svg class="hero-pattern right" viewBox="0 0 500 500" aria-hidden="true"><path d="M0 0H350A175 175 0 0 1 175 175H0Z M0 350H175A150 150 0 0 1 25 500H0Z M175 500V325A175 175 0 0 1 350 150V325A175 175 0 0 1 175 500Z"/></svg><div>
+<h1 id="welcomeTitle"><span data-key="welcomeTitle">أهلًا بك في عالم</span> <em data-key="welcomeBrand">فَيْء!</em></h1>
+<p data-key="welcome">يا هلا فيك في عالم فَيْء! أنا مساعدك الرقمي، وبشرح لك الخطوات وحدة وحدة. تقدر تتكلم أو تكتب اللي تحتاجه. اختر اللي يريحك، ويلا نبدأ!</p>
+
+</div><div class="hero-art" aria-hidden="true"><svg class="hero-umbrella" viewBox="0 0 300 100" aria-hidden="true"><path d="M12 88 Q25 10 150 10 Q275 10 288 88 Q253 65 219 88 Q184 65 150 88 Q116 65 81 88 Q47 65 12 88Z" fill="#B9DFC9"/><path d="M150 10 Q100 30 81 88 M150 10 Q200 30 219 88" fill="none" stroke="#21785C" stroke-opacity=".4" stroke-width="2"/><circle cx="150" cy="9" r="5" fill="#D4AC59"/></svg><svg class="robot" aria-hidden="true" viewBox="0 0 220 280"><defs><linearGradient id="shell" x2=".8" y2="1"><stop stop-color="#f4f8f4"></stop><stop offset="1" stop-color="#a9c3b6"></stop></linearGradient><linearGradient id="face" x2=".5" y2="1"><stop stop-color="#31564b"></stop><stop offset="1" stop-color="#142f29"></stop></linearGradient></defs><ellipse cx="110" cy="269" fill="#bfd2c4" rx="68" ry="9"></ellipse><path d="M79 218V252M141 218V252" stroke="#30554b" stroke-width="25"></path><rect fill="url(#shell)" height="19" rx="10" width="46" x="58" y="245"></rect><rect fill="url(#shell)" height="19" rx="10" width="46" x="118" y="245"></rect><path d="M55 145Q23 168 36 199" fill="none" stroke="#30554b" stroke-linecap="round" stroke-width="24"></path><path class="arm" d="M170 150Q207 132 198 92" fill="none" stroke="#30554b" stroke-linecap="round" stroke-width="24"></path><rect fill="url(#shell)" height="104" rx="45" stroke="#a6c1b3" width="118" x="51" y="128"></rect><rect fill="#30554b" height="48" rx="13" width="56" x="82" y="151"></rect><path d="M94 169Q110 153 126 169Q110 164 94 169" fill="#c4a46c"></path><circle cx="110" cy="178" fill="#c4a46c" r="5"></circle><path d="M110 26V10" stroke="#30554b" stroke-width="6"></path><circle cx="110" cy="9" fill="#c4a46c" r="8"></circle><rect fill="url(#shell)" height="119" rx="45" stroke="#a6c1b3" stroke-width="2" width="188" x="16" y="24"></rect><rect fill="url(#face)" height="86" rx="37" width="156" x="32" y="40"></rect><g class="eyes" fill="#c0efd4"><rect height="29" rx="8" width="16" x="61" y="61"></rect><rect height="29" rx="8" width="16" x="143" y="61"></rect></g><path class="mouth" d="M98 86Q110 111 122 86" fill="none" stroke="#c0efd4" stroke-linecap="round" stroke-width="7"></path><ellipse class="talk-mouth" cx="110" cy="91" rx="12" ry="8" fill="#c0efd4"/></svg></div></section>
+<main>
+<section class="mode-panel" id="modePanel" aria-labelledby="modeTitle"><h2 class="section-title" id="modeTitle" data-key="modeTitle">كيف تحب تتواصل؟</h2><p class="intro" data-key="modeIntro">اختر اللي يناسبك، وتقدر تغيّر اختيارك بأي وقت.</p><div class="mode-grid"><button class="mode-card" type="button" data-mode="voice" aria-pressed="false"><span class="mode-icon"><svg viewBox="0 0 64 64" aria-hidden="true"><rect class="icon-body" x="23" y="8" width="18" height="30" rx="9"/><path class="icon-detail" d="M28 18h8m-8 6h8"/><path class="icon-body" d="M17 28v3a15 15 0 0 0 30 0v-3M32 46v9m-9 0h18"/><path class="icon-detail" d="M10 20v11M54 20v11" opacity=".85"/></svg></span><span class="mode-copy"><strong data-key="voice">أتكلم</strong><span class="mode-hint" data-key="voiceHint">أسجّل صوتي أو أرفع تسجيلًا</span></span><span class="mode-chevron" aria-hidden="true"></span></button><button class="mode-card" type="button" data-mode="text" aria-pressed="false"><span class="mode-icon"><svg viewBox="0 0 64 64" aria-hidden="true"><rect class="icon-body" x="7" y="16" width="50" height="32" rx="7"/><path class="icon-body" d="M15 24h4m5 0h4m5 0h4m5 0h7M15 31h4m5 0h4m5 0h4m5 0h7M15 39h5m5 0h23"/><path class="icon-detail" d="M25 39h16"/><path class="icon-detail" d="m42 10 4-2m4 4 3-2"/></svg></span><span class="mode-copy"><strong data-key="text">أكتب</strong><span class="mode-hint" data-key="textHint">أكتب مباشرة أو أرفع ملفًا</span></span><span class="mode-chevron" aria-hidden="true"></span></button></div>
+<section class="input-panel" id="voicePanel" aria-labelledby="voiceHeading" hidden>
+<h3 id="voiceHeading" data-key="voiceHow">كيف تبي ترسل صوتك؟</h3>
+<div class="input-actions"><button type="button" id="recordChoice" class="input-action" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="2" width="6" height="13" rx="3"/><path d="M5 11v1a7 7 0 0 0 14 0v-1M12 19v3m-4 0h8"/></svg><span data-key="record">تسجيل مباشر</span></button><button type="button" id="audioUploadChoice" class="input-action" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V3m-5 5 5-5 5 5M4 16v4h16v-4"/></svg><span data-key="audioUpload">رفع تسجيل</span></button><input type="file" id="audioFile" accept="audio/*" hidden></div>
+<div id="recordState" class="input-state recording-stage" hidden>
+<button id="micDemo" class="demo-mic" aria-label="بدء التسجيل" aria-pressed="false" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="2" width="6" height="13" rx="3"/><path d="M5 11v1a7 7 0 0 0 14 0v-1M12 19v3m-4 0h8"/></svg><svg class="stop-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2" fill="currentColor" stroke="none"/></svg></button>
+<p id="recordLabel" role="status" data-key="recordStart">اضغط لبدء التسجيل</p>
+<div id="recordWave" class="record-wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+<output id="recordTimer" aria-label="مدة التسجيل">00:00</output>
+<small data-key="recordNotice">التسجيل حتى دقيقة واحدة، ويبقى داخل المعاينة دون إرسال.</small>
+</div>
+<p id="audioFileState" class="input-state feedback" hidden role="status"></p>
+<section class="review-stage" id="reviewStage" aria-labelledby="reviewHeading" hidden>
+<div class="review-head"><div class="review-symbol"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="2" width="6" height="13" rx="3"/><path d="M5 11v1a7 7 0 0 0 14 0v-1M12 19v3m-4 0h8"/></svg></div><div><h4 id="reviewHeading" data-key="reviewHeading">راجع تسجيلك</h4><p data-key="reviewDesc">اسمع التسجيل قبل الإرسال. تقدر تحذفه أو تسجّل من جديد.</p></div></div>
+<audio id="audioPreview" controls preload="metadata"></audio>
+<div class="review-actions"><button id="deleteAudio" class="secondary-review" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18m-12 0V3h6v3m-9 0 1 15h10l1-15M10 10v7m4-7v7"/></svg><span data-key="delete">حذف</span></button><button id="retryRecord" class="secondary-review" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="2" width="6" height="13" rx="3"/><path d="M5 11v1a7 7 0 0 0 14 0v-1M12 19v3m-4 0h8"/></svg><span data-key="retry">إعادة التسجيل</span></button><button id="sendVoice" class="primary-review" type="button" data-key="sendVoice">متابعة الطلب</button></div>
+<small data-key="sendNotice">في النسخة التجريبية، لن يتم إرسال التسجيل أو تفريغه آليًا.</small>
+</section>
+<div id="voiceExamples" class="example-group" hidden><p data-key="exampleTitle">جرّب توجيه المسار بمثال</p><button type="button" data-example="check" data-key="exampleCheck">أبغى أفحص رابط</button><button type="button" data-example="support" data-key="exampleSupport">أحد ضايقني</button><button type="button" data-example="play" data-key="examplePlay">أبغى أتعلم وألعب</button></div>
+</section><section class="input-panel" id="textPanel" aria-labelledby="textHeading" hidden><h3 id="textHeading" data-key="textHow">كيف تبي ترسل طلبك؟</h3><div class="input-actions"><button type="button" id="typingChoice" class="input-action" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5 4 4M4 20l4-1L20 7l-4-4L4 15Z M4 20h16"/></svg><span data-key="typing">كتابة مباشرة</span></button><button type="button" id="textUploadChoice" class="input-action" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V3m-5 5 5-5 5 5M4 16v4h16v-4"/></svg><span data-key="textUpload">رفع ملف</span></button><input id="textFile" type="file" accept=".txt,text/plain" hidden></div><div id="textEntry" class="text-entry" hidden><label for="requestText" data-key="textLabel">وش تحتاج؟</label><textarea id="requestText" rows="4" maxlength="800" placeholder="مثال: أبغى أفحص رابط"></textarea><div class="text-entry-footer"><small data-key="privateNotice">لا تكتب اسمك أو رقمك أو معلوماتك الشخصية.</small><button id="sendRequest" type="button" class="submit-request" data-key="send">ساعدني أختار المسار</button></div></div><p id="textFileState" class="input-state feedback" role="status" hidden></p></section></section>
+<section id="resultPanel" class="result-panel" aria-live="polite" hidden><div class="result-mark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12l5 5L20 6"/></svg></div><p class="result-kicker" data-key="resultKicker">المسار المقترح لطلبك</p><h2 id="resultTitle" tabindex="-1"></h2><p id="resultText"></p><a id="resultLink" class="result-link" href="fay-support-v09.html" hidden data-key="continue">انتقل إلى المساندة</a><p id="resultPending" class="result-pending" hidden data-key="routePending">الربط بهذا المسار يُفعّل بعد اعتماد صفحته.</p><button type="button" id="reportSupport" class="plain-btn" hidden>أحتاج مساندة الآن</button><button type="button" id="alternativeRoute" class="plain-btn" data-key="alternative">أختار مسارًا آخر</button></section><div class="manual-area"><button type="button" id="manualRoute" class="manual-btn" data-key="manual">أبغى أختار المسار بنفسي</button></div><section class="route-panel" id="routePanel" aria-labelledby="routeTitle" hidden>
+<h2 class="section-title" id="routeTitle" tabindex="-1" data-key="routeTitle">ماذا تودّ أن تفعل اليوم؟</h2><p class="intro" data-key="routeIntro">اختر المسار الذي تحتاج إليه.</p>
+<div class="route-grid"><a class="route-card" id="supportLink" href="fay-support-v09.html"><svg aria-hidden="true" viewBox="0 0 80 80" aria-hidden="true"><path d="M40 53C30 45 12 33 20 22Q29 12 40 26Q51 12 60 22C68 33 50 47 40 53Z" fill="#B9DFC9"/><path d="M10 49Q20 68 40 68Q60 68 70 49" stroke-width="5"/><circle cx="40" cy="35" r="5" fill="#D4AC59" stroke="none"/></svg><strong data-key="support">المساندة</strong><span data-key="supportDesc">عبّر عن شعورك واعرف كيف تطلب المساعدة.</span><span class="route-arrow" aria-hidden="true">←</span></a><button class="route-card" type="button" data-route="check"><svg aria-hidden="true" viewBox="0 0 80 80" aria-hidden="true"><circle cx="33" cy="33" r="21" fill="#B9DFC9"/><path d="M48 48L67 67" stroke="#D4AC59" stroke-width="8"/><path d="M22 33H44" stroke="#21785C"/></svg><strong data-key="check">الفحص</strong><span data-key="checkDesc">فحص تجريبي للمحتوى الرقمي بأمثلة تعليمية.</span><span class="route-arrow" aria-hidden="true">←</span></button><button class="route-card" type="button" data-route="advice"><svg aria-hidden="true" viewBox="0 0 80 80" aria-hidden="true"><path d="M14 15H60Q67 15 67 23V43Q67 51 59 51H35L20 64V51H14Q8 51 8 43V23Q8 15 14 15Z" fill="#21785C"/><circle cx="24" cy="33" r="3" fill="#F7F2E8" stroke="none"/><circle cx="38" cy="33" r="3" fill="#D4AC59" stroke="none"/><circle cx="52" cy="33" r="3" fill="#F7F2E8" stroke="none"/></svg><strong data-key="advice">الاستشارة</strong><span data-key="adviceDesc">اطرح سؤالك وتعرّف على خطوات آمنة.</span><span class="route-arrow" aria-hidden="true">←</span></button><button class="route-card" type="button" data-route="report"><svg aria-hidden="true" viewBox="0 0 80 80" aria-hidden="true"><path d="M40 9L65 20V40Q65 57 40 70Q15 57 15 40V20Z" fill="#B9DFC9"/><path d="M40 25V43" stroke="#D4AC59" stroke-width="6"/><circle cx="40" cy="52" r="3" fill="#D4AC59" stroke="none"/></svg><strong data-key="report">الإبلاغ</strong><span data-key="reportDesc">تعرّف على طرق الإبلاغ وطلب الدعم.</span><span class="route-arrow" aria-hidden="true">←</span></button><button class="route-card" type="button" data-route="play"><svg aria-hidden="true" viewBox="0 0 80 80" aria-hidden="true"><rect x="8" y="22" width="64" height="38" rx="19" fill="#B9DFC9"/><path d="M25 32V50M16 41H34" stroke-width="4"/><circle cx="53" cy="35" r="4" fill="#D4AC59" stroke="none"/><circle cx="61" cy="45" r="4" fill="#21785C"/></svg><strong data-key="play">تعلّم والعب</strong><span data-key="playDesc">تعلّم مهارات الأمان من خلال اللعب.</span><span class="route-arrow" aria-hidden="true">←</span></button><button class="route-card" type="button" data-route="library"><svg aria-hidden="true" viewBox="0 0 80 80" aria-hidden="true"><path d="M10 17Q25 12 40 25Q55 12 70 17V60Q55 54 40 66Q25 54 10 60Z M40 25V66" fill="#B9DFC9"/><path d="M51 17V36L57 31L63 36V16" fill="#D4AC59" stroke="none"/><path d="M18 30L31 35M18 40L31 45"/></svg><strong data-key="library">مكتبة الوعي</strong><span data-key="libraryDesc">اكتشف قصصًا وأدلة ومصادر توعوية.</span><span class="route-arrow" aria-hidden="true">←</span></button></div>
+<p id="routeNote" class="route-note" role="status" hidden></p>
+<button id="changeMode" data-key="changeMode" type="button">تغيير طريقة التواصل</button>
+</section></main></div></div><div id="processingOverlay" hidden><section id="processingDialog" role="status" aria-live="polite" aria-labelledby="processingHeading" aria-describedby="processingCopy" tabindex="-1">
+ <div class="processing-emblem" aria-hidden="true">
+  <span class="processing-halo"></span>
+  <svg viewBox="0 0 240 190">
+   <path class="processing-piece processing-tree" fill="#21785C" d="M8 91Q15 54 51 43Q62 10 108 19Q145 -3 171 28Q218 34 232 91Q120 62 8 91Z"/>
+   <path class="processing-piece processing-trunk" d="M111 75Q97 127 64 165" fill="none" stroke="#21785C" stroke-linecap="round" stroke-width="16"/>
+   <ellipse class="processing-piece processing-shadow" cx="120" cy="176" fill="#b6d7c5" rx="99" ry="11"/>
+   <g class="processing-piece processing-child"><circle cx="148" cy="112" fill="#c9a052" r="15"/><path d="M118 170V158a30 30 0 0 1 60 0v12Z" fill="#21785C"/></g>
+  </svg>
+ </div>
+ <h2 id="processingHeading" data-key="processingHeading">لحظة بسيطة…</h2>
+ <p id="processingCopy" data-key="processingCopy" role="status">نختار لك المسار المناسب لطلبك.</p>
+ <div class="processing-line" aria-hidden="true"><i></i><i></i><i></i></div>
+</section></div><footer><svg class="footer-pattern" viewBox="0 0 500 500" aria-hidden="true" fill="#70A99A"><path d="M0 0H350A175 175 0 0 1 175 175H0Z"/><path d="M0 350H175A150 150 0 0 1 25 500H0Z"/><path d="M175 500V325A175 175 0 0 1 350 150V325A175 175 0 0 1 175 500Z"/></svg><div class="brand"><svg viewbox="0 0 240 190"><ellipse class="shadow" cx="120" cy="176" fill="#b6d7c5" rx="99" ry="11"></ellipse><g class="tree" fill="#B9DFC9"><path d="M8 91Q15 54 51 43Q62 10 108 19Q145 -3 171 28Q218 34 232 91Q120 62 8 91Z"></path><path d="M111 75Q97 127 64 165" fill="none" stroke="#B9DFC9" stroke-linecap="round" stroke-width="16"></path></g><g class="child"><circle cx="148" cy="112" fill="#c9a052" r="15"></circle><path d="M118 170V158a30 30 0 0 1 60 0v12Z" fill="#B9DFC9"></path></g></svg><div><h1>فَيْء | <bdi>FAY’</bdi></h1><p>أمانٌ يحتضن، ووعيٌ يحمي.</p></div></div><div class="columns"><section><h2>عن المنصة</h2><p>من نحن</p><p>رؤيتنا</p><p>رسالتنا</p><p>أهدافنا</p><p>فريق العمل</p></section><section><h2>اكتشف فَيْء</h2><p>المساندة</p><p>الفحص</p><p>الاستشارة</p><p>الإبلاغ</p><p>تعلّم والعب</p><p>مكتبة الوعي</p></section><section><h2>الدعم والمساعدة</h2><p>تواصل معنا</p><p>شروط الاستخدام</p><p>الأسئلة الشائعة</p><p>سياسة الخصوصية</p><p>إمكانية الوصول</p></section></div><div class="social" aria-label="أيقونات التواصل – معاينة غير مرتبطة بحسابات"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11a9 9 0 0 1-13 8l-5 2 2-5a9 9 0 1 1 16-5Z"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9h3v11H4z M11 9h3v11h-3z M14 12c0-5 7-5 7 0v8h-3v-7c0-3-4-3-4 0"/><circle cx="5.5" cy="5" r="1.5"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17" cy="7" r=".8"/></svg></div><div class="copyright">© 2026 منصة فَيْء | جميع الحقوق محفوظة.</div></footer>
+<script>(()=>{
+'use strict';
+const $=id=>document.getElementById(id);
+const navParams=new URLSearchParams(location.search);
+let pathwaysView=navParams.get('view')==='pathways';
+let lang=navParams.get('lang')==='en'?'en':'ar',mode=null,reading=false,token=0,captionOn=false,userMuted=navParams.get('muted')==='1',lastPrompt='welcome';
+const phrases={
+ar:{access:'إمكانية الوصول',motion:'تقليل الحركة',large:'تكبير النص',contrast:'تباين أعلى',back:'العودة للرئيسية',welcomeTitle:'أهلًا بك في عالم',welcomeBrand:'فَيْء!',welcome:'يا هلا فيك في عالم فَيْء! أنا مساعدك الرقمي، وبشرح لك الخطوات وحدة وحدة. تقدر تتكلم أو تكتب اللي تحتاجه. اختر اللي يريحك، ويلا نبدأ!',listen:'اضغط هنا للاستماع',stop:'إيقاف الصوت',modeTitle:'كيف تحب تتواصل؟',modeIntro:'اختر اللي يناسبك، وتقدر تغيّر اختيارك بأي وقت.',voice:'أتكلم',voiceDesc:'أفضّل أن أستمع وأتحدث.',text:'أكتب',textDesc:'أفضّل أن أقرأ وأكتب.',routeTitle:'ماذا تودّ أن تفعل اليوم؟',routeIntro:'اختر المسار الذي تحتاج إليه.',support:'المساندة',supportDesc:'عبّر عن شعورك واعرف كيف تطلب المساعدة.',check:'الفحص',checkDesc:'فحص تجريبي للمحتوى الرقمي بأمثلة تعليمية.',advice:'الاستشارة',adviceDesc:'اطرح سؤالك وتعرّف على خطوات آمنة.',report:'الإبلاغ',reportDesc:'تعرّف على طرق الإبلاغ وطلب الدعم.',play:'تعلّم والعب',playDesc:'تعلّم مهارات الأمان من خلال اللعب.',library:'مكتبة الوعي',libraryDesc:'اكتشف قصصًا وأدلة ومصادر توعوية.',changeMode:'تغيير طريقة التواصل',voiceFail:'تعذّر تشغيل الصوت. يمكنك المحاولة مجددًا أو قراءة النص.',pending:'هذا المسار قيد التصميم في النموذج الحالي.',voicePrompt:'اختر المسار الذي تحتاج إليه: المساندة، الفحص، الاستشارة، الإبلاغ، تعلّم والعب، أو مكتبة الوعي.',captions:'النص الترحيبي'},
+en:{access:'Accessibility',motion:'Reduce motion',large:'Larger text',contrast:'Higher contrast',back:'Back to home',welcomeTitle:'Welcome to',welcomeBrand:'FAY’!',welcome:'Welcome to FAY’! I’m your digital guide, and I’ll explain everything step by step. You can speak or type what you need. Choose what feels right, and let’s get started!',listen:'Tap here to listen',stop:'Stop audio',modeTitle:'How would you like to communicate?',modeIntro:'Choose the method that suits you. You can change it at any time.',voice:'Talk',voiceDesc:'I prefer listening and speaking.',text:'Type',textDesc:'I prefer reading and writing.',routeTitle:'What would you like to do today?',routeIntro:'Choose the pathway you need.',support:'Support',supportDesc:'Express how you feel and learn how to ask for help.',check:'Check',checkDesc:'Demo screening of digital content with educational examples.',advice:'Advice',adviceDesc:'Ask a question and discover safe next steps.',report:'Report',reportDesc:'Learn how to report concerns and seek support.',play:'Learn and play',playDesc:'Build safety skills through play.',library:'Awareness library',libraryDesc:'Explore stories, guides and awareness resources.',changeMode:'Change communication method',voiceFail:'Audio is unavailable. Try again or read the text.',pending:'This pathway is still being designed in this prototype.',voicePrompt:'Choose the pathway you need: support, check, advice, report, learn and play, or the awareness library.',captions:'Welcome text'}
+};
+Object.assign(phrases.ar,{"voiceHow": "كيف تبي ترسل صوتك؟", "record": "تسجيل مباشر", "audioUpload": "رفع تسجيل", "recordStart": "معاينة زر التسجيل", "recordNotice": "معاينة التصميم فقط — لا يتم تسجيل صوت حقيقي.", "recordActive": "جارٍ معاينة حركة الاستماع", "recordDone": "انتهت المعاينة — اختر مثالًا أدناه.", "exampleTitle": "جرّب وصفًا كمثال", "exampleCheck": "أبغى أفحص رابط", "exampleSupport": "أحد ضايقني", "examplePlay": "أبغى أتعلم وألعب", "textHow": "كيف تبي ترسل طلبك؟", "typing": "كتابة مباشرة", "textUpload": "رفع ملف", "textLabel": "وش تحتاج؟", "send": "ساعدني أختار المسار", "privateNotice": "لا تكتب اسمك أو رقمك أو معلوماتك الشخصية.", "resultKicker": "المسار المقترح لطلبك", "continue": "انتقل إلى المساندة", "routePending": "الربط بهذا المسار يُفعّل بعد اعتماد صفحته.", "alternative": "أختار مسارًا آخر", "manual": "أبغى أختار المسار بنفسي", "voiceInstructions": "حلو! تقدر تسجّل صوتك الحين، أو ترفع تسجيل من جهازك. خذ وقتك بدون مشاركة معلوماتك الشخصية.", "textInstructions": "ممتاز! تقدر تكتب اللي تحتاجه، أو ترفع ملف من جهازك. اختر اللي يناسبك.", "processing": "لحظة بسيطة، خلّني أفهم وش تحتاج. بنختار المسار المناسب لطلبك.", "audioSelected": "تم اختيار الملف محليًا. التحويل إلى نص غير متاح في المعاينة؛ اختر مثالًا للتجربة.", "fileError": "تعذر قراءة الملف. اختر ملفًا نصيًا بسيطًا.", "fileRead": "تمت قراءة الملف محليًا. راجع النص قبل المتابعة.", "empty": "اكتب وصفًا قصيرًا أو اختر أحد المسارات.", "unclear": "ما اتضح لي المسار المناسب من هذا الوصف. تقدر تختار المسار بنفسك.", "resultExplain": "هذا اقتراح تجريبي بناءً على الكلمات في وصفك، وليس تحليلًا بالذكاء الاصطناعي.", "urgent": "إذا كنت في خطر الآن، اطلب المساعدة فورًا من شخص بالغ موثوق قريب منك.", "placeholder": "مثال: أبغى أفحص رابط"});Object.assign(phrases.en,{"voiceHow": "How would you like to send your voice?", "record": "Record now", "audioUpload": "Upload audio", "recordStart": "Preview the recording button", "recordNotice": "Design preview only — no real voice is recorded.", "recordActive": "Previewing the listening animation", "recordDone": "Preview finished — choose an example below.", "exampleTitle": "Try an example request", "exampleCheck": "I want to check a link", "exampleSupport": "Someone upset me", "examplePlay": "I want to learn and play", "textHow": "How would you like to send your request?", "typing": "Type now", "textUpload": "Upload file", "textLabel": "What do you need?", "send": "Help me choose a pathway", "privateNotice": "Do not type your name, phone number or personal information.", "resultKicker": "Suggested pathway for your request", "continue": "Open Support", "routePending": "This pathway will be linked after its page is approved.", "alternative": "Choose another pathway", "manual": "I want to choose a pathway myself", "voiceInstructions": "Great! You can record your voice now or choose a recording from your device. Take your time without sharing personal information.", "textInstructions": "Great! You can type what you need or choose a file from your device. Pick what suits you.", "processing": "Just a moment. Let’s find a suitable pathway for your request.", "audioSelected": "File selected locally. Speech-to-text is not available in this preview; choose an example to try.", "fileError": "This file could not be read. Choose a plain text file.", "fileRead": "File read locally. Review the text before continuing.", "empty": "Type a short request or choose a pathway.", "unclear": "I could not determine the pathway from this description. You can choose one yourself.", "resultExplain": "This is a demonstration based on words in your description, not an AI analysis.", "urgent": "If you are in danger now, ask a trusted adult nearby for help immediately.", "placeholder": "Example: I want to check a link"});
+Object.assign(phrases.ar,{"reviewHeading": "راجع تسجيلك", "reviewDesc": "اسمع التسجيل قبل الإرسال. تقدر تحذفه أو تسجّل من جديد.", "delete": "حذف", "retry": "إعادة التسجيل", "sendVoice": "متابعة الطلب", "sendNotice": "في النسخة التجريبية، لن يتم إرسال التسجيل أو تفريغه آليًا.", "recordStart": "اضغط لبدء التسجيل", "recordActive": "جارٍ التسجيل… اضغط للإيقاف", "recordNotice": "التسجيل حتى دقيقة واحدة، ويبقى داخل المعاينة دون إرسال.", "recordDone": "انتهى التسجيل. تستطيع معاينته.", "micDenied": "ما قدرنا نشغل الميكروفون. تأكد من إذن التسجيل، أو اختر تسجيلًا من جهازك.", "recordWaiting": "في انتظار إذن الميكروفون…", "audioInvalid": "اختر تسجيلًا صوتيًا صالحًا، حجمه أقل من 20 ميغابايت.", "audioSelected": "تم اختيار التسجيل محليًا. استمع إليه قبل المتابعة.", "recordError": "تعذر التسجيل. جرّب مرة ثانية أو ارفع تسجيلًا.", "sentPreview": "هذه معاينة فقط. لم يتم إرسال التسجيل أو تحليل محتواه.", "deleted": "تم حذف التسجيل من المعاينة.", "timer": "مدة التسجيل", "exampleTitle": "جرّب توجيه المسار بمثال"});Object.assign(phrases.en,{"reviewHeading": "Review your recording", "reviewDesc": "Listen before continuing. You can delete it or record again.", "delete": "Delete", "retry": "Record again", "sendVoice": "Continue request", "sendNotice": "In this prototype, the recording is not transmitted or transcribed.", "recordStart": "Tap to start recording", "recordActive": "Recording… tap to stop", "recordNotice": "Record up to one minute. Your voice stays in this preview and is not sent.", "recordDone": "Recording complete. You can review it.", "micDenied": "Could not start your microphone. Check microphone permission, or choose a recording from your device.", "recordWaiting": "Waiting for microphone permission…", "audioInvalid": "Choose a valid audio recording under 20 MB.", "audioSelected": "Recording selected locally. Listen before continuing.", "recordError": "Recording failed. Try again or choose an audio file.", "sentPreview": "This is a preview only. The recording was not sent or analysed.", "deleted": "Recording deleted from this preview.", "timer": "Recording duration", "exampleTitle": "Try a pathway with an example"});
+Object.assign(phrases.ar,{recordPrepare:'جارٍ تجهيز التسجيل…'});Object.assign(phrases.en,{recordPrepare:'Preparing the recording…'});
+Object.assign(phrases.ar,{voiceHint:'أسجّل صوتي أو أرفع تسجيلًا',textHint:'أكتب مباشرة أو أرفع ملفًا'});Object.assign(phrases.en,{voiceHint:'Record or upload audio',textHint:'Type or upload a file'});
+const footerPairs={'عن المنصة':'About the platform','من نحن':'Who we are','رؤيتنا':'Our vision','رسالتنا':'Our mission','أهدافنا':'Our goals','فريق العمل':'Our team','اكتشف فَيْء':'Explore FAY’','المساندة':'Support','الفحص':'Check','الاستشارة':'Advice','الإبلاغ':'Report','تعلّم والعب':'Learn and play','مكتبة الوعي':'Awareness library','الدعم والمساعدة':'Support and help','تواصل معنا':'Contact us','شروط الاستخدام':'Terms of use','الأسئلة الشائعة':'FAQs','سياسة الخصوصية':'Privacy policy','إمكانية الوصول':'Accessibility','أمانٌ يحتضن، ووعيٌ يحمي.':'Safety that embraces, awareness that protects.','© 2026 منصة فَيْء | جميع الحقوق محفوظة.':'© 2026 FAY’ | All rights reserved.'};
+const footerNodes=[...document.querySelectorAll('footer h2,footer p,footer .copyright')].filter(e=>footerPairs[e.textContent.trim()]).map(e=>[e,e.textContent.trim()]);
+const t=key=>phrases[lang][key];
+const motion=()=>document.documentElement.classList.contains('reduce-motion')||matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth';
+Object.assign(phrases.ar,{processingHeading:'لحظة بسيطة…',processingCopy:'نختار لك المسار المناسب لطلبك.',preparingAudio:'نجهّز تسجيلك للمعاينة.'});Object.assign(phrases.en,{processingHeading:'One moment…',processingCopy:'Finding a suitable pathway for your request.',preparingAudio:'Preparing your recording for preview.'});
+Object.assign(phrases.ar,{unclearTitle:'خلّنا نختار المسار المناسب',unclearHelp:'ما اتضح لي المسار من هذا الوصف. تقدر تختار بنفسك، أو تدخل المساندة إذا كنت بحاجة للمساعدة.',urgent:'إذا كان أحد يؤذيك أو يهددك، سلامتك أهم شيء. ابتعد إلى مكان آمن إن أمكن واطلب المساعدة فورًا من شخص بالغ موثوق قريب منك.'});Object.assign(phrases.en,{unclearTitle:'Let’s choose a pathway',unclearHelp:'I could not determine a pathway from your description. You can choose one yourself, or open Support if you need help.',urgent:'If someone is hurting or threatening you, your safety comes first. Move to a safe place if you can, and ask a trusted adult nearby for help right away.'});
+const recordedClips={"ar":{"welcome":"audio/clip-b95593725edb36f43d88.mp3","voiceInstructions":"audio/clip-7885d461696703b040d6.mp3","textInstructions":"audio/clip-327c22930162512b64ea.mp3","processing":"audio/clip-df2791e7f90b26515ee7.mp3"},"en":{"welcome":"audio/clip-de678d272a527e8220e5.mp3","voiceInstructions":"audio/clip-40e4a9bc790c48e9e74a.mp3","textInstructions":"audio/clip-b08e7375aff180807fc7.mp3","processing":"audio/clip-543a3a56b5f4ebf30071.mp3"}};
+const sharedAudio=new Audio();sharedAudio.preload='auto';
+let activeAudio=null,startingAudio=false,progressFrame=0;
+Object.assign(phrases.ar,{voiceFail:'إذا ما اشتغل الصوت تلقائيًا، اضغط على الأيقونة للاستماع.',listen:'اضغط هنا للاستماع'});
+Object.assign(phrases.en,{voiceFail:'If audio does not start, tap to listen.',listen:'Tap to listen'});
+function updateSound(){
+ const label=reading||startingAudio?t('stop'):t('listen');
+ document.querySelector('#listenBtn span').textContent=label;
+ $('soundBtn').setAttribute('aria-label',label);
+ $('soundBtn').setAttribute('aria-pressed',String(reading||startingAudio));
+ $('soundBtn').classList.toggle('is-audio-active',reading||startingAudio);
+}
+function updateRing(){
+ const a=activeAudio,ratio=a&&Number.isFinite(a.duration)&&a.duration>0?Math.max(0,Math.min(1,a.currentTime/a.duration)):0;
+ $('soundProgress').style.strokeDashoffset=String(100-100*ratio);
+}
+function tickRing(){updateRing();if(activeAudio&&!activeAudio.paused)progressFrame=requestAnimationFrame(tickRing);}
+function clearRing(){cancelAnimationFrame(progressFrame);progressFrame=0;$('soundProgress').style.strokeDashoffset='100';}
+function speakingState(active){document.documentElement.classList.toggle('is-speaking',active);}
+function endVoice(failed=false){
+ speakingState(false);reading=false;startingAudio=false;clearRing();updateSound();
+ $('audioNotice').hidden=!failed;$('audioMsg').hidden=!failed;
+ if(failed)$('audioMsg').textContent=t('voiceFail');
+}
+function stopVoice(){
+ token++;sharedAudio.onplaying=sharedAudio.onpause=sharedAudio.onwaiting=sharedAudio.onended=sharedAudio.onerror=sharedAudio.ontimeupdate=null;
+ if(activeAudio){activeAudio.pause();activeAudio=null;}endVoice();
+}
+function speak(value,forcedKey=null,onComplete=null){
+ stopVoice();
+ const key=forcedKey||Object.keys(recordedClips[lang]).find(k=>t(k)===value);
+ const src=recordedClips[lang][key];
+ if(!src){if(typeof caption!=='undefined'){caption.textContent=value;caption.hidden=!captionOn;}return false;}
+ const current=++token,audio=sharedAudio;activeAudio=audio;audio.src=src;
+ startingAudio=true;updateSound();updateRing();
+ const valid=()=>current===token&&activeAudio===audio;
+ function finish(failed=false){if(!valid())return;activeAudio=null;endVoice(failed);if(onComplete)onComplete(failed);}
+ audio.onplaying=()=>{if(valid()){startingAudio=false;reading=true;speakingState(true);updateSound();$('audioNotice').hidden=true;$('audioMsg').hidden=true;cancelAnimationFrame(progressFrame);tickRing();}};
+ audio.onpause=()=>{if(valid()){speakingState(false);cancelAnimationFrame(progressFrame);updateRing();}};
+ audio.onwaiting=()=>{if(valid())speakingState(false);};
+ audio.ontimeupdate=()=>{if(valid())updateRing();};
+ audio.onended=()=>finish(false);
+ audio.onerror=()=>finish(true);
+ try{const promise=audio.play();if(promise&&typeof promise.catch==='function')promise.catch(()=>finish(true));}catch(e){finish(true);}
+ setTimeout(()=>{if(valid()&&startingAudio){audio.pause();finish(true);}},5000);
+ return true;
+}
+function toggleVoice(){
+ if(recording||waiting||finalizing)return;
+ if(reading||startingAudio){userMuted=true;stopVoice();}
+ else {userMuted=false;const key=recordedClips[lang][lastPrompt]?lastPrompt:'welcome';speak(t(key),key);}if(pathwaysView)syncPathwayURL();
+}
+$('listenBtn').addEventListener('click',toggleVoice);$('soundBtn').addEventListener('click',toggleVoice);
+const caption=document.createElement('p');caption.className='welcome-caption';caption.hidden=true;document.querySelector('.support-hero p[data-key=welcome]').after(caption);
+$('captionBtn').addEventListener('click',()=>{captionOn=!captionOn;$('captionBtn').setAttribute('aria-pressed',String(captionOn));caption.textContent=t(lastPrompt);caption.hidden=!captionOn;});
+$('accessBtn').addEventListener('click',()=>{$('accessPanel').hidden=!$('accessPanel').hidden;$('accessBtn').setAttribute('aria-expanded',String(!$('accessPanel').hidden));});
+for(const [id,cls] of [['motionBtn','reduce-motion'],['textBtn','large-text'],['contrastBtn','high-contrast']])$(id).addEventListener('click',()=>$(id).setAttribute('aria-pressed',String(document.documentElement.classList.toggle(cls))));
+let lastResult=null,requestEpoch=0,recorder=null,stream=null,recordEpoch=0,recording=false,waiting=false,finalizing=false,clock=null,startAt=0,elapsed=0,previewUrl=null;
+function report(message){$('audioFileState').textContent=t(message);$('audioFileState').hidden=false;}
+function updateTimer(){const seconds=Math.floor(elapsed/1000);$('recordTimer').textContent=String(Math.floor(seconds/60)).padStart(2,'0')+':'+String(seconds%60).padStart(2,'0');}
+function updateRecord(){
+ $('micDemo').setAttribute('aria-pressed',String(recording));$('micDemo').disabled=waiting||finalizing;
+ $('micDemo').setAttribute('aria-label',finalizing?t('recordPrepare'):waiting?t('recordWaiting'):recording?t('recordActive'):t('recordStart'));
+ $('recordWave').classList.toggle('active',recording);
+ $('recordLabel').textContent=finalizing?t('recordPrepare'):waiting?t('recordWaiting'):recording?t('recordActive'):t('recordStart');
+ updateTimer();
+}
+function clearTimer(){if(clock!==null){clearInterval(clock);clock=null;}}
+function stopTracks(){if(stream){for(const track of stream.getTracks())track.stop();stream=null;}}
+function clearPreview(){
+ $('audioPreview').pause();$('audioPreview').removeAttribute('src');$('audioPreview').load();
+ if(previewUrl){URL.revokeObjectURL(previewUrl);previewUrl=null;}
+ $('reviewStage').hidden=true;$('voiceExamples').hidden=true;
+}
+function cancelRecording(){
+ recordEpoch++;waiting=false;finalizing=false;recording=false;clearTimer();const active=recorder;recorder=null;
+ if(active&&active.state!=='inactive')try{active.stop();}catch{}
+ stopTracks();elapsed=0;updateRecord();
+}
+function clearVoice(){cancelRecording();clearPreview();$('audioFileState').hidden=true;$('recordState').hidden=true;$('audioFile').value='';}
+function activeChoice(group,selected){for(const id of group)$(id).setAttribute('aria-pressed',String(id===selected));}
+let processingFocus=null;
+function closeProcessing(){
+ const layer=$('processingOverlay');if(layer.hidden)return;
+ layer.hidden=true;document.body.removeAttribute('aria-busy');
+ if(processingFocus&&processingFocus.isConnected)processingFocus.focus({preventScroll:true});
+ processingFocus=null;
+}
+function openProcessing(copyKey='processingCopy'){
+ closeProcessing();processingFocus=document.activeElement;
+ $('processingCopy').textContent=t(copyKey);$('processingOverlay').hidden=false;
+ document.body.setAttribute('aria-busy','true');
+ $('processingDialog').focus({preventScroll:true});
+}
+function resetResult(){requestEpoch++;closeProcessing();lastResult=null;$('resultPanel').hidden=true;$('routePanel').hidden=true;$('routeNote').hidden=true;}
+function chooseMode(next){
+ if(mode===next)return;
+ clearVoice();mode=next;resetResult();
+ for(const button of document.querySelectorAll('[data-mode]')){const on=button.dataset.mode===mode;button.setAttribute('aria-pressed',String(on));button.setAttribute('aria-expanded',String(on));}
+ activeChoice(['recordChoice','audioUploadChoice'],null);activeChoice(['typingChoice','textUploadChoice'],null);
+ $('voicePanel').hidden=mode!=='voice';$('textPanel').hidden=mode!=='text';$('textEntry').hidden=true;$('textFileState').hidden=true;
+ lastPrompt=mode==='voice'?'voiceInstructions':'textInstructions';
+ if(!userMuted)speak(t(lastPrompt));else stopVoice();caption.textContent=t(lastPrompt);
+ const panel=mode==='voice'?$('voicePanel'):$('textPanel');
+ requestAnimationFrame(()=>panel.scrollIntoView({behavior:motion(),block:'nearest'}));
+}
+function syncPathwayURL(){
+ const q=new URLSearchParams(location.search);
+ q.set('lang',lang);q.set('muted',userMuted?'1':'0');
+ if(pathwaysView)q.set('view','pathways');else q.delete('view');
+ try{history.replaceState(null,'',location.pathname+'?'+q.toString());}catch(_){}
+}
+function openManual(move=true){
+ pathwaysView=true;requestEpoch++;closeProcessing();lastResult=null;clearVoice();stopVoice();mode=null;lastPrompt='welcome';
+ $('requestText').value='';$('textFile').value='';$('voicePanel').hidden=true;$('textPanel').hidden=true;$('textEntry').hidden=true;$('resultPanel').hidden=true;
+ for(const b of document.querySelectorAll('[data-mode]')){b.setAttribute('aria-expanded','false');b.setAttribute('aria-pressed','false');}
+ $('modePanel').hidden=true;document.querySelector('.manual-area').hidden=true;document.querySelector('.support-hero').hidden=true;
+ $('routePanel').hidden=false;$('routeNote').hidden=true;syncPathwayURL();
+ if(move===true){$('routeTitle').focus({preventScroll:true});$('routePanel').scrollIntoView({behavior:'auto',block:'start'});}
+}
+function showCommunication(){
+ pathwaysView=false;$('routePanel').hidden=true;$('modePanel').hidden=false;document.querySelector('.manual-area').hidden=false;document.querySelector('.support-hero').hidden=false;
+ syncPathwayURL();$('modeTitle').scrollIntoView({behavior:motion(),block:'center'});document.querySelector('[data-mode]').focus({preventScroll:true});
+}
+function showResult(route,urgent=false,move=true,category=lastResult?.category||'general'){
+ lastResult={route,urgent,category};$('resultPanel').hidden=false;$('routePanel').hidden=true;
+ $('resultTitle').textContent=route?t(route):t('unclearTitle');
+ $('resultText').textContent=urgent?t('urgent')+' '+t('resultExplain'):route?t('resultExplain'):t('unclearHelp');
+ const pages={check:'fay-check.html',support:'fay-support-v09.html',play:'fay-play-v11.html',library:'fay-library-v10.html',advice:'fay-advice-v01.html',report:'fay-report-v05.html'};
+ $('resultLink').hidden=!pages[route];if(pages[route])$('resultLink').href=pages[route];$('resultPending').hidden=!route||(['support','play','library','advice','report','check'].includes(route));$('resultPending').textContent=route==='report'?(lang==='ar'?'اختر الجهة المناسبة للتواصل. لم يُرسل أي بلاغ.':'Choose the appropriate service to contact. No report has been sent.'):t('routePending');$('reportSupport').hidden=route!=='report';$('reportSupport').textContent=lang==='ar'?'أحتاج مساندة الآن':'I need support now';$('resultLink').textContent=route==='report'?(lang==='ar'?'انتقل إلى الإبلاغ':'Go to Reporting'):route==='play'?(lang==='ar'?'انتقل إلى تعلّم والعب':'Go to Learn & play'):route==='library'?(lang==='ar'?'انتقل إلى مكتبة الوعي':'Go to Awareness library'):t('continue');
+ if(move){$('resultTitle').focus({preventScroll:true});$('resultPanel').scrollIntoView({behavior:motion(),block:'nearest'});}
+}
+function supportCategory(text){
+ const v=String(text).toLowerCase().normalize('NFKC').replace(/[أإآٱ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه').replace(/[\u064b-\u065f\u0670\u0640]/g,'');
+ if(/(في خطر|مو امن|غير امن|خطر مباشر|احتاج اسعاف|انزف|نزيف|\bin danger\b|\bnot safe\b|\bunsafe\b|\bambulance\b|\bbleeding\b)/u.test(v))return 'urgent';
+ if(/(اغتصاب|اغتصب|ضرب|يضرب|تعنيف|عنف|اعتداء|تحرش|يعتدي|اذاني|ياذيني|اجبرني|\b(?:beaten|hit me|being hit|punched|kicked|attacked|abuse[d]?|assault(?:ed)?|rape[d]?|molest(?:ed|ing)?|sexual harassment)\b)/u.test(v))return 'harm';
+ if(/(تهديد|يهدد|ابتزاز|يبتز|يخوف|\b(?:threat|threats|threatened|blackmail(?:ed|ing)?|pressur(?:ed|ing))\b)/u.test(v))return 'pressure';
+ if(/(تنمر|يتنمر|يسخر|يستهزئ|يشتم|سبني|\b(?:bully|bullies|bullied|bullying|mocked|picked on|name.calling|making fun of me)\b)/u.test(v))return 'bully';
+ if(/(حزين|حزن|وحيد|وحده|ضايق|مضايق|ابكي|خايف|قلق|\b(?:sad|lonely|upset|worried|anxious|afraid|crying)\b)/u.test(v))return 'distress';
+ return 'general';}
+
+// Generated from the routing_rules configuration in seed.json and fay.db; no request is stored or sent.
+const routingRules=[["support","(?:^(?:مو ب?امان|مو امن|غير امن|في خطر)[.!؟? ]*$|(?:انا|اني|اشعر اني|احس اني|ماني|لست|نفسي)\\s*(?:مو ب?امان|مو امن|غير امن|في خطر)|ماني ب?امان|خطر مباشر|احتاج اسعاف|ما اقدر ارجع البيت|بخطر|انقذوني|ساعدوني بسرعه|(?:يضربني|يضربوني|يضربونني|ياذيني|يهددني|يلاحقني|يعتدي علي|يبتزني|يهاجمني).{0,22}(?:الحين|الان|هاللحظه|دحين|قاعد)|(?:الحين|الان|دحين|قاعد).{0,22}(?:يضربني|يضربوني|ياذيني|يهددني|يلاحقني|يعتدي علي|يبتزني))",120,1,"ar","danger"],["support","\\b(?:(?:i am|i'm|i feel|we are|we're)\\s+(?:in danger|not safe|unsafe)|need an ambulance|immediate danger|help me now|being (?:beaten|hit|attacked|abused)|getting (?:hit|attacked)|(?:hitting|attacking|hurting|threatening|following) me right now|(?:right now|at this moment).{0,35}(?:hitting|hurting|attacking|threatening) me)\\b",120,1,"en","danger"],["report","(?:^|[\\s،,.!?؟])(?:(?:ابي|ابغى|ابغي|ابغا|ودي|اريد|احتاج|ممكن|كيف|وين|شلون|اقدر|ساعدوني).{0,24}(?:ابلغ|ابلاغ|اقدم بلاغ|اسوي بلاغ|ارفع بلاغ|اشتكي|اقدم شكوي|ارفع شكوي|اقدم شكوه)|(?:ابلغ|اشتكي|اقدم بلاغ|ارفع بلاغ|سجل بلاغ)\\s*(?:عن|علي|ضد)|(?:وين|كيف)\\s+(?:البلاغ|الابلاغ|اشكي)|(?:ارسل|قدم)\\s+بلاغ)",100,0,"ar","explicit_report"],["report","\\b(?:want to|need to|would like to|how (?:do|can|should) i|where (?:do|can) i|can you help me|help me)\\s+(?:file (?:a |an )?|submit (?:a |an )?|make (?:a |an )?|send (?:a |an )?)?(?:report|complain|complaint)\\b|\\b(?:report (?:this|someone|a person|an account|a website|an incident|a message|the account|the abuse)|file a complaint|submit a report|make a complaint)\\b",100,0,"en","explicit_report"],["report","(?:^|[\\s،,.!?؟])(?:بلاغ|ابلاغ|شكوي|شكوه)\\s+(?:عن|ضد|علي)|(?:ابي|ابغي|ابغا|ودي|كيف|ممكن|اريد|عايز|عاوزه).{0,24}(?:ريبورت|ربورت|اغلاق حساب مسيء)|\\b(?:report abuse|report bullying|report harassment|report a scam)\\b",100,0,"both","explicit_report"],["report","^(?:ابلغ|بلاغ|ابلاغ|الابلاغ|شكوي|شكوه|اشتكي|report|complaint)[.!؟? ]*$",100,0,"both","explicit_report"],["report","(?:ما\\s*(?:ابي|ابغي|ابغا|ابغى|ودي|اريد)|لا\\s+اريد|مو\\s+ناوي|ماني ناوي).{0,18}(?:ابلغ|ابلاغ|بلاغ|اشتكي|ريبورت|ربورت)|\\b(?:don't|do not|not)\\s+(?:want to |going to |ready to |need to )?(?:report|file a report|complain)\\b",1,0,"both","explicit_report"],["support","(?:ضربني|ضربوني|يضربني|يضربوني|يضربونني|تعرضت للضرب|اتعرض للضرب|تعرضت للعنف|اتعرض للعنف|اعتدي علي|يعتدي علي|اذاني|ياذيني|يؤذيني|ياذوني|يؤذوني|اجبرني|يجبرني|يتحرش بي|تحرش بي|يهددني|يهددوني|يبتزني|ابتزني|اخاف ارجع البيت)",85,1,"ar","support"],["support","\\b(?:beat(?:s|ing)? me|hit(?:s|ting)? me|hurt(?:s|ing)? me|punched me|kicked me|attacked me|i (?:was|am being|have been) (?:hurt|hit|beaten|abused|assaulted|threatened|blackmailed)|(?:threatens|threatened|blackmails|blackmailed|forced|abused) me|someone is hurting me)\\b",85,1,"en","support"],["check","(?:افحص|ابفحص|فحص|تحقق من|تاكد من|اتحقق من|اكشف|حلل)\\s*(?:هذا|هذي|هالرابط|لي|من|ال)?\\s*(?:رابط|لينك|موقع|صوره|فيديو|مقطع|رساله|حساب|ملف|محتوي)|(?:هل|ذا|هذا|هذي|دي|هالرابط|هالموقع|هالرساله).{0,35}(?:امن|موثوق|مزيف|احتيال|نصب|مشكوك|خطر|فيروس)|(?:ابغى|ابغي|ابغا|ابي|ودي|اريد)\\s+(?:افحص|اتحقق|اتاكد من)|^فحص$",80,0,"ar","route"],["check","\\b(?:check|scan|verify|inspect|analyse|analyze|test)\\s+(?:this |a |an |the |my )?(?:link|url|website|site|message|image|picture|photo|video|file|account|attachment)|\\bis (?:this|that|the)\\s+(?:link|website|message|account|file|video|image)\\b.{0,35}\\b(?:safe|fake|real|a scam|dangerous|malicious)\\b|\\b(?:want to|need to) (?:check|scan|verify)\\b",80,0,"en","route"],["library","(?:ابغى|ابغي|ابغا|ابي|ودي|اريد|ممكن|وين|ابحث عن|دور لي).{0,22}(?:اقرا|قرائه|كتاب|قصه|مكتبه|بحث علمي|ابحاث|دراسه|تقرير علمي|بودكاست|دليل|مقال)|(?:اقرا|قرائه|افتح)\\s*(?:كتاب|قصه|المكتبه)|^المكتبه$",80,0,"ar","route"],["library","\\b(?:read|find|look for|search for|open|recommend|show me)\\s+(?:me |a |an |the |some )?(?:book|story|stories|research|study|paper|article|guide|library|podcast|report on)\\b|\\b(?:want|would like)\\s+(?:a |an |some )?(?:book|story|research|article)\\b",80,0,"en","route"],["play","(?:ابغى|ابغي|ابغا|ابي|ودي|اريد|ممكن|خلني).{0,18}(?:العب|لعبه|الالعاب|اتعلم باللعب|اتعلم والعب)|(?:تعلم والعب|ابدا اللعب|نلعب|ادخل الالعاب|استكشف الالعاب)|^(?:العب|لعبه|العاب)$",80,0,"ar","route"],["play","\\b(?:want to|would like to|let me|can i|let's|need to)\\s+(?:learn and play|play|start a game)|\\b(?:play|start|explore) (?:a |the |some )?(?:game|games)\\b",80,0,"en","route"],["advice","(?:وش|ايش|كيف|شنو|ماذا)\\s*(?:اسوي|اعمل|اتصرف|احمي|اتجنب|اتعامل|استخدم)|(?:ابغى|ابغي|ابغا|ابي|ودي|اريد|احتاج)\\s*(?:استشاره|نصيحه|اسال|استفسر)|عندي\\s+(?:سوال|استفسار)|^استشاره$",80,0,"ar","route"],["advice","\\b(?:what (?:should|can) i do|how (?:should|can) i (?:protect|deal|handle|act|stay safe)|(?:want|need) (?:some )?advice|i have a question|can i ask|i want to ask)\\b",80,0,"en","route"],["support","(?:ابي|ابغي|ابغا|ابغى|ودي|احتاج|اريد).{0,15}(?:اكلم احد|اتكلم مع احد|افضفض|احد يسمعني|شخص كبير|مسانده|احد يساعدني)|(?:حزين|زعلان|ضايق صدري|ضايقني|مضايقني|مضايقه|تنمر علي|يتنمرون علي|تنمروا علي|اتعرض للتنمر|تعرضت للتنمر|يتنمر علي|يسخر مني|يستهزئ فيني|يضحكون علي|يشتموني|سبني|ما احد يسمعني|وحيد|لحالي|مقهور|مضغوط|ابكي|بكيت|خايف|قلقان|متوتر|مسانده)",65,0,"ar","support"],["support","\\b(?:i (?:am|feel) (?:sad|lonely|upset|worried|anxious|scared|afraid|bullied)|i am being bullied|i was bullied|someone (?:bullied|bullies|is bullying|is ignoring|mocked) me|they (?:make fun of|laugh at|pick on) me|i (?:need|want) (?:support|someone to talk to|a trusted adult|to talk|to vent)|feel alone|crying|cried|picked on|bullying me)\\b",65,0,"en","support"],["support","^(?:تنمر|حزن|خوف|مضايقه|bullying|sad|lonely|scared)[.!؟? ]*$",65,0,"both","support"],["report","(?:ابلاغ|بلاغ|شكوي|شكوه|حساب مسيء|انتحال هويه)|\\b(?:reporting|complaint|report)\\b",40,0,"both","route"],["check","(?:فحص|رابط|لينك|موقع مشبوه|ملف مشبوه|صوره مشبوهه|احتيال|نصب|رساله مشبوهه|فيديو)|\\b(?:link|url|website|scan|phishing|scam|suspicious message|image|video)\\b",40,0,"both","route"],["library","(?:مكتبه|كتاب|قصه|ابحاث|دراسه|بودكاست|مقال|دليل)|\\b(?:library|book|story|stories|research|article|podcast|study)\\b",40,0,"both","route"],["play","(?:العب|العاب|لعبه|تعلم|تحدي)|\\b(?:learn|play|game|games|quiz)\\b",40,0,"both","route"],["advice","(?:استشار|استفسار|سوال|اسال|نصيحه|توجيه)|\\b(?:advice|question|ask|guidance)\\b",40,0,"both","route"],["support","(?:احتاج مساعده|ساعدوني|ساعدني|ابي مساعده|ما ادري وش اسوي|ابغى مساعده)|\\b(?:need help|help me|i need help|support)\\b",10,0,"both","generic_help"]].map(([route,regex,priority,urgent,language,group])=>({route,pattern:new RegExp(regex,'iu'),priority,urgent,language,group}));
+function classify(text){
+ const value=String(text).toLowerCase().normalize('NFKC').replace(/[أإآٱ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه').replace(/[\u064b-\u065f\u0670\u0640]/g,'').replace(/[’‘]/g,"'").replace(/\s+/g,' ').trim();
+ let matched=routingRules.filter(r=>r.pattern.test(value));
+ const result=(route=null,urgent=false)=>({route,urgent,category:route==='support'?supportCategory(value):'general'});
+ if(matched.some(r=>r.group==='danger'))return result('support',true);
+ const reportDeclined=matched.some(r=>r.group==='explicit_report'&&r.priority===1);
+ if(reportDeclined)matched=matched.filter(r=>r.route!=='report');
+ if(matched.some(r=>r.group==='explicit_report'&&r.priority>=100))return result('report');
+ if(matched.some(r=>r.group==='support'&&r.urgent))return result('support',true);
+ const explicit=new Set(matched.filter(r=>r.group==='route'&&r.priority>=80).map(r=>r.route));
+ if(explicit.size)return result(explicit.size===1?[...explicit][0]:null);
+ if(matched.some(r=>r.group==='support'))return result('support');
+ const choices=new Set(matched.filter(r=>r.group==='route').map(r=>r.route));
+ if(choices.size)return result(choices.size===1?[...choices][0]:null);
+ if(matched.some(r=>r.group==='generic_help'))return result('support');
+ return result();
+}
+function finishProcessingAfterAudio(active,done){
+ const began=performance.now(),minimum=motion()==='auto'?1800:2400;let completed=false;
+ function finish(){if(completed||active!==requestEpoch)return;completed=true;
+  setTimeout(()=>{if(active===requestEpoch){closeProcessing();done();}},Math.max(0,minimum-(performance.now()-began)));
+ }
+ lastPrompt='processing';
+ if(!userMuted&&recordedClips[lang].processing&&speak(t('processing'),'processing',finish)){
+  // Safety fallback if the media stalls; normal completion follows its actual end.
+  setTimeout(()=>{if(!completed&&active===requestEpoch){stopVoice();finish();}},9000);
+ }else finish();
+}
+function processExample(route,urgent=false,category='general'){
+ const active=++requestEpoch;lastPrompt='processing';stopVoice();lastResult=null;
+ $('resultPanel').hidden=true;$('routePanel').hidden=true;
+ if(urgent){closeProcessing();showResult(route,true,true,category);return;}
+ openProcessing();
+ finishProcessingAfterAudio(active,()=>showResult(route,urgent,true,category));
+}
+document.addEventListener('keydown',event=>{if(event.key==='Escape'&&!$('processingOverlay').hidden){event.preventDefault();requestEpoch++;closeProcessing();stopVoice();}});
+function showPreview(blob){
+ clearPreview();if(!blob||!blob.size){report('recordError');return;}
+ previewUrl=URL.createObjectURL(blob);$('audioPreview').src=previewUrl;$('recordState').hidden=true;$('reviewStage').hidden=false;$('audioFileState').hidden=true;
+ $('reviewStage').scrollIntoView({behavior:motion(),block:'nearest'});
+}
+function chooseRecord(force=false){if(!force&&$('recordChoice').getAttribute('aria-pressed')==='true'&&(!$('recordState').hidden||!$('reviewStage').hidden))return;clearVoice();activeChoice(['recordChoice','audioUploadChoice'],'recordChoice');$('recordState').hidden=false;updateRecord();}
+async function startRecording(){
+ if(waiting||recording||finalizing)return;
+ if(!navigator.mediaDevices?.getUserMedia||!window.MediaRecorder){report('micDenied');return;}
+ clearPreview();stopVoice();const epoch=++recordEpoch;waiting=true;elapsed=0;updateRecord();$('audioFileState').hidden=true;
+ let acquired;
+ try{
+  acquired=await navigator.mediaDevices.getUserMedia({audio:true});
+  if(epoch!==recordEpoch||mode!=='voice'){acquired.getTracks().forEach(track=>track.stop());return;}
+  stream=acquired;const chunks=[];const r=new MediaRecorder(stream);recorder=r;
+  r.ondataavailable=e=>{if(e.data&&e.data.size)chunks.push(e.data);};
+  r.onstop=()=>{
+   if(epoch!==recordEpoch)return;
+   clearTimer();stopTracks();recording=false;waiting=false;finalizing=false;recorder=null;updateRecord();
+   if(chunks.length)showPreview(new Blob(chunks,{type:r.mimeType||chunks[0].type||'audio/webm'}));else report('recordError');
+  };
+  r.onerror=()=>{if(epoch===recordEpoch){cancelRecording();report('recordError');}};
+  waiting=false;recording=true;startAt=performance.now();r.start();updateRecord();
+  clock=setInterval(()=>{elapsed=performance.now()-startAt;updateTimer();if(elapsed>=60000)stopRecording();},200);
+ }catch(e){if(acquired)acquired.getTracks().forEach(track=>track.stop());if(epoch===recordEpoch){cancelRecording();report('micDenied');}}
+}
+function stopRecording(){if(!recording||!recorder)return;elapsed=performance.now()-startAt;clearTimer();recording=false;finalizing=true;updateRecord();try{recorder.stop();}catch{cancelRecording();report('recordError');}}
+for(const button of document.querySelectorAll('[data-mode]'))button.addEventListener('click',()=>chooseMode(button.dataset.mode));
+$('recordChoice').addEventListener('click',()=>chooseRecord());
+$('micDemo').addEventListener('click',()=>recording?stopRecording():startRecording());
+$('audioUploadChoice').addEventListener('click',()=>{$('audioFile').click();});
+$('audioFile').addEventListener('change',()=>{
+ const file=$('audioFile').files[0];if(!file)return;
+ if(file.size>20*1024*1024||!(file.type.startsWith('audio/')||/\.(mp3|wav|m4a|ogg|webm|aac|opus|flac)$/i.test(file.name))){report('audioInvalid');$('audioFile').value='';return;}
+ cancelRecording();activeChoice(['recordChoice','audioUploadChoice'],'audioUploadChoice');showPreview(file);$('audioFile').value='';
+});
+$('audioPreview').addEventListener('error',()=>{if(previewUrl){clearPreview();report('audioInvalid');}});
+$('deleteAudio').addEventListener('click',()=>{clearVoice();activeChoice(['recordChoice','audioUploadChoice'],null);report('deleted');$('resultPanel').hidden=true;lastResult=null;});
+$('retryRecord').addEventListener('click',()=>chooseRecord(true));
+$('sendVoice').addEventListener('click',()=>{
+ if(!previewUrl)return;$('audioPreview').pause();stopVoice();
+ const active=++requestEpoch;openProcessing('preparingAudio');
+ finishProcessingAfterAudio(active,()=>{report('sentPreview');$('voiceExamples').hidden=false;$('voiceExamples').scrollIntoView({behavior:motion(),block:'nearest'});});
+});
+for(const button of document.querySelectorAll('[data-example]'))button.addEventListener('click',()=>processExample(button.dataset.example));
+$('typingChoice').addEventListener('click',()=>{activeChoice(['typingChoice','textUploadChoice'],'typingChoice');$('textEntry').hidden=false;$('textFileState').hidden=true;$('requestText').focus();});
+$('textUploadChoice').addEventListener('click',()=>$('textFile').click());
+$('textFile').addEventListener('change',async()=>{
+ const file=$('textFile').files[0];if(!file)return;$('textFileState').hidden=false;
+ if(file.size>16384||!file.name.toLowerCase().endsWith('.txt')){$('textFileState').textContent=t('fileError');$('textFile').value='';return;}
+ try{$('requestText').value=(await file.text()).slice(0,800);activeChoice(['typingChoice','textUploadChoice'],'textUploadChoice');$('textEntry').hidden=false;$('textFileState').textContent=t('fileRead');}catch{$('textFileState').textContent=t('fileError');}finally{$('textFile').value='';}
+});
+$('sendRequest').addEventListener('click',()=>{const value=$('requestText').value.trim();if(!value){$('textFileState').hidden=false;$('textFileState').textContent=t('empty');return;}const result=classify(value);processExample(result.route,result.urgent,result.category||'general');});
+$('manualRoute').addEventListener('click',()=>openManual());$('alternativeRoute').addEventListener('click',()=>openManual());
+$('changeMode').addEventListener('click',showCommunication);
+for(const button of document.querySelectorAll('[data-route]'))button.addEventListener('click',()=>{if(button.dataset.route==='check'){goCheck();return}if(button.dataset.route==='advice'){goAdvice();return}if(button.dataset.route==='report'){goReport();return}if(button.dataset.route==='play'){goPlay();return}if(button.dataset.route==='library'){goLibrary();return}$('routeNote').hidden=false;$('routeNote').textContent=t(button.dataset.route)+' — '+t('pending');});
+window.addEventListener('pagehide',clearVoice);
+function render(){document.documentElement.lang=lang;document.documentElement.dir=lang==='ar'?'rtl':'ltr';document.title=lang==='ar'?'فَيْء | اختيار المسارات V20':'FAY’ | Choose your pathway V20';for(const el of document.querySelectorAll('[data-key]'))el.textContent=t(el.dataset.key);for(const [el,key] of footerNodes)el.textContent=lang==='ar'?key:footerPairs[key];$('langBtn').textContent=lang==='ar'?'EN | عربي':'العربية | EN';$('langBtn').setAttribute('aria-label',lang==='ar'?'اللغة الإنجليزية':'Arabic language');$('accessBtn').setAttribute('aria-label',t('access'));$('captionBtn').setAttribute('aria-label',t('captions'));$('backArrow').textContent=lang==='ar'?'→':'←';for(const a of document.querySelectorAll('.route-arrow'))a.textContent=lang==='ar'?'←':'→';caption.textContent=t(lastPrompt);$('routeNote').hidden=true;$('requestText').placeholder=t('placeholder');$('recordTimer').setAttribute('aria-label',t('timer'));updateRecord();updateSound();if(lastResult)showResult(lastResult.route,lastResult.urgent,false,lastResult.category);}
+function goCheck(){openManual(false);const q=new URLSearchParams({lang,muted:userMuted?'1':'0'});if(new URLSearchParams(location.search).get('demo')==='1')q.set('demo','1');location.assign('fay-check.html?'+q.toString())}
+function goAdvice(){openManual(false);const q=new URLSearchParams({lang,muted:userMuted?'1':'0'});if(new URLSearchParams(location.search).get('demo')==='1')q.set('demo','1');location.assign('fay-advice-v01.html?'+q.toString())}
+function goReport(){openManual(false);const q=new URLSearchParams({lang,muted:userMuted?'1':'0'});if(new URLSearchParams(location.search).get('demo')==='1')q.set('demo','1');location.assign('fay-report-v05.html?'+q.toString())}
+function goLibrary(){openManual(false);const q=new URLSearchParams({lang,muted:userMuted?'1':'0'});if(new URLSearchParams(location.search).get('demo')==='1')q.set('demo','1');location.assign('fay-library-v10.html?'+q.toString())}
+function goPlay(){openManual(false);const q=new URLSearchParams({lang,muted:userMuted?'1':'0'});if(new URLSearchParams(location.search).get('demo')==='1')q.set('demo','1');location.assign('fay-play-v11.html?'+q.toString())}
+for(const id of ['supportLink','resultLink','reportSupport'])$(id).addEventListener('click',event=>{event.preventDefault();if(id==='resultLink'&&lastResult?.route==='check'){goCheck();return}if(id==='resultLink'&&lastResult?.route==='advice'){goAdvice();return}if(id==='resultLink'&&lastResult?.route==='report'){goReport();return}if(id==='resultLink'&&lastResult?.route==='play'){goPlay();return}if(id==='resultLink'&&lastResult?.route==='library'){goLibrary();return}const codes={general:0,bully:1,harm:2,pressure:3,distress:4,urgent:5};const c=id==='resultLink'?(lastResult?.category||'general'):'general';openManual(false);const q=new URLSearchParams({lang,muted:userMuted?'1':'0'});if(new URLSearchParams(location.search).get('demo')==='1')q.set('demo','1');location.assign('fay-support-v09.html?'+q.toString()+'#c='+String(codes[c]||0));});
+$('backHome').addEventListener('click',event=>{event.preventDefault();const q=new URLSearchParams({lang,muted:userMuted?'1':'0',return:'1'});stopVoice();location.assign('fay-home-ui-v11.html?'+q.toString());});
+$('langBtn').addEventListener('click',()=>{stopVoice();lang=lang==='ar'?'en':'ar';render();if(pathwaysView){syncPathwayURL();return;}if(!userMuted&&!recording&&!waiting&&!finalizing){const key=recordedClips[lang][lastPrompt]?lastPrompt:'welcome';speak(t(key),key);}});render();if(pathwaysView){openManual();}else if(!userMuted)speak(t('welcome'));
+window.addEventListener('pageshow',()=>{if(new URLSearchParams(location.search).get('view')==='pathways'){openManual();}});
+// Replay the animation whenever an element enters the viewport from either direction.
+if('IntersectionObserver' in window){
+ const elements=document.querySelectorAll('.support-hero,.mode-panel .section-title,.mode-panel .intro,.mode-grid .mode-card,.manual-area,.route-grid .route-card,footer .brand,footer .columns>section,footer .social,footer .copyright');
+ const observer=new IntersectionObserver(entries=>{
+  for(const entry of entries){
+   const el=entry.target;
+   if(entry.isIntersecting){el.classList.remove('fay-away');}
+   else {
+    el.style.setProperty('--fay-enter-offset',entry.boundingClientRect.bottom<0?'-16px':'16px');
+    el.classList.add('fay-away');
+   }
+  }
+ },{threshold:0,rootMargin:'0px'});
+ for(const el of elements){el.setAttribute('data-fay-reveal','');observer.observe(el);}
+}
+window.addEventListener('pagehide',stopVoice);
+})();
+</script><style>
+/* FAY shared child-support widget */
+#helpToast[hidden],#helpMini[hidden]{display:none!important}
+#helpToast,#helpMini{position:fixed;z-index:50;inset-inline-end:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));background:#21785C;color:#fff;box-shadow:0 8px 24px #0003;font-family:"Tajawal","Segoe UI",Tahoma,Arial,sans-serif;line-height:1.6;box-sizing:border-box}
+#helpToast{width:min(320px,calc(100vw - 32px));padding:14px 16px;border:1px solid #D4AC59;border-radius:16px;transition:opacity .5s,transform .5s,visibility .5s}
+#helpToast p{margin:0 0 8px;font-size:.95rem}
+#helpToast a{color:#fff;font-weight:700;text-decoration:underline;font-size:.95rem}
+#helpToast button{background:none;border:0;color:#fff;font-size:20px;float:inline-end;cursor:pointer;margin-inline-start:8px;line-height:1.4;min-width:28px;min-height:28px}
+#helpToast.off{opacity:0;visibility:hidden;transform:translateY(12px);pointer-events:none}
+#helpMini{display:flex;align-items:center;justify-content:center;gap:8px;padding:10px 17px;min-height:48px;border:1px solid #D4AC59;border-radius:999px;text-decoration:none;font-size:1rem;font-weight:700;white-space:nowrap;visibility:hidden;animation:shared-help-in 10.5s forwards}
+#helpMini svg{display:block;width:25px;height:25px;flex:none;color:#F4D18C}
+#helpToast{animation:shared-help-out 10.5s forwards}
+#helpToast:hover,#helpToast:focus-within,#helpToast:hover+#helpMini,#helpToast:focus-within+#helpMini{animation-play-state:paused}
+@keyframes shared-help-out{0%,95.24%{opacity:1;visibility:visible;transform:none}100%{opacity:0;visibility:hidden;transform:translateY(12px);pointer-events:none}}
+@keyframes shared-help-in{0%,95.24%{visibility:hidden;opacity:0}100%{visibility:visible;opacity:1}}
+body.help-js #helpToast,body.help-js #helpMini{animation:none!important}
+body.help-js #helpMini{display:none;visibility:visible;opacity:1}
+body.help-js #helpToast.off+#helpMini,body.help-js #helpMini.support-page-shortcut{display:flex}
+#helpMini.support-page-shortcut{visibility:visible;opacity:1;animation:none!important}
+#helpMini:focus-visible,#helpToast a:focus-visible,#helpToast button:focus-visible{outline:3px solid #D4AC59;outline-offset:3px}
+@media(prefers-reduced-motion:reduce){#helpToast{transition:none;animation:shared-help-hide 10s steps(1,end) forwards!important}#helpMini{animation:shared-help-show 10s steps(1,end) forwards!important}}
+@keyframes shared-help-hide{0%{visibility:visible}100%{visibility:hidden;pointer-events:none}}
+@keyframes shared-help-show{0%{visibility:hidden}100%{visibility:visible}}
+@media(max-width:440px){#helpToast,#helpMini{inset-inline-end:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px))}}
+</style>
+<div id="helpToast" hidden role="region" aria-label="المساندة"><button type="button" aria-label="إغلاق" id="closeToast" hidden>×</button><p data-ar="أحد ضايقك أو هددك؟ خبّر شخص تثق فيه." data-en="Is someone bothering you? Tell a trusted adult.">أحد ضايقك أو هددك؟ خبّر شخص تثق فيه.</p><a id="support" href="fay-support-v09.html" data-ar="افتح مساندة طفل" data-en="Open Child Support">افتح مساندة طفل</a></div>
+<a id="helpMini" hidden href="fay-support-v09.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3 8 8 11 5-3 8-6 8-11V5z"/><path d="M12 15c-3.5-2.1-5.5-4-4-5.8 1.2-1.3 3-.6 4 .6 1-1.2 2.8-1.9 4-.6 1.5 1.8-.5 3.7-4 5.8z"/></svg><span data-ar="مساندة طفل" data-en="Child Support">مساندة طفل</span></a>
+
+<script>
+(function(){
+ const toast=document.getElementById('helpToast'),mini=document.getElementById('helpMini'),close=document.getElementById('closeToast');
+ if(!mini)return;
+ document.body.classList.add('help-js');
+ const label=mini.querySelector('span');
+ function sync(){
+   const k=document.documentElement.lang.toLowerCase().startsWith('en')?'en':'ar';
+   const texts=toast?[...toast.querySelectorAll('[data-ar]'),label]:[label];
+   texts.forEach(e=>{if(e.textContent!==e.dataset[k])e.textContent=e.dataset[k]});
+   mini.setAttribute('aria-label',label.dataset[k]);if(close){close.setAttribute('aria-label',k==='ar'?'إغلاق':'Close');close.title=k==='ar'?'إغلاق':'Close'}
+   if(toast){
+     toast.setAttribute('aria-label',k==='ar'?'المساندة':'Support');
+     const q=new URLSearchParams(location.search);
+     let m=q.get('muted')==='1';
+     if(typeof userMuted==='boolean')m=userMuted;
+     else if(typeof muted==='boolean')m=muted;
+     else if(typeof audioWanted==='boolean')m=!audioWanted;
+     const p=new URLSearchParams({lang:k,muted:m?'1':'0'});
+     if(q.get('demo')==='1')p.set('demo','1');
+     const href='fay-support-v09.html?'+p.toString();
+     mini.href=href;toast.querySelector('a').href=href;
+   }
+ }
+ sync();
+ if(typeof MutationObserver!=='undefined')new MutationObserver(sync).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
+ mini.addEventListener('click',sync);
+ if(!toast)return;
+ toast.querySelector('a').addEventListener('click',sync);
+ let visible=false,timer=null;
+ const routePanel=document.getElementById('routePanel');
+ function cancelTimer(){if(timer!==null){clearTimeout(timer);timer=null}}
+ function dismiss(){if(!visible)return;cancelTimer();toast.classList.add('off')}
+ close.hidden=false;
+ close.addEventListener('click',()=>{dismiss();if(visible)mini.focus()});
+ function expire(){if(!visible)return;if(toast.matches(':hover,:focus-within')){timer=setTimeout(expire,1200);return}dismiss()}
+ function updateVisibility(){
+   const on=!!routePanel&&!routePanel.hidden;
+   if(on===visible)return;
+   visible=on;cancelTimer();
+   if(!on){toast.hidden=true;mini.hidden=true;toast.classList.remove('off');return;}
+   toast.classList.remove('off');toast.hidden=false;mini.hidden=false;sync();
+   timer=setTimeout(expire,10000);
+ }
+ if(routePanel&&typeof MutationObserver!=='undefined')new MutationObserver(updateVisibility).observe(routePanel,{attributes:true,attributeFilter:['hidden']});
+ updateVisibility();
+})();
+</script>
+
+<style id="fay-access-menu-style">
+#accessPanel.fay-access-menu{position:fixed!important;inset:auto!important;top:var(--access-top,72px)!important;left:var(--access-left,16px)!important;width:min(340px,calc(100vw - 24px))!important;max-width:none!important;max-height:calc(100dvh - var(--access-top,72px) - 12px);overflow:auto!important;display:block!important;margin:0!important;padding:16px!important;border:1px solid #b5cbbd!important;border-radius:19px!important;background:#faf8ef!important;box-shadow:0 14px 44px #103f3538!important;z-index:1200!important;text-align:start!important;color:#164537!important;box-sizing:border-box}
+#accessPanel.fay-access-menu[hidden]{display:none!important}
+#accessPanel .fay-access-heading{font:inherit;font-size:1.12rem;font-weight:850;margin:0;padding:0;color:#103f35}
+#accessPanel .fay-access-top{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0 0 12px}
+#accessPanel .fay-access-group{margin:10px 0 0;padding-block-start:10px;border-top:1px solid #d3e0d5;display:grid;gap:6px}
+#accessPanel .fay-access-label{font-size:.8rem;font-weight:800;color:#375e50;margin:1px 0 3px}
+#accessPanel button.fay-access-row,#accessPanel a.fay-access-row{display:flex!important;align-items:center;gap:10px;width:100%;min-height:42px;padding:9px 12px!important;box-sizing:border-box;margin:0!important;border:1px solid #ccddd0!important;border-radius:10px!important;text-align:start;font:inherit;font-size:.93rem;font-weight:600;background:#f1f5ed!important;color:#164537!important;text-decoration:none;cursor:pointer}
+#accessPanel .fay-access-row:is(:hover,:focus-visible){border-color:#b9954d!important;background:#e1eee0!important}
+#accessPanel button.fay-access-row[aria-pressed="true"]{background:#21785c!important;color:white!important;border-color:#21785c!important}
+#accessPanel .fay-access-close{border:0!important;margin:0!important;padding:0!important;background:transparent!important;color:#164537!important;font-size:25px;line-height:1;width:35px;height:35px;border-radius:50%;cursor:pointer}
+#accessPanel .fay-access-icon{width:25px;height:25px;display:grid;place-items:center;flex:none;border-radius:7px;color:#21785c;font-size:.85rem;font-weight:800;border:1px solid #a2c2b1}
+#accessPanel .fay-access-future{padding:7px 10px;color:#576e64;font-size:.83rem;display:flex;justify-content:space-between;gap:9px}
+#accessPanel .fay-access-future span:last-child{color:#7c602b;font-weight:700}
+</style>
+
+<script id="fay-access-menu-script">
+(function(){
+var panel=document.getElementById('accessPanel'),trigger=document.getElementById('access')||document.getElementById('accessBtn'),cc=document.getElementById('cc')||document.getElementById('captionBtn');
+if(!panel||!trigger)return;
+var size=document.getElementById('size')||document.getElementById('textBtn'),contrast=document.getElementById('contrast')||document.getElementById('contrastBtn'),motion=document.getElementById('motion')||document.getElementById('motionBtn');
+var lang=()=>document.documentElement.lang==='en'?'en':'ar';
+function el(tag,cls,ar,en){var n=document.createElement(tag);if(cls)n.className=cls;if(ar){n.dataset.fayAr=ar;n.dataset.fayEn=en;n.textContent=lang()==='en'?en:ar}return n}
+var heading=el('h3','fay-access-heading','إمكانية الوصول','Accessibility');heading.id='fayAccessTitle';
+var top=el('div','fay-access-top'),close=el('button','fay-access-close');close.type='button';close.textContent='×';top.append(heading,close);
+function group(ar,en){var g=el('section','fay-access-group');g.append(el('div','fay-access-label',ar,en));return g}
+function row(tag,icon,ar,en){var n=el(tag,'fay-access-row'),i=el('span','fay-access-icon'),label=el('span','',ar,en);i.textContent=icon;i.setAttribute('aria-hidden','true');n.append(i,label);if(tag==='button')n.type='button';return n}
+var hearing=group('الصم وضعاف السمع','Deaf and hard of hearing'),captions=row('button','CC','عرض النصوص الصوتية','Show audio text');hearing.append(captions);
+var future=el('div','fay-access-future');future.append(el('span','','لغة الإشارة','Sign language'),el('span','','قريبًا','Coming soon'));hearing.append(future);
+var speech=group('صعوبات النطق والتواصل','Speech and communication'),write=row('a','⌨','التواصل بالكتابة','Communicate by typing');speech.append(write);
+var visual=group('تخصيص العرض','Display preferences');
+[size,contrast,motion].forEach(b=>{if(b){b.classList.add('fay-access-row');if(!b.hasAttribute('aria-pressed'))b.setAttribute('aria-pressed','false');visual.append(b);b.addEventListener('click',()=>{setTimeout(()=>{if(b===size){var root=document.documentElement;var on=root.classList.contains('large-text')||parseFloat(root.style.getPropertyValue('--scale')||'1')>1;b.setAttribute('aria-pressed',String(on))}else{var body=document.body,root=document.documentElement;var classes=b===contrast?['contrast','high-contrast']:['reduced','reduce-motion'];b.setAttribute('aria-pressed',String(classes.some(c=>body.classList.contains(c)||root.classList.contains(c))))}},0)})}});
+panel.replaceChildren(top,hearing,speech,visual);panel.classList.add('fay-access-menu');panel.setAttribute('role','region');panel.setAttribute('aria-labelledby',heading.id);document.body.appendChild(panel);
+function sync(){
+ panel.querySelectorAll('[data-fay-ar]').forEach(n=>n.textContent=lang()==='en'?n.dataset.fayEn:n.dataset.fayAr);
+ close.setAttribute('aria-label',lang()==='en'?'Close accessibility options':'إغلاق خيارات الوصول');
+ var p=new URLSearchParams(location.search),q=new URLSearchParams({lang:lang(),muted:p.get('muted')==='1'?'1':'0',input:'text'});if(p.get('demo')==='1')q.set('demo','1');write.href='fay-explore-v20.html?'+q.toString();
+}
+function place(){if(panel.hidden)return;var r=trigger.getBoundingClientRect(),w=Math.min(340,window.innerWidth-24);panel.style.setProperty('--access-left',Math.max(12,Math.min(r.left,window.innerWidth-w-12))+'px');panel.style.setProperty('--access-top',Math.max(12,Math.min(r.bottom+11,window.innerHeight-160))+'px')}
+function hide(focus){panel.hidden=true;trigger.setAttribute('aria-expanded','false');if(focus)trigger.focus({preventScroll:true})}
+close.addEventListener('click',()=>hide(true));
+captions.addEventListener('click',()=>{hide(false);if(cc){if(cc.getAttribute('aria-pressed')!=='true')cc.click();else cc.focus({preventScroll:true})}});
+trigger.addEventListener('click',()=>{sync();place();if(!panel.hidden)close.focus({preventScroll:true})});
+document.addEventListener('pointerdown',e=>{if(!panel.hidden&&!panel.contains(e.target)&&!trigger.contains(e.target))hide(false)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!panel.hidden){hide(true);e.preventDefault()}});
+window.addEventListener('resize',place);window.addEventListener('scroll',place,{passive:true});
+if(typeof MutationObserver!=='undefined'){new MutationObserver(()=>{place()}).observe(panel,{attributes:true,attributeFilter:['hidden']});new MutationObserver(sync).observe(document.documentElement,{attributes:true,attributeFilter:['lang']})}
+trigger.setAttribute('aria-controls','accessPanel');sync();
+// A deliberate choice of written communication opens the actual text-input mode.
+if(new URLSearchParams(location.search).get('input')==='text'&&location.pathname.endsWith('fay-explore-v20.html')){var textMode=document.querySelector('[data-mode="text"]');if(textMode)textMode.click()}
+})();
+</script>
+</body><script id="fay-demo-stats">(function(){if(!/^https?:$/.test(location.protocol)||new URLSearchParams(location.search).get('demo')!=='1')return;function send(event,item){fetch('api.php?action=demo',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({event,item,language:document.documentElement.lang==='en'?'en':'ar',synthetic:true})}).catch(()=>{})}send('page_open','pathways');document.addEventListener('click',function(e){var b=e.target.closest('button,a');if(!b)return;var m={size:'larger_text',textBtn:'larger_text',contrast:'contrast',contrastBtn:'contrast',motion:'reduced_motion',motionBtn:'reduced_motion',cc:'captions',captionBtn:'captions'};var k=m[b.id];if(!k&&b.closest('#accessPanel')){var t=b.textContent;if(/عرض النصوص الصوتية|Show audio text/.test(t))k='captions';if(/التواصل بالكتابة|Communicate by typing/.test(t))k='writing'}if(k)send('access',k)})})();</script></html>

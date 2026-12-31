@@ -1,0 +1,12 @@
+config.local.php
+fay-ai-config.php
+fay-agent-config.php
+setup-key.txt
+.env
+.env.*
+*.log
+*.lock
+*.cache
+*.sql
+*.sqlite
+*.sqlite3

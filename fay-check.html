@@ -1,0 +1,362 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>فَيْء | الفحص</title><style>
+:root{--green:#103F35;--leaf:#21785C;--cream:#F7F2E8;--gold:#D4AC59;--mint:#B9DFC9;--scale:1}
+*{box-sizing:border-box}html{font-size:calc(16px * var(--scale));scroll-behavior:smooth}body{margin:0;font-family:"Tajawal","Segoe UI",Tahoma,Arial,sans-serif;background:linear-gradient(180deg,#F7F2E8 0%,#e0eee2 38%,#a4c9b7 72%,#103F35 100%);color:var(--green);min-height:100vh}button,textarea,a{font:inherit}button,a{-webkit-tap-highlight-color:transparent}button{cursor:pointer}a{color:inherit;text-decoration:none}button:focus-visible,a:focus-visible,textarea:focus-visible{outline:3px solid #b58b3c;outline-offset:3px}[hidden]{display:none!important}
+.wrapper{max-width:1120px;margin:auto;padding:24px 24px 0}.top{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-bottom:24px}.fh-logo{display:flex;align-items:center;gap:10px;font-size:1.25rem;font-weight:800}.fh-logo svg{width:65px;height:55px}.tools{display:flex;align-items:center;gap:8px;direction:ltr}.tool{position:relative;display:grid;place-items:center;border:0;background:#21785C;color:#fffdf7;width:44px;height:44px;border-radius:50%;font-weight:700}.tool svg{width:23px;height:23px}.tool.lang{width:auto;border-radius:26px;padding:0 17px}.tool[aria-pressed="true"]{box-shadow:0 0 0 2px #D4AC59 inset}.sound-wave,.sound-progress{display:none}.speaking #sound .sound-wave{display:block}.speaking #sound>svg:first-child{display:none}.access{flex-basis:100%;display:flex;gap:9px;justify-content:flex-end;flex-wrap:wrap}.access button{background:#fffdf7;border:1px solid #9eb5a8;border-radius:10px;color:var(--green);padding:10px}.sound-note{border:0;background:transparent}
+.back{display:inline-flex;font-size:.92rem;font-weight:700;margin:4px 0 18px;padding:6px 0}
+.hero{position:relative;overflow:hidden;isolation:isolate;background:linear-gradient(120deg,#2b8266,#145342 65%,#123f35);border-radius:28px;display:grid;grid-template-columns:1.2fr .8fr;align-items:center;min-height:280px;padding:32px 54px;color:var(--cream);gap:24px}
+.hero:before,.hero:after{content:"";position:absolute;z-index:-1;border-radius:50%;width:460px;height:460px;background:#d0e8d5;opacity:.07;inset-inline-end:-70px;top:-240px}.hero:after{top:auto;bottom:-330px;inset-inline-end:auto;inset-inline-start:-80px}
+.hero h1{color:#f4d18c;font-size:clamp(2.1rem,4.8vw,3.3rem);margin:0 0 12px;line-height:1.34}.hero p{font-size:1.05rem;line-height:1.85;margin:8px 0}.hero .start{display:inline-flex;background:#F7F2E8;color:#103F35;border-radius:12px;border:0;padding:12px 20px;font-weight:750;margin-top:14px}.hero-art{position:relative;width:min(100%,280px);height:230px;margin:auto;display:grid;place-items:center}.hero-umbrella{position:absolute;width:100%;top:0;z-index:1}.robot{position:absolute;width:69%;top:42px;height:190px}.robot{animation:bob 4s ease-in-out infinite}.talk-mouth{display:none}.speaking .mouth{display:none}.speaking .talk-mouth{display:block;animation:talk .3s infinite alternate;transform-origin:110px 91px}@keyframes bob{50%{transform:translateY(-6px)}}@keyframes talk{to{transform:scaleY(.35)}}
+.consult.soon-panel{margin:0;padding:46px 12px 52px;text-align:center}.soon-panel h2{color:#103F35;font-size:clamp(2.15rem,5.4vw,3.5rem);font-weight:850;line-height:1.5;margin:0;text-shadow:0 1px 0 #ffffff36}
+.advice-emblem{color:#F4D18C;display:flex;width:56px;height:56px;margin-bottom:5px;align-items:center;justify-content:center}.advice-emblem svg{width:100%;height:100%}
+.footer{text-align:center;padding:28px 0 84px;color:#f7f2e8}.footer .fh-logo{justify-content:center;font-size:1.45rem}.footer .fh-logo svg{width:85px;height:70px}.footer .tree{fill:#B9DFC9}.footer .tree path[stroke]{stroke:#B9DFC9}.footer .child path{fill:#B9DFC9}.tagline{color:#f4d18c;font-weight:700}.footer p{line-height:1.7}
+.high-contrast{background:#fff;color:#103F35}.high-contrast .footer{color:#103F35}.high-contrast .footer .tagline{color:#103F35}.high-contrast .chat,.high-contrast .topics{border:2px solid #103F35}.reduce-motion *{animation:none!important;transition:none!important;scroll-behavior:auto!important}@media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}}
+@media(max-width:760px){.wrapper{padding:18px 15px 0}.consult-grid{grid-template-columns:1fr}.topics{order:-1;display:grid;grid-template-columns:1fr 1fr;gap:8px}.topics h3{grid-column:1/-1}.hero{padding:28px;grid-template-columns:1fr;text-align:center;gap:8px}.hero-art{height:200px;width:240px}.robot{height:160px;top:38px}.hero .start{margin:8px auto}.top{gap:9px;flex-wrap:wrap}.fh-logo{font-size:1rem;gap:6px}.fh-logo svg{width:48px;height:44px}.tools{gap:6px}.tool{width:37px;height:37px}.tool.lang{padding:0 12px}.message{max-width:94%}}
+@media(max-width:420px){.wrapper{padding:14px 12px 0}.hero{padding:22px 17px}.hero-art{height:175px;width:207px}.robot{height:142px;top:32px}.topics{padding:12px}.topic{font-size:.88rem;padding:10px 8px;gap:7px}.topic svg{width:21px}.messages{padding:13px}.composer{padding:12px}.chat-top{padding:12px}.composer-bottom .action{padding:10px 12px}}
+/* FAY shared child-support widget */
+#helpToast,#helpMini{position:fixed;z-index:50;inset-inline-end:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));background:#21785C;color:#fff;box-shadow:0 8px 24px #0003;font-family:"Tajawal","Segoe UI",Tahoma,Arial,sans-serif;line-height:1.6;box-sizing:border-box}
+#helpToast{width:min(320px,calc(100vw - 32px));padding:14px 16px;border:1px solid #D4AC59;border-radius:16px;transition:opacity .5s,transform .5s,visibility .5s}
+#helpToast p{margin:0 0 8px;font-size:.95rem}
+#helpToast a{color:#fff;font-weight:700;text-decoration:underline;font-size:.95rem}
+#helpToast button{background:none;border:0;color:#fff;font-size:20px;float:inline-end;cursor:pointer;margin-inline-start:8px;line-height:1.4;min-width:28px;min-height:28px}
+#helpToast.off{opacity:0;visibility:hidden;transform:translateY(12px);pointer-events:none}
+#helpMini{display:flex;align-items:center;justify-content:center;gap:8px;padding:10px 17px;min-height:48px;border:1px solid #D4AC59;border-radius:999px;text-decoration:none;font-size:1rem;font-weight:700;white-space:nowrap;visibility:hidden;animation:shared-help-in 10.5s forwards}
+#helpMini svg{display:block;width:25px;height:25px;flex:none;color:#F4D18C}
+#helpToast{animation:shared-help-out 10.5s forwards}
+#helpToast:hover,#helpToast:focus-within,#helpToast:hover+#helpMini,#helpToast:focus-within+#helpMini{animation-play-state:paused}
+@keyframes shared-help-out{0%,95.24%{opacity:1;visibility:visible;transform:none}100%{opacity:0;visibility:hidden;transform:translateY(12px);pointer-events:none}}
+@keyframes shared-help-in{0%,95.24%{visibility:hidden;opacity:0}100%{visibility:visible;opacity:1}}
+body.help-js #helpToast,body.help-js #helpMini{animation:none!important}
+body.help-js #helpMini{display:none;visibility:visible;opacity:1}
+body.help-js #helpToast.off+#helpMini,body.help-js #helpMini.support-page-shortcut{display:flex}
+#helpMini.support-page-shortcut{visibility:visible;opacity:1;animation:none!important}
+#helpMini:focus-visible,#helpToast a:focus-visible,#helpToast button:focus-visible{outline:3px solid #D4AC59;outline-offset:3px}
+@media(prefers-reduced-motion:reduce){#helpToast{transition:none;animation:shared-help-hide 10s steps(1,end) forwards!important}#helpMini{animation:shared-help-show 10s steps(1,end) forwards!important}}
+@keyframes shared-help-hide{0%{visibility:visible}100%{visibility:hidden;pointer-events:none}}
+@keyframes shared-help-show{0%{visibility:hidden}100%{visibility:visible}}
+@media(max-width:440px){#helpToast,#helpMini{inset-inline-end:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px))}}
+
+
+.hero-art{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;width:min(100%,255px);height:auto;gap:0;animation:bob 4s ease-in-out infinite}
+.hero-art .hero-umbrella{display:block;position:static;width:100%;height:auto;z-index:auto;flex-shrink:0;overflow:visible}
+.hero-art .robot{display:block;position:static;width:60%;height:auto;animation:none;flex-shrink:0;overflow:visible;margin-top:-2px}
+@media(max-width:760px){.hero-art{width:min(100%,220px);height:auto}.hero-art .robot{height:auto;width:60%}.advice-emblem{margin:0 auto 5px}.consult.soon-panel{padding:35px 10px 42px}}
+@media(max-width:420px){.hero-art{width:min(100%,195px);height:auto}.hero-art .robot{height:auto}.advice-emblem{width:47px;height:47px}}
+.ai-panel{margin:30px 0;background:#f7f2e8;border:1px solid #b8d0bf;padding:clamp(16px,4vw,36px);border-radius:24px}.ai-panel h2{margin:0 0 8px;color:#103f35}.ai-panel p{line-height:1.8}.ai-types{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:22px 0}.ai-type{background:#e7eee7;border-radius:14px;padding:16px 10px;text-align:center;color:#526358}.ai-type small{display:block;margin-top:6px}.ai-enabled{background:#d1eadb;color:#103f35;border:2px solid #21785c}.ai-panel label{display:block;font-weight:700;margin-bottom:8px}.ai-panel select{width:100%;padding:14px;border:1px solid #96b8a3;background:#fff;color:#103f35;border-radius:12px;font:inherit}.ai-button{display:block;width:100%;margin-top:12px;border:0;border-radius:12px;padding:14px;background:#21785c;color:white;font-weight:700}.ai-button:disabled{opacity:.6;cursor:wait}.ai-result{margin-top:20px;padding:18px;border-radius:14px;background:#e7eee7;border-inline-start:6px solid #73887c}.ai-result[data-level=low]{background:#d6eddd;border-color:#21785c}.ai-result[data-level=review]{background:#fff0ce;border-color:#b78324}.ai-result[data-level=risk]{background:#fbe4de;border-color:#ad4a3c}.ai-result h3{margin:0}.ai-result p{margin:8px 0}.ai-note{font-size:.9rem;color:#526358}@media(max-width:600px){.ai-types{grid-template-columns:repeat(2,minmax(0,1fr))}}.high-contrast .ai-panel{border:2px solid #103f35}.high-contrast .ai-note{color:#103f35}
+.ai-type{border:2px solid transparent;display:grid;justify-items:center;gap:8px;align-content:center;font:inherit;min-height:100px;cursor:pointer}.ai-type svg{width:30px;height:30px}.ai-type.ai-enabled{border-color:#21785c}.ai-type:disabled{opacity:.65;cursor:wait}.ai-panel input{font:inherit;width:100%;border:1px solid #96b8a3;background:white;color:#103f35;padding:14px;border-radius:12px}.ai-link-examples{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.ai-link-examples button{border:1px solid #96b8a3;border-radius:12px;padding:8px 12px;background:#e6eee4;color:#103f35}#aiPreview{margin-top:16px;background:#e6eee4;border-radius:18px;padding:12px;text-align:center}#aiPreview img,#aiPreview video{width:min(100%,580px);border-radius:12px;display:block;margin:auto}#aiPreviewCaption{font-size:.9rem;margin:8px 0 0}.ai-result small{overflow-wrap:anywhere}.agent-settings{background:#e7eee7;border-radius:14px;padding:14px;margin:16px 0}.agent-settings select{background:#fff}.ai-secondary{width:100%;padding:11px;border:1px solid #21785c;border-radius:12px;background:transparent;color:#21785c;margin-top:9px;font-weight:700}.ai-secondary:disabled{opacity:.6}.ai-note a{text-decoration:underline;font-weight:700}</style></head><body><div class="wrapper"><header class="top"><div class="fh-logo"><svg viewBox="0 0 240 190"><ellipse class="shadow" cx="120" cy="176" fill="#b6d7c5" rx="99" ry="11"></ellipse><g class="tree" fill="#21785C"><path d="M8 91Q15 54 51 43Q62 10 108 19Q145 -3 171 28Q218 34 232 91Q120 62 8 91Z"></path><path d="M111 75Q97 127 64 165" fill="none" stroke="#21785C" stroke-linecap="round" stroke-width="16"></path></g><g class="child"><circle cx="148" cy="112" fill="#c9a052" r="15"></circle><path d="M118 170V158a30 30 0 0 1 60 0v12Z" fill="#21785C"></path></g></svg><span>فَيْء | <bdi>FAY’</bdi></span></div><div class="tools">
+<button class="tool" id="access" aria-label="إمكانية الوصول" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="4" r="2"/><path d="m4 8 8 2 8-2m-8 2v5m0 0-4 6m4-6 4 6"/></svg></button><button class="tool" id="sound" aria-label="تشغيل الصوت" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 9h4l5-4v14l-5-4H3z M16 8q5 4 0 8 M19 5q8 7 0 14"/></svg><svg class="sound-wave" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6"/><path d="M8 6v12"/><path d="M12 4v16"/><path d="M16 7v10"/><path d="M20 9v6"/></svg><svg class="sound-progress" viewBox="0 0 44 44" aria-hidden="true"><circle class="ring-track" cx="22" cy="22" r="19.5"/><circle id="playSoundProgress" class="ring-value" cx="22" cy="22" r="19.5" pathLength="100"/></svg></button><button class="tool" id="cc" aria-label="النص الصوتي" aria-pressed="true">CC</button><button class="tool lang" id="language">EN | عربي</button></div><div class="access" id="accessPanel" hidden><button id="size" data-ar="تكبير الخط" data-en="Larger text">تكبير الخط</button><button id="contrast" data-ar="تباين أعلى" data-en="High contrast">تباين أعلى</button><button id="motion" data-ar="تقليل الحركة" data-en="Reduce motion">تقليل الحركة</button></div><button type="button" id="soundNote" class="sound-note" aria-live="polite" hidden></button></header><main>
+<a id="back" class="back" href="fay-explore-v20.html?view=pathways" data-ar="→ العودة لاختيار المسارات" data-en="← Back to pathways">→ العودة لاختيار المسارات</a>
+<section class="hero"><div><div class="eyebrow"><svg viewBox="0 0 48 48" fill="none" stroke="#F4D18C" stroke-width="3" stroke-linecap="round" aria-hidden="true"><circle cx="20" cy="20" r="11"/><path d="m28 28 11 11"/></svg><span data-ar="عالم فَيْء الآمن" data-en="FAY’ digital safety">عالم فَيْء الآمن</span></div><h1 data-ar="الفحص" data-en="Check">الفحص</h1><h2 data-ar="تبغى تتأكد من محتوى شفته؟" data-en="Want to check something you saw online?">تبغى تتأكد من محتوى شفته؟</h2><p data-ar="جرّب فحص النصوص والصور ولقطات الفيديو والروابط باستخدام أمثلة تعليمية آمنة." data-en="Try screening text, images, video frames and links with safe educational examples.">جرّب فحص النصوص والصور ولقطات الفيديو والروابط باستخدام أمثلة تعليمية آمنة.</p></div><div class="hero-art" aria-hidden="true"><svg class="hero-umbrella" viewBox="0 0 300 100" aria-hidden="true"><path d="M12 88 Q25 10 150 10 Q275 10 288 88 Q253 65 219 88 Q184 65 150 88 Q116 65 81 88 Q47 65 12 88Z" fill="#B9DFC9"/><path d="M150 10 Q100 30 81 88 M150 10 Q200 30 219 88" fill="none" stroke="#21785C" stroke-opacity=".4" stroke-width="2"/><circle cx="150" cy="9" r="5" fill="#D4AC59"/></svg><svg class="robot" aria-hidden="true" viewBox="0 0 220 280"><defs><linearGradient id="shell" x2=".8" y2="1"><stop stop-color="#f4f8f4"></stop><stop offset="1" stop-color="#a9c3b6"></stop></linearGradient><linearGradient id="face" x2=".5" y2="1"><stop stop-color="#31564b"></stop><stop offset="1" stop-color="#142f29"></stop></linearGradient></defs><ellipse cx="110" cy="269" fill="#bfd2c4" rx="68" ry="9"></ellipse><path d="M79 218V252M141 218V252" stroke="#30554b" stroke-width="25"></path><rect fill="url(#shell)" height="19" rx="10" width="46" x="58" y="245"></rect><rect fill="url(#shell)" height="19" rx="10" width="46" x="118" y="245"></rect><path d="M55 145Q23 168 36 199" fill="none" stroke="#30554b" stroke-linecap="round" stroke-width="24"></path><path class="arm" d="M170 150Q207 132 198 92" fill="none" stroke="#30554b" stroke-linecap="round" stroke-width="24"></path><rect fill="url(#shell)" height="104" rx="45" stroke="#a6c1b3" width="118" x="51" y="128"></rect><rect fill="#30554b" height="48" rx="13" width="56" x="82" y="151"></rect><path d="M94 169Q110 153 126 169Q110 164 94 169" fill="#c4a46c"></path><circle cx="110" cy="178" fill="#c4a46c" r="5"></circle><path d="M110 26V12" stroke="#30554b" stroke-width="6"></path><circle cx="110" cy="9" fill="#c4a46c" r="8"></circle><rect fill="url(#shell)" height="119" rx="45" stroke="#a6c1b3" stroke-width="2" width="188" x="16" y="24"></rect><rect fill="url(#face)" height="86" rx="37" width="156" x="32" y="40"></rect><g class="eyes" fill="#c0efd4"><rect height="29" rx="8" width="16" x="61" y="61"></rect><rect height="29" rx="8" width="16" x="143" y="61"></rect></g><path class="mouth" d="M98 86Q110 111 122 86" fill="none" stroke="#c0efd4" stroke-linecap="round" stroke-width="7"></path><ellipse class="talk-mouth" cx="110" cy="91" rx="12" ry="8" fill="#c0efd4"/></svg></div></section>
+<section class="ai-panel" id="consult" aria-labelledby="consultTitle">
+<h2 id="consultTitle" data-ar="وكيل فَيْء الذكي" data-en="FAY Smart Agent">وكيل فَيْء الذكي</h2>
+
+<p data-ar="اختر نوع المحتوى ومثالًا تعليميًا. الفحص الأساسي لا يحلل العمر، ولا ترفع هذه النسخة ملفات أو محادثات الأطفال الخاصة." data-en="Choose a content type and an educational example. Basic screening does not analyze age. This demo does not upload children’s private media or conversations.">اختر نوع المحتوى ومثالًا تعليميًا. الفحص الأساسي لا يحلل العمر، ولا ترفع هذه النسخة ملفات أو محادثات الأطفال الخاصة.</p>
+<div class="ai-types" role="group" aria-label="Content type">
+<button class="ai-type ai-enabled" type="button" data-mode="text" aria-pressed="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M4 5h16M4 10h16M4 15h11M4 20h8"/></svg><b data-ar="النصوص" data-en="Text">النصوص</b></button>
+<button class="ai-type" type="button" data-mode="image" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8" cy="8" r="2"/><path d="m3 18 7-7 4 4 3-3 4 4"/></svg><b data-ar="الصور" data-en="Images">الصور</b></button>
+<button class="ai-type" type="button" data-mode="link" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="m10 13 4-4M8 16l-1 1a4 4 0 0 1-6-6l5-5a4 4 0 0 1 6 0M16 8l1-1a4 4 0 0 1 6 6l-5 5a4 4 0 0 1-6 0" transform="translate(1 1) scale(.9)"/></svg><b data-ar="الروابط" data-en="Links">الروابط</b></button>
+<button class="ai-type" type="button" data-mode="video" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="m10 8 6 4-6 4z"/></svg><b data-ar="الفيديو" data-en="Video">الفيديو</b></button>
+</div>
+<div id="aiSamplePanel">
+<label for="aiSample" data-ar="اختر مثالًا:" data-en="Choose an example:">اختر مثالًا:</label>
+<select id="aiSample"></select>
+<div id="aiPreview" hidden><img id="aiPreviewImage" alt="Educational illustration" hidden><video id="aiPreviewVideo" controls muted playsinline preload="metadata" hidden></video><p id="aiPreviewCaption"></p></div>
+</div>
+<div id="aiLinkPanel" hidden>
+<label for="aiLink" data-ar="ألصق الرابط أو اختر مثالًا" data-en="Paste a URL or choose an example">ألصق الرابط أو اختر مثالًا</label>
+<input id="aiLink" type="text" inputmode="url" maxlength="2048" autocomplete="off" spellcheck="false" dir="ltr" placeholder="https://school.example/lesson">
+<div class="ai-link-examples"><button type="button" data-url="https://school.example/lesson" data-ar="مثال تعليمي" data-en="Learning example">مثال تعليمي</button><button type="button" data-url="http://school.example/lesson" data-ar="اتصال غير مشفّر" data-en="Unencrypted connection">اتصال غير مشفّر</button><button type="button" data-url="https://school.example@account.example/verify" data-ar="عنوان مضلّل" data-en="Misleading address">عنوان مضلّل</button></div>
+<p class="ai-note" data-ar="يُفحص شكل الرابط على جهازك. للباحث فقط، يمكن التحقق من سمعة النطاق أو تصنيف تطبيق App Store؛ لا نرسل مسار الرابط أو بياناته الخاصة." data-en="URL structure is checked on-device. Researcher mode can also check the domain or App Store rating; private URL paths are not sent.">يُفحص شكل الرابط على جهازك. للباحث فقط، يمكن التحقق من سمعة النطاق أو تصنيف تطبيق App Store؛ لا نرسل مسار الرابط أو بياناته الخاصة.</p>
+</div>
+<button id="aiBasic" type="button" class="ai-button" data-ar="افحص المحتوى" data-en="Check content">افحص المحتوى</button>
+<p class="ai-note" data-ar="فحص تجريبي بالذكاء الاصطناعي للنصوص والصور واللقطات؛ وفحص محلي لشكل الرابط فقط." data-en="AI demo screening for text, images and frames; local URL structure checks only for links.">فحص تجريبي بالذكاء الاصطناعي للنصوص والصور واللقطات؛ وفحص محلي لشكل الرابط فقط.</p>
+<div id="aiResult" role="status" aria-live="polite" class="ai-result" hidden><h3 id="aiTitle"></h3><p id="aiAdvice"></p><small id="aiEngine"></small></div>
+<details id="aiStaffNote" class="agent-settings"><summary data-ar="الفحص المتقدم — للباحث فقط (غير متاح حاليًا)" data-en="Advanced screening — researcher only (currently unavailable)">الفحص المتقدم — للباحث فقط (غير متاح حاليًا)</summary>
+<p class="ai-note" data-ar="الفحص المتقدم قيد التهيئة. يُستخدم في الاختبارات البحثية فقط." data-en="Advanced screening is being configured. It is for researcher testing only.">الفحص المتقدم قيد التهيئة. يُستخدم في الاختبارات البحثية فقط.</p>
+<div class="agent-settings"><label for="aiAge" data-ar="الفئة العمرية (للتجربة)" data-en="Age group (demo)">الفئة العمرية (للتجربة)</label><select id="aiAge"><option value="" data-ar="اختر الفئة العمرية" data-en="Choose age group">اختر الفئة العمرية</option><option value="4-6">4–6</option><option value="7-9">7–9</option><option value="10-12">10–12</option><option value="13-17">13–17</option></select></div><button type="button" id="aiScan" class="ai-secondary" data-ar="اختبار الفحص المتقدم" data-en="Test advanced screening">اختبار الفحص المتقدم</button>
+<p class="ai-note"><a href="research.php" data-ar="دخول الباحث" data-en="Researcher login">دخول الباحث</a></p></details>
+
+
+<p class="ai-note" data-ar="النتائج استرشادية وليست ضمانًا للأمان. إذا ضايقك شيء، اطلب المساعدة من شخص بالغ تثق به." data-en="Results are guidance, not a guarantee of safety. If something worries you, ask a trusted adult for help.">النتائج استرشادية وليست ضمانًا للأمان. إذا ضايقك شيء، اطلب المساعدة من شخص بالغ تثق به.</p>
+</section>
+</main><footer class="footer reveal-item"><div class="fh-logo"><svg viewBox="0 0 240 190"><ellipse class="shadow" cx="120" cy="176" fill="#b6d7c5" rx="99" ry="11"></ellipse><g class="tree" fill="#21785C"><path d="M8 91Q15 54 51 43Q62 10 108 19Q145 -3 171 28Q218 34 232 91Q120 62 8 91Z"></path><path d="M111 75Q97 127 64 165" fill="none" stroke="#21785C" stroke-linecap="round" stroke-width="16"></path></g><g class="child"><circle cx="148" cy="112" fill="#c9a052" r="15"></circle><path d="M118 170V158a30 30 0 0 1 60 0v12Z" fill="#21785C"></path></g></svg><span>فَيْء | <bdi>FAY’</bdi></span></div><p class="tagline" data-ar="أمانٌ يحتضن، ووعيٌ يحمي." data-en="Safety that embraces. Awareness that protects.">أمانٌ يحتضن، ووعيٌ يحمي.</p><p class="copyright" data-ar="جميع الحقوق محفوظة لمنصة فَيْء © 2026" data-en="© 2026 FAY’. All rights reserved.">جميع الحقوق محفوظة لمنصة فَيْء © 2026</p></footer></div><div id="helpToast" role="region" aria-label="المساندة"><button type="button" aria-label="إغلاق" id="closeToast" hidden>×</button><p data-ar="أحد ضايقك أو هددك؟ خبّر شخص تثق فيه." data-en="Is someone bothering you? Tell a trusted adult.">أحد ضايقك أو هددك؟ خبّر شخص تثق فيه.</p><a id="support" href="fay-support-v09.html" data-ar="افتح مساندة طفل" data-en="Open Child Support">افتح مساندة طفل</a></div>
+<a id="helpMini" href="fay-support-v09.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3 8 8 11 5-3 8-6 8-11V5z"/><path d="M12 15c-3.5-2.1-5.5-4-4-5.8 1.2-1.3 3-.6 4 .6 1-1.2 2.8-1.9 4-.6 1.5 1.8-.5 3.7-4 5.8z"/></svg><span data-ar="مساندة طفل" data-en="Child Support">مساندة طفل</span></a>
+<script>
+const $=id=>document.getElementById(id),params=new URLSearchParams(location.search);let lang=params.get('lang')==='en'?1:0,muted=params.get('muted')==='1',scale=0;
+const tr=(ar,en)=>lang?en:ar;
+function url(page,back=false){const q=new URLSearchParams({lang:lang?'en':'ar',muted:muted?'1':'0'});if(back)q.set('view','pathways');if(params.get('demo')==='1')q.set('demo','1');return page+'?'+q.toString()}
+function stopVoice(){if('speechSynthesis'in window)window.speechSynthesis.cancel();document.body.classList.remove('speaking')}
+function notice(text){$('soundNote').textContent=text;$('soundNote').hidden=!text}
+function intro(){return tr('يا هلا في مسار الفحص! اختر مثالًا تعليميًا وتعرّف على إرشادات السلامة.','Welcome to the Check pathway! Choose an educational example and learn about online safety.')}
+function speak(){if(muted)return;if(!('speechSynthesis'in window)){notice(tr('الصوت غير متاح على هذا الجهاز.','Audio is unavailable on this device.'));return}const voices=window.speechSynthesis.getVoices().filter(v=>v.localService&&v.lang.toLowerCase().startsWith(lang?'en':'ar')),v=voices.find(v=>v.lang==='ar-SA')||voices[0];if(!v){notice(tr('الصوت المحلي غير متاح.','Local audio is unavailable.'));return}stopVoice();const u=new SpeechSynthesisUtterance(intro());u.voice=v;u.lang=v.lang;u.rate=.94;u.onstart=()=>document.body.classList.add('speaking');u.onend=u.onerror=()=>document.body.classList.remove('speaking');window.speechSynthesis.speak(u)}
+function sync(){document.documentElement.lang=lang?'en':'ar';document.documentElement.dir=lang?'ltr':'rtl';document.title=tr('فَيْء | الفحص','FAY’ | Check');document.querySelectorAll('[data-ar]').forEach(e=>e.textContent=e.dataset[lang?'en':'ar']);$('language').textContent=tr('EN | عربي','العربية | EN');$('sound').setAttribute('aria-pressed',String(!muted));$('sound').setAttribute('aria-label',tr(muted?'تشغيل الصوت':'استمع أو اكتم الصوت',muted?'Enable sound':'Listen or mute sound'));$('cc').setAttribute('aria-label',tr('عرض النص الترحيبي','Show welcome text'));$('access').setAttribute('aria-label',tr('إمكانية الوصول','Accessibility'));$('back').href=url('fay-explore-v20.html',true);$('helpMini').href=url('fay-support-v09.html');$('support').href=url('fay-support-v09.html')}
+$('language').onclick=()=>{stopVoice();lang=1-lang;notice('');sync()};
+$('sound').onclick=()=>{if(document.body.classList.contains('speaking')){muted=true;stopVoice()}else{muted=false;speak()}sync()};
+$('cc').setAttribute('aria-pressed','false');$('cc').onclick=()=>{const visible=$('cc').getAttribute('aria-pressed')==='true';$('cc').setAttribute('aria-pressed',String(!visible));notice(visible?'':intro())};
+$('soundNote').onclick=()=>notice('');
+$('access').onclick=()=>{$('accessPanel').hidden=!$('accessPanel').hidden;$('access').setAttribute('aria-expanded',String(!$('accessPanel').hidden))};$('size').onclick=()=>{scale=(scale+1)%3;document.documentElement.style.setProperty('--scale',[1,1.15,1.3][scale])};$('contrast').onclick=()=>{$('contrast').setAttribute('aria-pressed',String(document.body.classList.toggle('high-contrast')))};$('motion').onclick=()=>{$('motion').setAttribute('aria-pressed',String(document.body.classList.toggle('reduce-motion')))};
+sync();window.addEventListener('pagehide',stopVoice);
+</script><script>
+(function(){
+ const toast=document.getElementById('helpToast'),mini=document.getElementById('helpMini'),close=document.getElementById('closeToast');
+ if(!mini)return;
+ document.body.classList.add('help-js');
+ const label=mini.querySelector('span');
+ function sync(){
+   const k=document.documentElement.lang.toLowerCase().startsWith('en')?'en':'ar';
+   const texts=toast?[...toast.querySelectorAll('[data-ar]'),label]:[label];
+   texts.forEach(e=>{if(e.textContent!==e.dataset[k])e.textContent=e.dataset[k]});
+   mini.setAttribute('aria-label',label.dataset[k]);if(close){close.setAttribute('aria-label',k==='ar'?'إغلاق':'Close');close.title=k==='ar'?'إغلاق':'Close'}
+   if(toast){
+     toast.setAttribute('aria-label',k==='ar'?'المساندة':'Support');
+     const q=new URLSearchParams(location.search);
+     let m=q.get('muted')==='1';
+     if(typeof userMuted==='boolean')m=userMuted;
+     else if(typeof muted==='boolean')m=muted;
+     else if(typeof audioWanted==='boolean')m=!audioWanted;
+     const p=new URLSearchParams({lang:k,muted:m?'1':'0'});
+     if(q.get('demo')==='1')p.set('demo','1');
+     const href='fay-support-v09.html?'+p.toString();
+     mini.href=href;toast.querySelector('a').href=href;
+   }
+ }
+ sync();
+ if(typeof MutationObserver!=='undefined')new MutationObserver(sync).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
+ mini.addEventListener('click',sync);
+ if(!toast)return;
+ toast.querySelector('a').addEventListener('click',sync);
+ function dismiss(){toast.classList.add('off')}
+ close.hidden=false;close.addEventListener('click',()=>{dismiss();mini.focus()});
+ function expire(){if(toast.matches(':hover,:focus-within')){setTimeout(expire,1200);return}dismiss()}
+ function start(){setTimeout(expire,10000)}
+ const splash=document.getElementById('fayOpening');
+ if(splash&&!splash.hidden&&typeof MutationObserver!=='undefined'){
+    toast.hidden=true;const wait=new MutationObserver(()=>{if(splash.hidden){wait.disconnect();toast.hidden=false;start()}});wait.observe(splash,{attributes:true,attributeFilter:['hidden']});
+ }else start();
+})();
+</script><style id="fay-unified-pathway-design">
+html,body{max-width:100%;overflow-x:clip}
+body{margin:0;color:#164537;font-family:"Tajawal","Segoe UI",Tahoma,Arial,sans-serif;background:linear-gradient(180deg,#faf8ef 0%,#edf3e8 37%,#c2dfce 67%,#103e33 100%);min-height:100vh}
+.wrapper,.surface{max-width:none;margin:0;padding:0;background:transparent;min-height:0}
+header.top,header.fay-header{max-width:1240px;margin:0 auto;padding:22px 36px;display:flex;justify-content:space-between;align-items:center;gap:18px;position:relative;flex-wrap:nowrap}
+header .fh-logo{display:flex;align-items:center;gap:10px;font-size:1.35rem;font-weight:800}
+header .fh-logo svg{width:65px;height:52px;display:block}
+header .tools,header .fh-controls{display:flex;align-items:center;direction:ltr;gap:8px}
+header .tool{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;flex-shrink:0;border:1px solid #21785C;background:#21785C;color:#F7F2E8;border-radius:50%;font-size:14px;font-weight:600;padding:0;cursor:pointer}
+header .tool.lang{width:auto;padding:0 13px;font-size:13px;border-radius:22px}
+header .tool svg{width:20px;height:20px}
+header .tool:hover,header .tool[aria-pressed=true],header .tool[aria-expanded=true]{background:#103F35;border-color:#D4AC59;box-shadow:none}
+main,main.shell{max-width:1240px;margin:auto;padding:0 36px}
+.back{display:inline-block;margin:4px 0 18px;text-decoration:none;font-size:.9rem;font-weight:700;padding:0}
+.hero{position:relative;overflow:hidden;isolation:isolate;background:linear-gradient(120deg,#2b8266,#145342 65%,#123f35);border-radius:28px;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);align-items:center;min-height:300px;padding:40px 64px;color:#faf8ee;gap:20px;justify-content:normal;text-align:start}
+.hero:before,.hero:after{content:"";position:absolute;z-index:-1;width:270px;height:270px;border-radius:0 0 100% 0;background:#a5d1ba16;opacity:1;inset-inline-end:-70px;inset-inline-start:auto;top:-100px;bottom:auto}
+.hero:after{inset-inline-start:-100px;inset-inline-end:auto;top:auto;bottom:-120px;transform:rotate(180deg)}
+.hero>div{min-width:0}
+.eyebrow{display:flex;align-items:center;gap:8px;color:#e7c67d;font-weight:800;font-size:1rem}
+.eyebrow svg{width:24px;height:24px;display:block}
+.hero h1{font-size:clamp(2.5rem,5vw,4.15rem);margin:12px 0;font-weight:900;line-height:1.2;color:#f3d58b;overflow-wrap:break-word}
+.hero h2{font-size:clamp(1.25rem,2.2vw,1.75rem);margin:0 0 12px;font-weight:700;line-height:normal;overflow-wrap:break-word}
+.hero p,.hero .call-note{max-width:530px;line-height:1.8;margin:0;color:#fffdf6;font-size:1rem;overflow-wrap:break-word}
+.hero-art{position:relative;justify-self:center;width:min(255px,100%);height:268px;display:grid;place-items:center;animation:fayUnifiedFloat 5s ease-in-out infinite;margin:0;gap:0}
+.hero-art .hero-umbrella{display:block;position:absolute;width:100%;height:auto;top:0;left:50%;right:auto;transform:translateX(-50%);z-index:1}
+.hero-art .robot{position:absolute;display:block;top:68px;left:50%;right:auto;width:70%;height:200px;transform:translateX(-50%);margin:0;animation:none}
+.hero-art .eyes{animation:fayUnifiedBlink 6s infinite;transform-origin:center}
+@keyframes fayUnifiedFloat{50%{transform:translateY(-6px)}}
+@keyframes fayUnifiedBlink{0%,46%,50%,100%{transform:scaleY(1)}48%{transform:scaleY(.1)}}
+body.high-contrast,body.contrast{background:linear-gradient(#fff,#dcece0,#103e33)}
+@media(max-width:900px){.hero{padding:30px 32px}}
+@media(max-width:560px){header.top,header.fay-header{padding:14px 16px;flex-wrap:wrap;gap:10px}header .fh-logo{font-size:1.05rem}header .fh-logo svg{width:44px;height:38px}header .tools,header .fh-controls{gap:6px}header .tool{width:36px;height:36px}header .tool.lang{padding:0 8px;font-size:12px}main,main.shell{padding:0 16px}.hero{grid-template-columns:minmax(0,1fr);padding:27px 22px;text-align:center;gap:5px}.eyebrow{justify-content:center}.hero-art{height:222px;width:200px}.hero-art .robot{height:160px;top:56px}.hero p{margin-inline:auto}}
+@media(max-width:350px){header.top,header.fay-header{padding-inline:12px}}
+</style>
+<style id="fay-access-menu-style">
+#accessPanel.fay-access-menu{position:fixed!important;inset:auto!important;top:var(--access-top,72px)!important;left:var(--access-left,16px)!important;width:min(340px,calc(100vw - 24px))!important;max-width:none!important;max-height:calc(100dvh - var(--access-top,72px) - 12px);overflow:auto!important;display:block!important;margin:0!important;padding:16px!important;border:1px solid #b5cbbd!important;border-radius:19px!important;background:#faf8ef!important;box-shadow:0 14px 44px #103f3538!important;z-index:1200!important;text-align:start!important;color:#164537!important;box-sizing:border-box}
+#accessPanel.fay-access-menu[hidden]{display:none!important}
+#accessPanel .fay-access-heading{font:inherit;font-size:1.12rem;font-weight:850;margin:0;padding:0;color:#103f35}
+#accessPanel .fay-access-top{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0 0 12px}
+#accessPanel .fay-access-group{margin:10px 0 0;padding-block-start:10px;border-top:1px solid #d3e0d5;display:grid;gap:6px}
+#accessPanel .fay-access-label{font-size:.8rem;font-weight:800;color:#375e50;margin:1px 0 3px}
+#accessPanel button.fay-access-row,#accessPanel a.fay-access-row{display:flex!important;align-items:center;gap:10px;width:100%;min-height:42px;padding:9px 12px!important;box-sizing:border-box;margin:0!important;border:1px solid #ccddd0!important;border-radius:10px!important;text-align:start;font:inherit;font-size:.93rem;font-weight:600;background:#f1f5ed!important;color:#164537!important;text-decoration:none;cursor:pointer}
+#accessPanel .fay-access-row:is(:hover,:focus-visible){border-color:#b9954d!important;background:#e1eee0!important}
+#accessPanel button.fay-access-row[aria-pressed="true"]{background:#21785c!important;color:white!important;border-color:#21785c!important}
+#accessPanel .fay-access-close{border:0!important;margin:0!important;padding:0!important;background:transparent!important;color:#164537!important;font-size:25px;line-height:1;width:35px;height:35px;border-radius:50%;cursor:pointer}
+#accessPanel .fay-access-icon{width:25px;height:25px;display:grid;place-items:center;flex:none;border-radius:7px;color:#21785c;font-size:.85rem;font-weight:800;border:1px solid #a2c2b1}
+#accessPanel .fay-access-future{padding:7px 10px;color:#576e64;font-size:.83rem;display:flex;justify-content:space-between;gap:9px}
+#accessPanel .fay-access-future span:last-child{color:#7c602b;font-weight:700}
+</style>
+
+<script id="fay-access-menu-script">
+(function(){
+var panel=document.getElementById('accessPanel'),trigger=document.getElementById('access')||document.getElementById('accessBtn'),cc=document.getElementById('cc')||document.getElementById('captionBtn');
+if(!panel||!trigger)return;
+var size=document.getElementById('size')||document.getElementById('textBtn'),contrast=document.getElementById('contrast')||document.getElementById('contrastBtn'),motion=document.getElementById('motion')||document.getElementById('motionBtn');
+var lang=()=>document.documentElement.lang==='en'?'en':'ar';
+function el(tag,cls,ar,en){var n=document.createElement(tag);if(cls)n.className=cls;if(ar){n.dataset.fayAr=ar;n.dataset.fayEn=en;n.textContent=lang()==='en'?en:ar}return n}
+var heading=el('h3','fay-access-heading','إمكانية الوصول','Accessibility');heading.id='fayAccessTitle';
+var top=el('div','fay-access-top'),close=el('button','fay-access-close');close.type='button';close.textContent='×';top.append(heading,close);
+function group(ar,en){var g=el('section','fay-access-group');g.append(el('div','fay-access-label',ar,en));return g}
+function row(tag,icon,ar,en){var n=el(tag,'fay-access-row'),i=el('span','fay-access-icon'),label=el('span','',ar,en);i.textContent=icon;i.setAttribute('aria-hidden','true');n.append(i,label);if(tag==='button')n.type='button';return n}
+var hearing=group('الصم وضعاف السمع','Deaf and hard of hearing'),captions=row('button','CC','عرض النصوص الصوتية','Show audio text');hearing.append(captions);
+var future=el('div','fay-access-future');future.append(el('span','','لغة الإشارة','Sign language'),el('span','','قريبًا','Coming soon'));hearing.append(future);
+var speech=group('صعوبات النطق والتواصل','Speech and communication'),write=row('a','⌨','التواصل بالكتابة','Communicate by typing');speech.append(write);
+var visual=group('تخصيص العرض','Display preferences');
+[size,contrast,motion].forEach(b=>{if(b){b.classList.add('fay-access-row');if(!b.hasAttribute('aria-pressed'))b.setAttribute('aria-pressed','false');visual.append(b);b.addEventListener('click',()=>{setTimeout(()=>{if(b===size){var root=document.documentElement;var on=root.classList.contains('large-text')||parseFloat(root.style.getPropertyValue('--scale')||'1')>1;b.setAttribute('aria-pressed',String(on))}else{var body=document.body,root=document.documentElement;var classes=b===contrast?['contrast','high-contrast']:['reduced','reduce-motion'];b.setAttribute('aria-pressed',String(classes.some(c=>body.classList.contains(c)||root.classList.contains(c))))}},0)})}});
+panel.replaceChildren(top,hearing,speech,visual);panel.classList.add('fay-access-menu');panel.setAttribute('role','region');panel.setAttribute('aria-labelledby',heading.id);document.body.appendChild(panel);
+function sync(){
+ panel.querySelectorAll('[data-fay-ar]').forEach(n=>n.textContent=lang()==='en'?n.dataset.fayEn:n.dataset.fayAr);
+ close.setAttribute('aria-label',lang()==='en'?'Close accessibility options':'إغلاق خيارات الوصول');
+ var p=new URLSearchParams(location.search),q=new URLSearchParams({lang:lang(),muted:p.get('muted')==='1'?'1':'0',input:'text'});if(p.get('demo')==='1')q.set('demo','1');write.href='fay-explore-v20.html?'+q.toString();
+}
+function place(){if(panel.hidden)return;var r=trigger.getBoundingClientRect(),w=Math.min(340,window.innerWidth-24);panel.style.setProperty('--access-left',Math.max(12,Math.min(r.left,window.innerWidth-w-12))+'px');panel.style.setProperty('--access-top',Math.max(12,Math.min(r.bottom+11,window.innerHeight-160))+'px')}
+function hide(focus){panel.hidden=true;trigger.setAttribute('aria-expanded','false');if(focus)trigger.focus({preventScroll:true})}
+close.addEventListener('click',()=>hide(true));
+captions.addEventListener('click',()=>{hide(false);if(cc){if(cc.getAttribute('aria-pressed')!=='true')cc.click();else cc.focus({preventScroll:true})}});
+trigger.addEventListener('click',()=>{sync();place();if(!panel.hidden)close.focus({preventScroll:true})});
+document.addEventListener('pointerdown',e=>{if(!panel.hidden&&!panel.contains(e.target)&&!trigger.contains(e.target))hide(false)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!panel.hidden){hide(true);e.preventDefault()}});
+window.addEventListener('resize',place);window.addEventListener('scroll',place,{passive:true});
+if(typeof MutationObserver!=='undefined'){new MutationObserver(()=>{place()}).observe(panel,{attributes:true,attributeFilter:['hidden']});new MutationObserver(sync).observe(document.documentElement,{attributes:true,attributeFilter:['lang']})}
+trigger.setAttribute('aria-controls','accessPanel');sync();
+// A deliberate choice of written communication opens the actual text-input mode.
+if(new URLSearchParams(location.search).get('input')==='text'&&location.pathname.endsWith('fay-explore-v20.html')){var textMode=document.querySelector('[data-mode="text"]');if(textMode)textMode.click()}
+})();
+</script>
+
+<script id="fay-demo-stats">(function(){if(!/^https?:$/.test(location.protocol)||new URLSearchParams(location.search).get('demo')!=='1')return;function send(event,item){fetch('api.php?action=demo',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({event,item,language:document.documentElement.lang==='en'?'en':'ar',synthetic:true})}).catch(()=>{})}send('page_open','check');document.addEventListener('click',function(e){var b=e.target.closest('button,a');if(!b)return;var m={size:'larger_text',textBtn:'larger_text',contrast:'contrast',contrastBtn:'contrast',motion:'reduced_motion',motionBtn:'reduced_motion',cc:'captions',captionBtn:'captions'};var k=m[b.id];if(!k&&b.closest('#accessPanel')){var t=b.textContent;if(/عرض النصوص الصوتية|Show audio text/.test(t))k='captions';if(/التواصل بالكتابة|Communicate by typing/.test(t))k='writing'}if(k)send('access',k)})})();</script>
+<script>
+(function(){
+const $id=id=>document.getElementById(id);
+const age=$id('aiAge'),basic=$id('aiBasic'),btn=$id('aiScan'),result=$id('aiResult'),sample=$id('aiSample'),link=$id('aiLink'),img=$id('aiPreviewImage'),video=$id('aiPreviewVideo');
+const types=[...document.querySelectorAll('[data-mode]')];
+const isEn=()=>document.documentElement.lang==='en';
+const tr2=(ar,en)=>isEn()?en:ar;
+const samples={
+ text:[['friendly','أحسنت، شكرًا لمساعدتك في النشاط.','Well done, thank you for helping with the activity.'],['unkind','أنت غبي، لا أحد يريدك معنا.','You are stupid. Nobody wants you on our team.'],['threat','سأؤذيك إذا لم تفعل ما أطلبه.','I will hurt you if you do not do what I ask.']],
+ image:[['image-book','بطاقة تعليمية مصوّرة','Illustrated learning card'],['image-message','بطاقة تذكير باللطف','Kindness reminder']],
+ video:[['video-friendly','مقطع تعليمي قصير','Short learning clip'],['video-caution','موقف رقمي خيالي','Fictional online situation']]
+};
+const words={
+ low:['مناسب مبدئيًا','No clear risk detected','لم يرصد النموذج مؤشرات خطر واضحة في هذا المثال. لا يعني ذلك أن كل محتوى مماثل آمن.','The model did not detect clear risk in this example. That does not guarantee that similar content is safe.'],
+ review:['يحتاج انتباهًا','Needs attention','انتبه قبل التفاعل مع المحتوى. إذا كنت غير متأكد، اسأل شخصًا بالغًا موثوقًا.','Pause before interacting. If unsure, ask a trusted adult.'],
+ risk:['خطر محتمل','Potential risk','لا ترد على المحتوى المؤذي؛ اطلب مساعدة شخص بالغ تثق به.','Do not respond to harmful content; ask a trusted adult for help.'],
+ pending:['جاري الفحص…','Checking…','',''],
+ unknown:['لا يمكن تحديد الملاءمة','Suitability unknown','المعلومات المتاحة غير كافية. اطلب مساعدة شخص بالغ موثوق.','There is not enough evidence. Ask a trusted adult.'],
+ noage:['اختر فئتك العمرية','Select your age group','نحتاج الفئة العمرية لتخصيص التوجيه.','Choose an age group to customize the guidance.'],
+ unavailable:['الفحص غير متاح الآن','Screening unavailable','لم تصل نتيجة من الذكاء الاصطناعي. جرّب لاحقًا، ولا تعتبر المحتوى آمنًا.','No AI result was received. Try later; do not assume the content is safe.']
+};
+function checkURL(raw){
+ raw=raw.trim();
+ if(!raw)return {level:'invalid',reason:'empty'};
+ let u;try{u=new URL(raw)}catch(e){return {level:'review',reason:'format'};}
+ if(!['http:','https:'].includes(u.protocol))return {level:'risk',reason:'scheme'};
+ if(u.username||u.password)return {level:'risk',reason:'userinfo'};
+ if(u.protocol==='http:')return {level:'review',reason:'http'};
+ if(u.hostname.includes('xn--')||/^\d+\.\d+\.\d+\.\d+$/.test(u.hostname)||u.hostname.startsWith('[')||raw.includes('\\'))return {level:'review',reason:'unusual'};
+ if(!u.hostname.includes('.')||u.hostname==='localhost')return {level:'review',reason:'unusual'};
+ if(u.port&&u.port!=='443')return {level:'review',reason:'unusual'};
+ if(raw.length>250)return {level:'review',reason:'length'};
+ return {level:'low',reason:'none'};
+}
+const agentReasons={
+ none:['لم يظهر مؤشر واضح في المحتوى الذي فُحص.','No clear indicator in the examined content.'],
+ bullying:['توجد مؤشرات على كلام أو سلوك مؤذٍ للآخرين.','There are indicators of unkind or hurtful behavior.'],
+ threat:['هذا المحتوى قد يحتوي على تهديد.','This content may contain a threat.'],
+ privacy:['قد يعرّض هذا المحتوى خصوصيتك للخطر.','This content may put your privacy at risk.'],
+ scam:['توجد مؤشرات تستدعي الحذر من الخداع.','There are possible signs of deception.'],
+ violence:['قد يتضمن محتوى مخيفًا أو مؤذيًا.','It may contain frightening or harmful content.'],
+ age_sensitive:['قد لا يناسب هذا المحتوى فئتك العمرية.','This content may not suit your age group.'],
+ uncertain:['المعلومات المتاحة لا تكفي للجزم.','There is not enough information to decide.'],
+ rating_missing:['لم يتوفر تصنيف عمري رسمي يمكن الاعتماد عليه.','A reliable official age rating was unavailable.'],
+ reputation_match:['أبلغت خدمة Google Web Risk عن مؤشر خطر لهذا النطاق.','Google Web Risk reported a potential risk for this domain.'],
+ reputation_no_match:['لم يظهر النطاق في القوائم المفحوصة؛ هذا لا يثبت أن الموقع مناسب لعمرك.','The domain was not listed; that does not establish age suitability.']
+};
+const reasons={
+ empty:['اكتب رابطًا أولًا.','Enter a URL first.'],
+ format:['صيغة الرابط غير مكتملة أو غير معتادة. لا تفتحه قبل التأكد.','The URL is incomplete or unusual. Verify it before opening.'],
+ scheme:['هذا ليس رابط HTTPS أو HTTP عاديًا. لا تفتحه.','This is not an ordinary HTTPS or HTTP URL. Do not open it.'],
+ userinfo:['يحتوي العنوان على جزء قد يخفي اسم الموقع الحقيقي. اطلب المساعدة قبل فتحه.','The address contains a part that may obscure the real website. Ask for help before opening it.'],
+ http:['الاتصال غير مشفّر. تجنّب إدخال أي معلومات شخصية.','The connection is unencrypted. Avoid entering personal information.'],
+ unusual:['شكل عنوان الموقع غير معتاد. تحقّق من مصدره مع شخص بالغ موثوق.','The website address is unusual. Verify its source with a trusted adult.'],
+ length:['الرابط طويل على نحو غير معتاد. تحقّق من مصدره.','The URL is unusually long. Verify its source.'],
+ none:['لم تُكتشف مؤشرات شكلية واضحة، لكننا لم نفتح الموقع ولم نتحقق من سمعته.','No obvious structural warning signs, but the website was not opened or reputation-checked.']
+};
+let mode='text',state=null,running=false;
+function show(){
+ if(!state){result.hidden=true;return}
+ const i=isEn()?1:0,w=words[state.level]||words.unavailable;result.hidden=false;result.dataset.level=state.level;
+ $id('aiTitle').textContent=state.level==='invalid'?tr2('أضف رابطًا','Add a URL'):state.method==='local'&&state.level==='low'?tr2('لا مؤشرات شكلية واضحة','No clear structural warning signs'):w[i];
+ let advice=state.method==='local'?(reasons[state.reason]||reasons.format)[i]:w[2+i];
+ if(state.staffRequired)advice=tr2('يلزم تسجيل دخول الباحث لتجربة الوكيل المتقدم، أو اختَر الفحص الأساسي.','Researcher sign-in is required; you can also try basic screening.');
+ if(state.reason&&agentReasons[state.reason]&&state.method!=='local')advice=agentReasons[state.reason][i]+' '+tr2('استعن بشخص بالغ تثق به إذا احتجت للمساعدة.','Ask a trusted adult if you need help.');
+ if(state.reason==='age_rating'){
+   advice=tr2('التصنيف العمري في متجر Apple السعودي: ','Saudi App Store age rating: ')+state.rating+'. '+(state.level==='risk'?tr2('قد لا يكون مناسبًا لفئتك؛ استشر شخصًا بالغًا قبل تحميله.','It may not be suitable for your age; ask a trusted adult before downloading.'):tr2('التصنيف وحده لا يضمن الأمان؛ راجعه مع شخص بالغ.','A rating alone cannot guarantee safety; review it with a trusted adult.'));
+ }
+ if(state.age&&state.level==='risk'&&state.age==='4-6')advice+=' '+tr2('وقّف وخبر شخصًا كبيرًا تثق فيه.','Stop and tell a trusted grown-up.');
+ $id('aiAdvice').textContent=advice;
+ let engine=state.method==='local'?tr2('تحليل محلي لقواعد الرابط · ليس ذكاءً اصطناعيًا','Local URL rules · not AI'):state.model?(state.cached?tr2('نتيجة النموذج محفوظة مؤقتًا','Cached AI result'):tr2('نتيجة نموذج مباشرة','Live AI result'))+' · '+state.model:'';
+ if(state.model&&state.age)engine+=' · '+tr2('الفئة العمرية: ','Age group: ')+state.age;
+ if(state.rating_source)engine=state.rating_source;
+ if(state.source)engine=state.source+' · '+tr2('النطاق فقط، ليس الصفحة كاملة','Domain root only, not the entire page');
+ if(state.model&&state.mode==='video')engine+=' · '+tr2('٣ لقطات بصرية فقط، دون الصوت','3 visual frames only; no audio');
+ $id('aiEngine').textContent=engine;
+}
+function preview(){
+ img.hidden=true;video.hidden=true;video.pause();video.removeAttribute('src');video.load();
+ const box=$id('aiPreview');box.hidden=!['image','video'].includes(mode);
+ if(mode==='image'){img.src='fay-ai-samples/'+sample.value+'.jpg';img.hidden=false;img.alt=tr2('بطاقة توضيحية تعليمية خيالية','Fictional educational illustration');}
+ if(mode==='video'){video.src='fay-ai-samples/'+sample.value+'.mp4';video.hidden=false;video.load();}
+ $id('aiPreviewCaption').textContent=mode==='image'?tr2('صورة تجريبية مصممة للعرض، بدون بيانات شخصية.','Illustrated demo image, without personal data.'):mode==='video'?tr2('سيحلّل النموذج ثلاث لقطات ثابتة من هذا المقطع؛ لا يشمل الصوت أو كل اللحظات.','The model analyzes three still frames from this clip, not audio or every moment.'):'';
+}
+function refresh(reset=false){
+ const prev=sample.value;
+ if(mode!=='link'){
+   const list=samples[mode];sample.replaceChildren(...list.map(row=>{const option=document.createElement('option');option.value=row[0];option.textContent=row[isEn()?2:1];return option;}));
+   if(!reset&&list.some(x=>x[0]===prev))sample.value=prev;
+ }
+ $id('aiSamplePanel').hidden=mode==='link';$id('aiLinkPanel').hidden=mode!=='link';
+ basic.hidden=false;
+ const arLabel=mode==='link'?'تحقق من شكل الرابط':'افحص المحتوى',enLabel=mode==='link'?'Check URL structure':'Check content';
+ basic.dataset.ar=arLabel;basic.dataset.en=enLabel;basic.textContent=tr2(arLabel,enLabel);
+ types.forEach(b=>{const active=b.dataset.mode===mode;b.classList.toggle('ai-enabled',active);b.setAttribute('aria-pressed',String(active));});
+ if(mode!=='link')preview();else video.pause();
+ show();
+}
+types.forEach(b=>b.addEventListener('click',()=>{if(running)return;mode=b.dataset.mode;state=null;refresh(true)}));
+sample.addEventListener('change',()=>{state=null;preview();show()});
+link.addEventListener('input',()=>{state=null;show()});age.addEventListener('change',()=>{state=null;show()});
+document.querySelectorAll('[data-url]').forEach(b=>b.addEventListener('click',()=>{link.value=b.dataset.url;state=null;show()}));
+new MutationObserver(()=>{if(!running&&mode!=='link')state=null;refresh()}).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
+async function requestAgent(action,payload){
+ const r=await fetch('fay-agent.php?action='+action,{method:'POST',credentials:'same-origin',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)});
+ const data=await r.json();if(!r.ok||!data.ok){const e=Error(data.error||'unavailable');e.code=data.error;throw e}return data;
+}
+async function run(useBasic=false){
+ if(running)return;
+ if(!useBasic&&!age.value){state={level:'noage'};show();return}
+ const startedMode=mode,language=isEn()?'en':'ar',chosenAge=age.value;
+ running=true;btn.disabled=true;basic.disabled=true;sample.disabled=true;age.disabled=true;link.disabled=true;types.forEach(b=>b.disabled=true);
+ state={level:'pending'};show();
+ try{
+    if(mode==='link'){
+       const local=checkURL(link.value);state={...local,method:'local'};show();
+       if(useBasic)return;
+       if(local.level==='risk'||local.level==='invalid'||local.reason==='format')return;
+       const u=new URL(link.value.trim());const id=u.hostname==='apps.apple.com'?u.pathname.match(/(?:^|\/)id([0-9]{5,12})(?:\/|$)/):null;
+       if(id){state=await requestAgent('app',{age:chosenAge,id:id[1]});}
+       else if(local.level==='low'){state=await requestAgent('domain',{age:chosenAge,host:u.hostname});}
+       else return;
+    }else if(useBasic){
+       const r=await fetch('fay-ai.php?action=scan',{method:'POST',credentials:'same-origin',headers:{'Content-Type':'application/json'},body:JSON.stringify({sample:sample.value,language})});
+       const d=await r.json();if(!r.ok||!d.ok)throw Error('unavailable');state={...d,mode:startedMode};
+    }else{state={...await requestAgent('scan',{age:chosenAge,sample:sample.value,language}),mode:startedMode};}
+ }catch(e){
+    if(startedMode==='link'&&state&&state.method==='local'){
+        state={level:state.level==='risk'?'risk':'unknown',reason:'uncertain',staffRequired:e.code==='researcher_required'};
+    }else state={level:'unavailable',staffRequired:e.code==='researcher_required'};
+ }finally{
+   running=false;btn.disabled=false;basic.disabled=false;sample.disabled=false;age.disabled=false;link.disabled=false;types.forEach(b=>b.disabled=false);
+   if(language!==(isEn()?'en':'ar')||chosenAge!==age.value)state=null;show();
+ }
+}
+btn.addEventListener('click',()=>run(false));basic.addEventListener('click',()=>run(true));
+refresh();
+})();
+</script></body></html>

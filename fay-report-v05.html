@@ -1,0 +1,436 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>فَيْء | الإبلاغ</title>
+<style>
+:root{--green:#103F35;--leaf:#21785C;--cream:#F7F2E8;--gold:#D4AC59;--mint:#B9DFC9;--scale:1}*{box-sizing:border-box}html{font-size:calc(16px * var(--scale));scroll-behavior:smooth}body{margin:0;font-family:Tahoma,Arial,sans-serif;color:var(--green);background:var(--cream)}button,a{font:inherit;-webkit-tap-highlight-color:transparent}button{cursor:pointer}a{color:inherit;text-decoration:none}button:focus-visible,a:focus-visible{outline:3px solid #b68a35;outline-offset:4px}[hidden]{display:none!important}
+.surface{min-height:100vh;background:linear-gradient(180deg,#F7F2E8 0%,#e6eee2 37%,#b9d7c5 69%,#103f35 100%);padding:24px 24px 50px}.shell,.fay-header{max-width:1120px;margin:0 auto}.fay-header{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;padding:0 0 20px}.fh-logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.3rem}.fh-logo svg{width:64px;height:54px}.fh-controls{display:flex;align-items:center;gap:8px;direction:ltr}.tool{display:grid;place-items:center;border-radius:50%;border:1px solid var(--leaf);background:var(--leaf);color:var(--cream);width:42px;height:42px;font-weight:700}.tool svg{width:22px;height:22px}.tool.lang{width:auto;border-radius:30px;padding:0 17px}.back{display:inline-flex;align-items:center;gap:10px;font-size:.91rem;font-weight:700;margin:0 0 16px;padding:10px 0}.back:hover{text-decoration:underline}
+.access-panel{max-width:1120px;margin:0 auto 18px;display:flex;flex-wrap:wrap;gap:8px;justify-content:end}.access-panel button{background:var(--cream);border:1px solid #8eab9c;border-radius:12px;padding:9px 14px;color:var(--green)}
+.hero{isolation:isolate;position:relative;overflow:hidden;background:linear-gradient(115deg,#103F35,#23795e);border-radius:25px;padding:28px 36px;color:var(--cream);display:flex;gap:20px;align-items:center;justify-content:space-between}.hero:before,.hero:after{content:"";position:absolute;border-radius:50%;background:#cfe5d6;opacity:.07;z-index:-1;width:300px;height:300px;inset-inline-end:-95px;top:-145px}.hero:after{top:auto;bottom:-235px;inset-inline-end:140px}.hero h1{font-size:clamp(2rem,4vw,3rem);line-height:1.3;margin:0 0 10px;color:#f4d18c}.hero p{margin:0;font-size:1.05rem;line-height:1.75}.hero .hero-icon{width:98px;height:98px;border-radius:50%;display:grid;place-items:center;color:#d5eadb;background:#ffffff0c;border:1px solid #daeade40;flex:none}.hero .hero-icon svg{width:51px;height:51px}
+.section{margin-top:30px}.section h2{font-size:1.45rem;margin:0 0 15px;display:flex;align-items:center;gap:9px}.section h2 svg{width:24px;height:24px;color:#21785C}.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}.grid.protection{grid-template-columns:repeat(3,minmax(0,1fr))}.service{background:#faf8ee;border:1px solid #9cb8a9;border-radius:21px;padding:20px 17px 17px;display:flex;flex-direction:column;align-items:center;text-align:center;min-width:0;box-shadow:0 4px 12px #103f3509;transition:transform .2s,border-color .2s}.service:hover{transform:translateY(-3px);border-color:#b18a36}.medal{display:grid;place-items:center;width:78px;height:78px;border-radius:50%;color:#f7f2e8;background:#165443;border:2px solid #D4AC59;box-shadow:0 0 0 5px #d4ac5918;margin-bottom:13px}.medal svg{width:40px;height:40px;transition:transform .25s}.service:hover .medal svg,.service:focus-within .medal svg{transform:scale(1.10)}.service h3{font-size:1.08rem;line-height:1.5;margin:0 0 7px;min-height:2.8em;display:grid;place-items:center}.service .number{font-size:2.15rem;line-height:1.2;font-weight:800;color:var(--green);direction:ltr;font-variant-numeric:tabular-nums}.service .desc{font-size:.89rem;line-height:1.65;margin:10px 0 15px;color:#355b4e;flex:1;max-width:260px}.call{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:45px;padding:10px 8px;background:#165443;color:#fffdf5;border-radius:11px;font-weight:700}.call:hover{background:#103f35}.call svg{width:20px;height:20px;flex:none}.source{font-size:.79rem;color:#29664f;text-decoration:underline;margin-top:12px;padding:3px}.info{border:1px solid #b8ccbd;background:#f4f1e4;border-radius:17px;padding:16px 20px;margin-top:27px;display:flex;align-items:center;justify-content:space-between;gap:14px;line-height:1.7}.info p{margin:0;font-size:.9rem}.support-link{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:9px 16px;font-weight:700;border:1px solid #8bab99;border-radius:10px;white-space:nowrap}.support-link:hover{background:#e3ebde}footer.pathway-footer{position:relative;overflow:hidden;isolation:isolate;background:#103f35;color:#f7f2e8;text-align:center;padding:27px 24px 28px}footer .footer-pattern{position:absolute;left:0;bottom:-100px;width:500px;opacity:.10;z-index:-1}footer .brand{display:flex;justify-content:center;align-items:center;gap:12px;margin:0 auto 17px}footer .brand svg{width:77px;height:62px}footer .brand h1{font-size:1.4rem;margin:0}footer .brand p{color:#e4c47e;font-size:1rem;margin:8px 0 0}footer .copyright{color:#d1e8d9;font-size:.83rem}
+.contrast{--green:#00291d;--leaf:#003f2b}.contrast .surface{background:#f4f0e7}.contrast .service{border:2px solid #103f35}.contrast .desc{color:#103f35}.reduced *{animation:none!important;transition:none!important;scroll-behavior:auto!important}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+@media(max-width:800px){.grid,.grid.protection{grid-template-columns:repeat(2,minmax(0,1fr))}.hero{padding:22px 24px}.hero .hero-icon{width:70px;height:70px}.hero .hero-icon svg{width:37px;height:37px}.info{align-items:stretch;flex-direction:column}}@media(max-width:440px){.surface{padding:15px 12px 36px}.fay-header{padding:0 0 12px}.hero{padding:20px 17px}.hero p{font-size:.95rem}.hero .hero-icon{width:58px;height:58px}.grid,.grid.protection{gap:9px}.service{padding:15px 9px 12px;border-radius:16px}.medal{width:62px;height:62px}.medal svg{width:34px;height:34px}.service h3{font-size:.97rem}.service .number{font-size:1.8rem}.service .desc{font-size:.82rem}.call{font-size:.85rem}.section h2{font-size:1.18rem}.fh-logo{font-size:1rem}.fh-logo svg{width:50px;height:44px}}
+
+.hero .call-note{font-size:.82rem;color:#e9f2e9;margin-top:9px;line-height:1.6}
+/* FAY shared child-support widget */
+#helpToast,#helpMini{position:fixed;z-index:50;inset-inline-end:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));background:#21785C;color:#fff;box-shadow:0 8px 24px #0003;font-family:"Tajawal","Segoe UI",Tahoma,Arial,sans-serif;line-height:1.6;box-sizing:border-box}
+#helpToast{width:min(320px,calc(100vw - 32px));padding:14px 16px;border:1px solid #D4AC59;border-radius:16px;transition:opacity .5s,transform .5s,visibility .5s}
+#helpToast p{margin:0 0 8px;font-size:.95rem}
+#helpToast a{color:#fff;font-weight:700;text-decoration:underline;font-size:.95rem}
+#helpToast button{background:none;border:0;color:#fff;font-size:20px;float:inline-end;cursor:pointer;margin-inline-start:8px;line-height:1.4;min-width:28px;min-height:28px}
+#helpToast.off{opacity:0;visibility:hidden;transform:translateY(12px);pointer-events:none}
+#helpMini{display:flex;align-items:center;justify-content:center;gap:8px;padding:10px 17px;min-height:48px;border:1px solid #D4AC59;border-radius:999px;text-decoration:none;font-size:1rem;font-weight:700;white-space:nowrap;visibility:hidden;animation:shared-help-in 10.5s forwards}
+#helpMini svg{display:block;width:25px;height:25px;flex:none;color:#F4D18C}
+#helpToast{animation:shared-help-out 10.5s forwards}
+#helpToast:hover,#helpToast:focus-within,#helpToast:hover+#helpMini,#helpToast:focus-within+#helpMini{animation-play-state:paused}
+@keyframes shared-help-out{0%,95.24%{opacity:1;visibility:visible;transform:none}100%{opacity:0;visibility:hidden;transform:translateY(12px);pointer-events:none}}
+@keyframes shared-help-in{0%,95.24%{visibility:hidden;opacity:0}100%{visibility:visible;opacity:1}}
+body.help-js #helpToast,body.help-js #helpMini{animation:none!important}
+body.help-js #helpMini{display:none;visibility:visible;opacity:1}
+body.help-js #helpToast.off+#helpMini,body.help-js #helpMini.support-page-shortcut{display:flex}
+#helpMini.support-page-shortcut{visibility:visible;opacity:1;animation:none!important}
+#helpMini:focus-visible,#helpToast a:focus-visible,#helpToast button:focus-visible{outline:3px solid #D4AC59;outline-offset:3px}
+@media(prefers-reduced-motion:reduce){#helpToast{transition:none;animation:shared-help-hide 10s steps(1,end) forwards!important}#helpMini{animation:shared-help-show 10s steps(1,end) forwards!important}}
+@keyframes shared-help-hide{0%{visibility:visible}100%{visibility:hidden;pointer-events:none}}
+@keyframes shared-help-show{0%{visibility:hidden}100%{visibility:visible}}
+@media(max-width:440px){#helpToast,#helpMini{inset-inline-end:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px))}}
+
+footer.pathway-footer{padding-bottom:80px}
+@media(max-width:800px){.grid.protection .service:last-child:nth-child(odd){grid-column:1/-1;width:calc((100% - 14px)/2);justify-self:center}}
+@media(max-width:440px){.grid.protection .service:last-child:nth-child(odd){width:calc((100% - 9px)/2)}}
+#reportConfirm{width:min(90vw,390px);max-width:calc(100vw - 32px);margin:auto;border:1px solid #C9A052;border-radius:26px;padding:32px 22px 26px;background:linear-gradient(145deg,#F7F2E8,#DCECE2);color:#103F35;text-align:center;box-shadow:0 20px 70px #103F354f;overflow:hidden}
+#reportConfirm::backdrop{background:#103F3566;backdrop-filter:blur(5px);-webkit-backdrop-filter:blur(5px)}
+#reportConfirm[open]{animation:fayProcessingEnter .24s ease-out both}
+#reportConfirm.fay-fallback{display:block;position:fixed;inset:0;z-index:9999}
+#reportConfirm h2{font-size:clamp(20px,5vw,25px);margin:8px 0 9px;line-height:1.5}
+#reportConfirm p{font-size:15px;line-height:1.8;color:#315B4D;margin:0 0 8px}
+.report-confirm-emblem{position:relative;width:152px;height:124px;margin:0 auto 10px;display:grid;place-items:center}
+.report-confirm-emblem svg{width:138px;height:auto;overflow:visible;position:relative;z-index:1}
+.report-confirm-halo{position:absolute;inset:4px 14px;border:1px solid #D4AC5977;border-radius:50%;box-shadow:0 0 26px #D4AC5940;opacity:.8;animation:fayHalo .9s ease both}
+.report-confirm-piece{transform-box:fill-box;transform-origin:center;animation:fayAssemble .5s cubic-bezier(.18,.75,.32,1) both}
+.report-confirm-tree{--piece-x:0px;--piece-y:-12px;animation-delay:0s}
+.report-confirm-trunk{--piece-x:-10px;--piece-y:7px;animation-delay:.10s}
+.report-confirm-child{--piece-x:12px;--piece-y:9px;animation-delay:.20s}
+.report-confirm-shadow{--piece-x:0px;--piece-y:7px;animation-delay:.28s}
+
+@keyframes fayAssemble{from{opacity:0;transform:translate(var(--piece-x),var(--piece-y)) scale(.93)}to{opacity:1;transform:translate(0,0) scale(1)}}
+@keyframes fayProcessingEnter{from{opacity:0;transform:translateY(9px) scale(.97)}to{opacity:1;transform:none}}
+@keyframes fayHalo{from{opacity:0;transform:scale(.8)}to{opacity:.8;transform:scale(1)}}
+
+#reportConfirm{position:fixed;inset:0;max-height:calc(100dvh - 32px);overflow:auto;max-width:calc(100vw - 32px);padding:28px 22px 24px}
+#reportConfirm::backdrop{background:rgba(16,63,53,.48)}
+#reportConfirm .report-confirm-piece{animation-duration:.9s}
+#reportConfirm .report-confirm-trunk{animation-delay:.2s}
+#reportConfirm .report-confirm-child{animation-delay:.4s}
+#reportConfirm .report-confirm-shadow{animation-delay:.6s}
+#reportConfirm h2{font-size:clamp(1.22rem,4.8vw,1.55rem)}
+#reportConfirm p{font-size:.94rem}
+.confirm-agency{font-weight:700;display:flex;flex-wrap:wrap;gap:5px 10px;justify-content:center;align-items:center;margin:15px 0 12px;color:#103F35;font-size:1.05rem}
+.confirm-number{font-weight:800;font-size:1.25rem}
+.confirm-actions{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:20px}
+.confirm-actions button,.confirm-actions a{display:flex;align-items:center;justify-content:center;min-height:48px;border:1px solid #21785C;border-radius:12px;padding:9px 12px;font-weight:700;cursor:pointer}
+.confirm-yes{background:#21785C;color:#fff}
+.confirm-no{background:#F7F2E8;color:#103F35}
+.confirm-yes:hover{background:#103F35}
+.confirm-no:hover{background:#e5eee5}
+.service{cursor:pointer}.service .medal{padding:0;flex:none}
+.contrast #reportConfirm{background:#fff;border:2px solid #103F35}
+
+.report-listen{background:transparent;color:#165443;border:1px solid #9cb8a9;border-radius:10px;min-height:40px;padding:7px 12px;width:100%;margin-bottom:8px;display:flex;align-items:center;justify-content:center;gap:7px;font-weight:700;font-size:.87rem}
+.report-listen svg{width:19px;height:19px}.report-listen.is-speaking{border-color:#b58b3c;background:#e9eddf}
+#reportSound.is-speaking{border:2px solid #D4AC59;box-shadow:0 0 0 3px #d4ac5940;background:#103F35}
+#reportSound[aria-pressed="false"]{opacity:.65}
+#reportAudioNotice{margin:0 auto 14px;width:fit-content;text-align:center;color:#103F35;border:1px solid #D4AC59;background:#F7F2E8;padding:9px 15px;border-radius:12px;min-height:42px}
+
+/* Match the approved Learn & Play pathway frame. */
+html,body{max-width:100%;overflow-x:clip}
+body{margin:0;color:#164537;font-family:"Tajawal","Segoe UI",Tahoma,Arial,sans-serif;background:linear-gradient(180deg,#faf8ef 0%,#edf3e8 37%,#c2dfce 67%,#103e33 100%);min-height:100vh}
+.surface{min-height:0;background:transparent;padding:0}
+.fay-header{max-width:1240px;padding:22px 36px;gap:18px;position:relative;margin:auto}
+.fh-logo{gap:10px;font-size:1.35rem;font-weight:800}.fh-logo svg{width:65px;height:52px}
+.fh-controls{direction:ltr;gap:8px}.fh-controls .tool{position:relative;display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;flex-shrink:0;border:1px solid #21785C;background:#21785C;color:#F7F2E8;border-radius:50%;font-size:14px;font-weight:600;padding:0;cursor:pointer}
+.fh-controls .tool.lang{width:auto;padding:0 13px;font-size:13px;border-radius:22px}.fh-controls .tool svg{width:20px;height:20px}
+.fh-controls .tool:hover,.fh-controls .tool[aria-pressed=true],.fh-controls .tool[aria-expanded=true]{background:#103F35;border-color:#D4AC59;box-shadow:none}
+.access-panel{max-width:1168px;margin:0 auto 18px;padding:0 10px}
+.shell{max-width:1240px;margin:auto;padding:0 36px}
+.back{display:inline-block;margin:4px 0 18px;text-decoration:none;font-size:.9rem;font-weight:700;padding:0}
+.hero{position:relative;overflow:hidden;isolation:isolate;background:linear-gradient(120deg,#2b8266,#145342 65%,#123f35);border-radius:28px;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);align-items:center;min-height:300px;padding:40px 64px;color:#faf8ee;gap:20px}
+.hero:before,.hero:after{content:"";position:absolute;z-index:-1;width:270px;height:270px;border-radius:0 0 100% 0;background:#a5d1ba16;opacity:1;inset-inline-end:-70px;inset-inline-start:auto;top:-100px}
+.hero:after{inset-inline-start:-100px;inset-inline-end:auto;top:auto;bottom:-120px;transform:rotate(180deg)}
+.hero>div{min-width:0}.eyebrow{display:flex;align-items:center;gap:8px;color:#e7c67d;font-weight:800;font-size:1rem}.eyebrow svg{width:24px;height:24px;display:block}
+.hero h1{font-size:clamp(2.5rem,5vw,4.15rem);margin:12px 0;font-weight:900;line-height:1.2;color:#f3d58b}.hero h2{font-size:clamp(1.25rem,2.2vw,1.75rem);margin:0 0 12px;line-height:1.5}
+.hero p,.hero .call-note{max-width:530px;line-height:1.8;margin:0;color:#fffdf6;font-size:1rem}
+.hero-art{position:relative;justify-self:center;width:min(255px,100%);height:268px;display:grid;place-items:center;animation:reportFloat 5s ease-in-out infinite}
+.hero-umbrella{position:absolute;width:100%;top:0;left:50%;right:auto;transform:translateX(-50%);z-index:1}
+.robot{position:absolute;top:68px;left:50%;right:auto;transform:translateX(-50%);height:200px;width:70%}
+.robot .talk-mouth{display:none}.talking .robot .mouth{display:none;animation:none}.talking .robot .talk-mouth{display:block;transform-box:fill-box;transform-origin:center;animation:fayVoiceMouth .42s ease-in-out infinite}
+@keyframes reportFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@keyframes fayVoiceMouth{0%,100%{transform:scale(1,.3)}25%{transform:scale(.85,1)}55%{transform:scale(1.2,.6)}75%{transform:scale(.93,.85)}}
+#reportSound{position:relative;overflow:visible}
+#reportSound[aria-pressed="false"]{opacity:1}
+#reportSound .sound-wave{display:none;width:23px;height:23px;overflow:visible}
+#reportSound .sound-wave path{stroke:#F7F2E8;stroke-width:1.8;stroke-linecap:round;fill:none;transform-box:fill-box;transform-origin:center}
+#reportSound .sound-wave path:nth-child(2n){stroke:#D4AC59}
+#reportSound.is-speaking>svg:not(.sound-wave):not(.sound-progress){display:none}
+#reportSound.is-speaking .sound-wave{display:block}
+#reportSound.is-speaking .sound-wave path{animation:fayVoiceWave .65s ease-in-out infinite alternate}
+#reportSound.is-speaking .sound-wave path:nth-child(2){animation-delay:-.3s}#reportSound.is-speaking .sound-wave path:nth-child(3){animation-delay:-.5s}#reportSound.is-speaking .sound-wave path:nth-child(4){animation-delay:-.15s}#reportSound.is-speaking .sound-wave path:nth-child(5){animation-delay:-.4s}
+#reportSound.is-speaking{background:#103F35;border-color:#D4AC59;box-shadow:0 0 0 3px #D4AC5936}
+#reportSound .sound-progress{display:block!important;position:absolute;inset:0;width:100%!important;height:100%!important;pointer-events:none;overflow:visible;opacity:0;transform:rotate(-90deg)}
+#reportSound.is-speaking .sound-progress{opacity:1}#reportSound .ring-track{stroke:#F7F2E850;fill:none;stroke-width:2.4}#reportSound .ring-value{stroke:#D4AC59;fill:none;stroke-width:2.8;stroke-linecap:round;stroke-dasharray:100;stroke-dashoffset:calc(100 - var(--sound-progress,0))}
+@keyframes fayVoiceWave{0%{transform:scaleY(.35)}100%{transform:scaleY(1.35)}}
+#reportCaption{background:#f8f4e7;border:1px solid #d4ac59;border-radius:14px;padding:12px 16px;margin:13px 0 0;font-size:.93rem;line-height:1.7;text-align:center;color:#103F35}
+.section{margin-top:38px}.section h2{font-size:clamp(1.35rem,2.6vw,1.75rem)}
+.footer{position:relative;overflow:hidden;background:transparent;color:#e9f1e6;padding:54px 24px 80px;text-align:center;margin-top:12px;isolation:isolate}
+.footer:before{content:"";position:absolute;inset-inline-start:-55px;bottom:-120px;width:320px;height:320px;border-radius:0 100% 0 0;background:#7fb79c14;z-index:-1}
+.footer .fh-logo{justify-content:center;gap:10px;font-size:1.35rem}.footer .fh-logo .tree,.footer .fh-logo .child path{fill:#c8e5d2}.footer .fh-logo .tree path:nth-child(2){fill:none;stroke:#c8e5d2}.footer .fh-logo svg{width:86px;height:70px}.footer .tagline{color:#e4be71;font-weight:700;margin:4px 0 28px;font-size:1rem}.footer .copyright{color:#e9f1e6;opacity:1;margin:0;font-size:.83rem}
+.contrast{background:#f4f0e7}.contrast .surface{background:transparent}.contrast .footer{color:#103f35}.contrast .footer .copyright,.contrast .footer .tagline{color:#103f35}
+@media(max-width:900px){.hero{padding:30px 32px}}
+@media(max-width:560px){.fay-header{padding:14px 16px;flex-wrap:wrap;gap:10px}.fh-logo{font-size:1.05rem}.fh-logo svg{width:44px;height:38px}.fh-controls{gap:6px}.fh-controls .tool{width:36px;height:36px}.fh-controls .tool.lang{padding:0 8px;font-size:12px}.shell{padding:0 16px}.hero{grid-template-columns:minmax(0,1fr);padding:27px 22px;text-align:center;gap:5px}.eyebrow{justify-content:center}.hero-art{height:222px;width:200px}.robot{height:160px;top:56px}.footer{padding:35px 16px 80px}.footer .fh-logo{font-size:1.1rem}.footer .fh-logo svg{width:62px;height:50px}.footer .tagline{font-size:.9rem;margin-bottom:20px}.section{margin-top:32px}}
+@media(max-width:350px){.fay-header{padding-inline:12px}}
+</style></head><body>
+<div class="surface"><header class="fay-header"><div class="fh-logo"><svg viewBox="0 0 240 190"><ellipse class="shadow" cx="120" cy="176" fill="#b6d7c5" rx="99" ry="11"></ellipse><g class="tree" fill="#21785C"><path d="M8 91Q15 54 51 43Q62 10 108 19Q145 -3 171 28Q218 34 232 91Q120 62 8 91Z"></path><path d="M111 75Q97 127 64 165" fill="none" stroke="#21785C" stroke-linecap="round" stroke-width="16"></path></g><g class="child"><circle cx="148" cy="112" fill="#c9a052" r="15"></circle><path d="M118 170V158a30 30 0 0 1 60 0v12Z" fill="#21785C"></path></g></svg><span>فَيْء | <bdi>FAY’</bdi></span></div><div class="fh-controls"><button class="tool" id="access" aria-label="إمكانية الوصول" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="4" r="2"/><path d="M4 8.5 12 10l8-1.5M12 10v5m0 0-4 6m4-6 4 6"/></svg></button><button class="tool" id="reportSound" aria-label="استمع" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 9h4l5-4v14l-5-4H3z M16 8q5 4 0 8 M19 5q8 7 0 14"/></svg><svg class="sound-wave" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6"/><path d="M8 6v12"/><path d="M12 4v16"/><path d="M16 7v10"/><path d="M20 9v6"/></svg><svg class="sound-progress" viewBox="0 0 44 44" aria-hidden="true"><circle class="ring-track" cx="22" cy="22" r="19.5"/><circle id="reportSoundProgress" class="ring-value" cx="22" cy="22" r="19.5" pathLength="100"/></svg></button><button class="tool" id="cc" aria-label="النص الإرشادي" aria-pressed="false" type="button">CC</button><button class="tool lang" id="language" aria-label="English">EN | عربي</button></div></header>
+<div class="access-panel" id="accessPanel" hidden><button id="size" data-ar="تكبير النص" data-en="Text size">تكبير النص</button><button id="contrast" aria-pressed="false" data-ar="تباين أعلى" data-en="High contrast">تباين أعلى</button><button id="motion" aria-pressed="false" data-ar="تقليل الحركة" data-en="Reduce motion">تقليل الحركة</button></div>
+<main class="shell"><button type="button" id="reportAudioNotice" hidden data-ar="اضغط للاستماع" data-en="Tap to listen">اضغط للاستماع</button><a class="back" id="back" href="fay-explore-v20.html?view=pathways" data-ar="→ العودة لاختيار المسارات" data-en="← Back to pathways">→ العودة لاختيار المسارات</a>
+<section class="hero"><div><div class="eyebrow"><span id="heroIcon" aria-hidden="true"></span><span data-ar="الأمان والمساعدة" data-en="Safety and help">الأمان والمساعدة</span></div><h1 data-ar="الإبلاغ" data-en="Reporting">الإبلاغ</h1><h2 data-ar="من حقك تكون بأمان." data-en="You deserve to feel safe.">من حقك تكون بأمان.</h2><p class="call-note" data-ar="إذا صار لك شيء ضايقك أو خوّفك، مو لازم تواجهه لحالك. طلب المساعدة خطوة شجاعة، اختر الجهة اللي تناسب موقفك." data-en="If something upset or scared you, you don’t have to face it alone. Asking for help is brave. Choose the service that fits your situation.">إذا صار لك شيء ضايقك أو خوّفك، مو لازم تواجهه لحالك. طلب المساعدة خطوة شجاعة، اختر الجهة اللي تناسب موقفك.</p></div><div class="hero-art" aria-hidden="true"><svg class="hero-umbrella" viewBox="0 0 300 100" aria-hidden="true"><path d="M12 88 Q25 10 150 10 Q275 10 288 88 Q253 65 219 88 Q184 65 150 88 Q116 65 81 88 Q47 65 12 88Z" fill="#B9DFC9"/><path d="M150 10 Q100 30 81 88 M150 10 Q200 30 219 88" fill="none" stroke="#21785C" stroke-opacity=".4" stroke-width="2"/><circle cx="150" cy="9" r="5" fill="#D4AC59"/></svg><svg class="robot" aria-hidden="true" viewBox="0 0 220 280"><defs><linearGradient id="shell" x2=".8" y2="1"><stop stop-color="#f4f8f4"></stop><stop offset="1" stop-color="#a9c3b6"></stop></linearGradient><linearGradient id="face" x2=".5" y2="1"><stop stop-color="#31564b"></stop><stop offset="1" stop-color="#142f29"></stop></linearGradient></defs><ellipse cx="110" cy="269" fill="#bfd2c4" rx="68" ry="9"></ellipse><path d="M79 218V252M141 218V252" stroke="#30554b" stroke-width="25"></path><rect fill="url(#shell)" height="19" rx="10" width="46" x="58" y="245"></rect><rect fill="url(#shell)" height="19" rx="10" width="46" x="118" y="245"></rect><path d="M55 145Q23 168 36 199" fill="none" stroke="#30554b" stroke-linecap="round" stroke-width="24"></path><path class="arm" d="M170 150Q207 132 198 92" fill="none" stroke="#30554b" stroke-linecap="round" stroke-width="24"></path><rect fill="url(#shell)" height="104" rx="45" stroke="#a6c1b3" width="118" x="51" y="128"></rect><rect fill="#30554b" height="48" rx="13" width="56" x="82" y="151"></rect><path d="M94 169Q110 153 126 169Q110 164 94 169" fill="#c4a46c"></path><circle cx="110" cy="178" fill="#c4a46c" r="5"></circle><path d="M110 26V12" stroke="#30554b" stroke-width="6"></path><circle cx="110" cy="9" fill="#c4a46c" r="8"></circle><rect fill="url(#shell)" height="119" rx="45" stroke="#a6c1b3" stroke-width="2" width="188" x="16" y="24"></rect><rect fill="url(#face)" height="86" rx="37" width="156" x="32" y="40"></rect><g class="eyes" fill="#c0efd4"><rect height="29" rx="8" width="16" x="61" y="61"></rect><rect height="29" rx="8" width="16" x="143" y="61"></rect></g><path class="mouth" d="M98 86Q110 111 122 86" fill="none" stroke="#c0efd4" stroke-linecap="round" stroke-width="7"></path><ellipse class="talk-mouth" cx="110" cy="91" rx="12" ry="8" fill="#c0efd4"/></svg></div></section>
+<p id="reportCaption" role="status" hidden></p>
+<section class="section" aria-labelledby="emergencyTitle"><h2 id="emergencyTitle"><span id="emergencyIcon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 20h12M8 17V10a4 4 0 0 1 8 0v7M5 17h14v3H5zM12 2v2M3 8l2 1m14 0 2-1M4 3l2 2m12 0 2-2"/><path d="M10 10a2 2 0 0 1 2-2"/></svg></span><span data-ar="الطوارئ والإنقاذ" data-en="Emergency & rescue">الطوارئ والإنقاذ</span></h2><div class="grid" id="emergencyGrid"><article class="service"><span class="medal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 20h12M8 17V10a4 4 0 0 1 8 0v7M5 17h14v3H5zM12 2v2M3 8l2 1m14 0 2-1M4 3l2 2m12 0 2-2"/><path d="M10 10a2 2 0 0 1 2-2"/></svg></span><h3>الطوارئ الموحدة</h3><bdi class="number">911</bdi><p class="desc">خطر طارئ في مكة المكرمة والمدينة المنورة والرياض والشرقية.</p><a class="call" href="tel:911" aria-label="اتصل بـ الطوارئ الموحدة 911"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3H4c-1 0-1 1-1 2 0 9 7 16 16 16 1 0 2 0 2-1v-4l-5-2-2 3a14 14 0 0 1-7-7l3-2z"/></svg>اتصل الآن</a><a class="source" href="https://apd.gov.sa/web/content/84573#page=28" target="_blank" rel="noopener noreferrer">المصدر الرسمي</a></article><article class="service"><span class="medal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3 8 8 11 5-3 8-6 8-11V5z"/><path d="m12 6 1.3 2.8 3.2.5-2.3 2.2.5 3.1-2.7-1.5-2.7 1.5.5-3.1-2.3-2.2 3.2-.5z"/></svg></span><h3>الشرطة</h3><bdi class="number">999</bdi><p class="desc">خطر أمني أو اعتداء، في جميع مناطق المملكة.</p><a class="call" href="tel:999" aria-label="اتصل بـ الشرطة 999"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3H4c-1 0-1 1-1 2 0 9 7 16 16 16 1 0 2 0 2-1v-4l-5-2-2 3a14 14 0 0 1-7-7l3-2z"/></svg>اتصل الآن</a><a class="source" href="https://my.gov.sa/ar/emergency-contact" target="_blank" rel="noopener noreferrer">المصدر الرسمي</a></article><article class="service"><span class="medal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h11v12H3zM14 10h4l3 4v4h-7M16 10v4h5M1 18h22"/><circle cx="6" cy="18" r="2.2" fill="#165443"/><circle cx="18" cy="18" r="2.2" fill="#165443"/><path d="M6 10h4m-2-2v4M5 3h5" /></svg></span><h3>الهلال الأحمر السعودي</h3><bdi class="number">997</bdi><p class="desc">حالة إسعافية أو إصابة تحتاج مساعدة عاجلة.</p><a class="call" href="tel:997" aria-label="اتصل بـ الهلال الأحمر السعودي 997"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3H4c-1 0-1 1-1 2 0 9 7 16 16 16 1 0 2 0 2-1v-4l-5-2-2 3a14 14 0 0 1-7-7l3-2z"/></svg>اتصل الآن</a><a class="source" href="https://my.gov.sa/ar/emergency-contact" target="_blank" rel="noopener noreferrer">المصدر الرسمي</a></article><article class="service"><span class="medal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 18h18v2H3zM5 18v-5a7 7 0 0 1 14 0v5M9 7V5h6v2M9 11h6"/><path d="M12 14v2"/></svg></span><h3>الدفاع المدني</h3><bdi class="number">998</bdi><p class="desc">حريق أو خطر يحتاج إلى الإنقاذ.</p><a class="call" href="tel:998" aria-label="اتصل بـ الدفاع المدني 998"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3H4c-1 0-1 1-1 2 0 9 7 16 16 16 1 0 2 0 2-1v-4l-5-2-2 3a14 14 0 0 1-7-7l3-2z"/></svg>اتصل الآن</a><a class="source" href="https://my.gov.sa/ar/emergency-contact" target="_blank" rel="noopener noreferrer">المصدر الرسمي</a></article></div></section>
+<section class="section" aria-labelledby="protectionTitle"><h2 id="protectionTitle"><span id="protectionIcon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3 8 8 11 5-3 8-6 8-11V5z"/><path d="M12 15c-3.5-2.1-5.5-4-4-5.8 1.2-1.3 3-.6 4 .6 1-1.2 2.8-1.9 4-.6 1.5 1.8-.5 3.7-4 5.8z"/></svg></span><span data-ar="حماية الطفل وحقوقه" data-en="Child protection & rights">حماية الطفل وحقوقه</span></h2><div class="grid protection" id="protectionGrid"><article class="service"><span class="medal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3 8 8 11 5-3 8-6 8-11V5z"/><path d="M12 15c-3.5-2.1-5.5-4-4-5.8 1.2-1.3 3-.6 4 .6 1-1.2 2.8-1.9 4-.6 1.5 1.8-.5 3.7-4 5.8z"/></svg></span><h3>الحماية من الإيذاء</h3><bdi class="number">1919</bdi><p class="desc">للإبلاغ عن الإيذاء أو العنف ضد الأطفال.</p><a class="call" href="tel:1919" aria-label="اتصل بـ الحماية من الإيذاء 1919"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3H4c-1 0-1 1-1 2 0 9 7 16 16 16 1 0 2 0 2-1v-4l-5-2-2 3a14 14 0 0 1-7-7l3-2z"/></svg>اتصل الآن</a><a class="source" href="https://www.hrsd.gov.sa/ministry/about-ministry/about-us/ministry-sectors/767581" target="_blank" rel="noopener noreferrer">المصدر الرسمي</a></article><article class="service"><span class="medal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 13v-2a8 8 0 0 1 16 0v2M4 12h3v6H5a1 1 0 0 1-1-1zm16 0h-3v6h2a1 1 0 0 0 1-1zM18 18v1a3 3 0 0 1-3 3h-3"/><path d="M10 11h.01M14 11h.01M10 14q2 2 4 0"/></svg></span><h3>خط مساندة الطفل</h3><bdi class="number">116111</bdi><p class="desc">للدعم والإرشاد، يوميًا من 7 صباحًا إلى 11 مساءً.</p><a class="call" href="tel:116111" aria-label="اتصل بـ خط مساندة الطفل 116111"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3H4c-1 0-1 1-1 2 0 9 7 16 16 16 1 0 2 0 2-1v-4l-5-2-2 3a14 14 0 0 1-7-7l3-2z"/></svg>اتصل الآن</a><a class="source" href="https://apd.gov.sa/web/content/84573#page=28" target="_blank" rel="noopener noreferrer">المصدر الرسمي</a></article><article class="service"><span class="medal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v17m-5 1h10M3 6h18M6 6l-4 8h8zm12 0-4 8h8zM2 14a4 3 0 0 0 8 0m4 0a4 3 0 0 0 8 0"/><circle cx="12" cy="3" r="1.2"/></svg></span><h3>هيئة حقوق الإنسان</h3><bdi class="number">19922</bdi><p class="desc">للشكاوى والبلاغات المتعلقة بحقوق الإنسان.</p><a class="call" href="tel:19922" aria-label="اتصل بـ هيئة حقوق الإنسان 19922"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3H4c-1 0-1 1-1 2 0 9 7 16 16 16 1 0 2 0 2-1v-4l-5-2-2 3a14 14 0 0 1-7-7l3-2z"/></svg>اتصل الآن</a><a class="source" href="https://my.gov.sa/ar/services/19658" target="_blank" rel="noopener noreferrer">المصدر الرسمي</a></article></div></section>
+</main></div><footer class="footer"><div class="fh-logo"><svg viewBox="0 0 240 190"><ellipse class="shadow" cx="120" cy="176" fill="#b6d7c5" rx="99" ry="11"></ellipse><g class="tree" fill="#21785C"><path d="M8 91Q15 54 51 43Q62 10 108 19Q145 -3 171 28Q218 34 232 91Q120 62 8 91Z"></path><path d="M111 75Q97 127 64 165" fill="none" stroke="#21785C" stroke-linecap="round" stroke-width="16"></path></g><g class="child"><circle cx="148" cy="112" fill="#c9a052" r="15"></circle><path d="M118 170V158a30 30 0 0 1 60 0v12Z" fill="#21785C"></path></g></svg><span>فَيْء | <bdi>FAY’</bdi></span></div><p class="tagline" data-ar="أمانٌ يحتضن، ووعيٌ يحمي." data-en="Safety that embraces. Awareness that protects.">أمانٌ يحتضن، ووعيٌ يحمي.</p><p class="copyright" data-ar="جميع الحقوق محفوظة لمنصة فَيْء © 2026" data-en="© 2026 FAY’. All rights reserved.">جميع الحقوق محفوظة لمنصة فَيْء © 2026</p></footer><div id="helpToast" role="region" aria-label="المساندة"><button type="button" aria-label="إغلاق" id="closeToast" hidden>×</button><p data-ar="فَيْء لا يرسل بلاغًا نيابة عنك. زر الاتصال يفتح تطبيق الهاتف فقط. إذا تحتاج أحد يوجّهك، اختر المساندة." data-en="FAY’ does not submit reports for you. The call button only opens your phone app. If you need guidance, choose Support.">فَيْء لا يرسل بلاغًا نيابة عنك. زر الاتصال يفتح تطبيق الهاتف فقط. إذا تحتاج أحد يوجّهك، اختر المساندة.</p><a id="support" href="fay-support-v09.html" data-ar="أحتاج مساندة" data-en="I need support">أحتاج مساندة</a></div>
+<a id="helpMini" href="fay-support-v09.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3 8 8 11 5-3 8-6 8-11V5z"/><path d="M12 15c-3.5-2.1-5.5-4-4-5.8 1.2-1.3 3-.6 4 .6 1-1.2 2.8-1.9 4-.6 1.5 1.8-.5 3.7-4 5.8z"/></svg><span data-ar="مساندة طفل" data-en="Child Support">مساندة طفل</span></a>
+<dialog id="reportConfirm" aria-labelledby="confirmHeading" aria-describedby="confirmHint">
+<div class="report-confirm-emblem" aria-hidden="true">
+  <span class="report-confirm-halo"></span>
+  <svg viewBox="0 0 240 190">
+   <path class="report-confirm-piece report-confirm-tree" fill="#21785C" d="M8 91Q15 54 51 43Q62 10 108 19Q145 -3 171 28Q218 34 232 91Q120 62 8 91Z"/>
+   <path class="report-confirm-piece report-confirm-trunk" d="M111 75Q97 127 64 165" fill="none" stroke="#21785C" stroke-linecap="round" stroke-width="16"/>
+   <ellipse class="report-confirm-piece report-confirm-shadow" cx="120" cy="176" fill="#b6d7c5" rx="99" ry="11"/>
+   <g class="report-confirm-piece report-confirm-child"><circle cx="148" cy="112" fill="#c9a052" r="15"/><path d="M118 170V158a30 30 0 0 1 60 0v12Z" fill="#21785C"/></g>
+  </svg>
+ </div>
+<h2 id="confirmHeading" data-ar="متأكد إنك تبي تتواصل مع هذي الجهة؟" data-en="Are you sure you want to contact this service?">متأكد إنك تبي تتواصل مع هذي الجهة؟</h2>
+<div class="confirm-agency"><span id="confirmAgency"></span><bdi class="confirm-number" id="confirmNumber"></bdi></div>
+<p id="confirmHint" data-ar="راح يفتح لك تطبيق الهاتف عشان تتصل. ما راح ينرسل بلاغ تلقائيًا." data-en="Your phone app will open so you can call. No report is sent automatically.">راح يفتح لك تطبيق الهاتف عشان تتصل. ما راح ينرسل بلاغ تلقائيًا.</p>
+<div class="confirm-actions"><a id="confirmYes" class="confirm-yes" data-ar="نعم" data-en="Yes">نعم</a><button id="confirmNo" class="confirm-no" type="button" data-ar="لا" data-en="No">لا</button></div>
+</dialog>
+<script>
+'use strict';
+const $=id=>document.getElementById(id),params=new URLSearchParams(location.search);let lang=params.get('lang')==='en'?1:0,muted=params.get('muted')==='1',scale=0;
+let services=[{"id":"emergency","group":"emergency","phone":"911","name":["الطوارئ الموحدة","Unified emergency services"],"desc":["خطر طارئ في مكة المكرمة والمدينة المنورة والرياض والشرقية.","Immediate danger in Makkah, Madinah, Riyadh or the Eastern Province."],"source":"https://apd.gov.sa/web/content/84573#page=28","icon":"siren"},{"id":"police","group":"emergency","phone":"999","name":["الشرطة","Police"],"desc":["خطر أمني أو اعتداء، في جميع مناطق المملكة.","Security threats or assault, across Saudi Arabia."],"source":"https://my.gov.sa/ar/emergency-contact","icon":"badge"},{"id":"ambulance","group":"emergency","phone":"997","name":["الهلال الأحمر السعودي","Saudi Red Crescent"],"desc":["حالة إسعافية أو إصابة تحتاج مساعدة عاجلة.","Medical emergencies and injuries requiring urgent help."],"source":"https://my.gov.sa/ar/emergency-contact","icon":"ambulance"},{"id":"civil","group":"emergency","phone":"998","name":["الدفاع المدني","Civil Defense"],"desc":["حريق أو خطر يحتاج إلى الإنقاذ.","Fire or an emergency requiring rescue."],"source":"https://my.gov.sa/ar/emergency-contact","icon":"fire"},{"id":"protection","group":"protection","phone":"1919","name":["الحماية من الإيذاء","Protection from abuse"],"desc":["للإبلاغ عن الإيذاء أو العنف ضد الأطفال.","Report abuse or violence against children."],"source":"https://www.hrsd.gov.sa/ministry/about-ministry/about-us/ministry-sectors/767581","icon":"shield"},{"id":"child","group":"protection","phone":"116111","name":["خط مساندة الطفل","Child Helpline"],"desc":["للدعم والإرشاد، يوميًا من 7 صباحًا إلى 11 مساءً.","Support and guidance, daily 7 am–11 pm."],"source":"https://apd.gov.sa/web/content/84573#page=28","icon":"headset"},{"id":"rights","group":"protection","phone":"19922","name":["هيئة حقوق الإنسان","Human Rights Commission"],"desc":["للشكاوى والبلاغات المتعلقة بحقوق الإنسان.","Complaints and reports about human rights."],"source":"https://my.gov.sa/ar/services/19658","icon":"scales"}];
+const icons={
+siren:'<path d="M6 20h12M8 17V10a4 4 0 0 1 8 0v7M5 17h14v3H5zM12 2v2M3 8l2 1m14 0 2-1M4 3l2 2m12 0 2-2"/><path d="M10 10a2 2 0 0 1 2-2"/>',
+badge:'<path d="M12 2 4 5v6c0 5 3 8 8 11 5-3 8-6 8-11V5z"/><path d="m12 6 1.3 2.8 3.2.5-2.3 2.2.5 3.1-2.7-1.5-2.7 1.5.5-3.1-2.3-2.2 3.2-.5z"/>',
+ambulance:'<path d="M3 6h11v12H3zM14 10h4l3 4v4h-7M16 10v4h5M1 18h22"/><circle cx="6" cy="18" r="2.2" fill="#165443"/><circle cx="18" cy="18" r="2.2" fill="#165443"/><path d="M6 10h4m-2-2v4M5 3h5" />',
+fire:'<path d="M3 18h18v2H3zM5 18v-5a7 7 0 0 1 14 0v5M9 7V5h6v2M9 11h6"/><path d="M12 14v2"/>',
+shield:'<path d="M12 2 4 5v6c0 5 3 8 8 11 5-3 8-6 8-11V5z"/><path d="M12 15c-3.5-2.1-5.5-4-4-5.8 1.2-1.3 3-.6 4 .6 1-1.2 2.8-1.9 4-.6 1.5 1.8-.5 3.7-4 5.8z"/>',
+headset:'<path d="M4 13v-2a8 8 0 0 1 16 0v2M4 12h3v6H5a1 1 0 0 1-1-1zm16 0h-3v6h2a1 1 0 0 0 1-1zM18 18v1a3 3 0 0 1-3 3h-3"/><path d="M10 11h.01M14 11h.01M10 14q2 2 4 0"/>',
+scales:'<path d="M12 3v17m-5 1h10M3 6h18M6 6l-4 8h8zm12 0-4 8h8zM2 14a4 3 0 0 0 8 0m4 0a4 3 0 0 0 8 0"/><circle cx="12" cy="3" r="1.2"/>',
+phone:'<path d="M8 3H4c-1 0-1 1-1 2 0 9 7 16 16 16 1 0 2 0 2-1v-4l-5-2-2 3a14 14 0 0 1-7-7l3-2z"/>'
+};
+function icon(k){return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+icons[k]+'</svg>'}
+const tr=(ar,en)=>lang?en:ar;
+const REPORT_SOUND_ICON="<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 9v6h4l5 4V5L7 9H3zM16 8a6 6 0 0 1 0 8M19 5a10 10 0 0 1 0 14\"/></svg>";
+function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function url(page,back=false){const p=new URLSearchParams({lang:tr('ar','en'),muted:muted?'1':'0'});if(back)p.set('view','pathways');if(params.get('demo')==='1')p.set('demo','1');return page+'?'+p.toString()}
+function card(s){return '<article class="service" data-service-id="'+esc(s.id)+'"><button type="button" class="medal" aria-label="'+esc(tr('استمع إلى ','Listen to ')+s.name[lang])+'">'+icon(s.icon)+'</button><h3>'+esc(s.name[lang])+'</h3><bdi class="number">'+esc(s.phone)+'</bdi><p class="desc">'+esc(s.desc[lang])+'</p>'+'<a class="call" href="tel:'+esc(s.phone)+'" aria-label="'+esc(tr('اتصل بـ ','Call ')+s.name[lang]+' '+s.phone)+'">'+icon('phone')+tr('اتصل الآن','Call now')+'</a><a class="source" href="'+esc(s.source)+'" target="_blank" rel="noopener noreferrer">'+tr('المصدر الرسمي','Official source')+'</a></article>'}
+function render(){document.documentElement.lang=tr('ar','en');document.documentElement.dir=tr('rtl','ltr');document.title=tr('فَيْء | الإبلاغ','FAY’ | Reporting');document.querySelectorAll('[data-ar]').forEach(e=>e.textContent=e.dataset[tr('ar','en')]);$('language').textContent=tr('EN | عربي','العربية | EN');$('language').setAttribute('aria-label',tr('English','العربية'));$('access').setAttribute('aria-label',tr('إمكانية الوصول','Accessibility'));$('back').href=url('fay-explore-v20.html',true);$('support').href=url('fay-support-v09.html');$('helpMini').href=$('support').href;$('helpMini').setAttribute('aria-label',tr('مساندة طفل','Child Support'));$('closeToast').setAttribute('aria-label',tr('إغلاق','Close'));$('closeToast').setAttribute('title',tr('إغلاق','Close'));$('emergencyGrid').innerHTML=services.filter(s=>s.group==='emergency').map(card).join('');$('protectionGrid').innerHTML=services.filter(s=>s.group==='protection').map(card).join('');if(typeof window!=='undefined'&&window.reportVoiceReady)window.reportVoiceReady.sync()}
+$('heroIcon').innerHTML=icon('shield');$('emergencyIcon').innerHTML=icon('siren');$('protectionIcon').innerHTML=icon('shield');$('language').onclick=()=>{lang=1-lang;render()};$('access').onclick=()=>{$('accessPanel').hidden=!$('accessPanel').hidden;$('access').setAttribute('aria-expanded',String(!$('accessPanel').hidden))};$('size').onclick=()=>{scale=(scale+1)%3;document.documentElement.style.setProperty('--scale',[1,1.15,1.3][scale])};$('contrast').onclick=()=>{$('contrast').setAttribute('aria-pressed',String(document.body.classList.toggle('contrast')))};$('motion').onclick=()=>{$('motion').setAttribute('aria-pressed',String(document.body.classList.toggle('reduced')))};render();
+if(location.protocol==='http:'||location.protocol==='https:'){
+ fetch('api.php?action=report',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('catalog');return r.json()}).then(d=>{
+ if(Array.isArray(d.items)&&d.items.length===services.length&&d.items.every((v,i)=>JSON.stringify(v)===JSON.stringify(services[i]))){services=d.items;render()}
+ }).catch(()=>{});
+}
+</script><script>
+(function(){
+ const toast=document.getElementById('helpToast'),mini=document.getElementById('helpMini'),close=document.getElementById('closeToast');
+ if(!mini)return;
+ document.body.classList.add('help-js');
+ const label=mini.querySelector('span');
+ function sync(){
+   const k=document.documentElement.lang.toLowerCase().startsWith('en')?'en':'ar';
+   const texts=toast?[...toast.querySelectorAll('[data-ar]'),label]:[label];
+   texts.forEach(e=>{if(e.textContent!==e.dataset[k])e.textContent=e.dataset[k]});
+   mini.setAttribute('aria-label',label.dataset[k]);if(close){close.setAttribute('aria-label',k==='ar'?'إغلاق':'Close');close.title=k==='ar'?'إغلاق':'Close'}
+   if(toast){
+     toast.setAttribute('aria-label',k==='ar'?'المساندة':'Support');
+     const q=new URLSearchParams(location.search);
+     let m=q.get('muted')==='1';
+     if(typeof userMuted==='boolean')m=userMuted;
+     else if(typeof muted==='boolean')m=muted;
+     else if(typeof audioWanted==='boolean')m=!audioWanted;
+     const p=new URLSearchParams({lang:k,muted:m?'1':'0'});
+     if(q.get('demo')==='1')p.set('demo','1');
+     const href='fay-support-v09.html?'+p.toString();
+     mini.href=href;toast.querySelector('a').href=href;
+   }
+ }
+ sync();
+ if(typeof MutationObserver!=='undefined')new MutationObserver(sync).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
+ mini.addEventListener('click',sync);
+ if(!toast)return;
+ toast.querySelector('a').addEventListener('click',sync);
+ function dismiss(){toast.classList.add('off')}
+ close.hidden=false;close.addEventListener('click',()=>{dismiss();mini.focus()});
+ function expire(){if(toast.matches(':hover,:focus-within')){setTimeout(expire,1200);return}dismiss()}
+ function start(){setTimeout(expire,10000)}
+ const splash=document.getElementById('fayOpening');
+ if(splash&&!splash.hidden&&typeof MutationObserver!=='undefined'){
+    toast.hidden=true;const wait=new MutationObserver(()=>{if(splash.hidden){wait.disconnect();toast.hidden=false;start()}});wait.observe(splash,{attributes:true,attributeFilter:['hidden']});
+ }else start();
+})();
+</script>
+
+
+<script>
+const reportVoice=(()=>{
+ const clips={"en":{"welcome":"audio/report-welcome-en.mp3","civil":"audio/report-civil-en.mp3","ambulance":"audio/report-ambulance-en.mp3","police":"audio/report-police-en.mp3","emergency":"audio/report-emergency-en.mp3","protection":"audio/report-protection-en.mp3","child":"audio/report-child-en.mp3","rights":"audio/report-rights-en.mp3","confirm":"audio/report-confirm-en.mp3"},"ar":{"confirm":"audio/report-confirm-ar.mp3","welcome":"audio/report-welcome-ar.mp3","emergency":"audio/report-emergency-ar.mp3","police":"audio/report-police-ar.mp3","ambulance":"audio/report-ambulance-ar.mp3","civil":"audio/report-civil-ar.mp3","protection":"audio/report-protection-ar.mp3","child":"audio/report-child-ar.mp3","rights":"audio/report-rights-ar.mp3"}};
+ const sound=$('reportSound'), notice=$('reportAudioNotice'), modal=$('reportConfirm');
+ let active=null,key=null,epoch=0,attempted=false,playing=false,captionEnabled=false,voiceMode=false,retryWelcome=false,retryKey='welcome';
+ function available(k){return clips[lang?'en':'ar'][k]}
+ function speechText(k){if(k==='welcome')return tr('يا هلا فيك في مسار الإبلاغ. اختر الجهة اللي تناسب موقفك. وإذا تبي تتصل، اضغط على اتصل الآن.','Welcome to the reporting pathway. Choose the service that suits your situation.');const selected=services.find(v=>v.id===k);return selected?selected.name[lang]+'. '+selected.desc[lang]:''}
+ function showNotice(message){notice.textContent=message;notice.hidden=false}
+ function blocked(){retryWelcome=key==='welcome';showNotice(tr('اضغط للاستماع','Tap to listen'))}
+ function speakLocal(k,n){
+   const synth=window.speechSynthesis;
+   const text=speechText(k);
+   if(!synth||!text||!window.SpeechSynthesisUtterance){stop();showNotice(tr('الصوت العربي الأصلي غير متوفر.','Audio unavailable.'));return false}
+   const voices=synth.getVoices().filter(v=>v.localService&&v.lang.toLowerCase().startsWith(lang?'en':'ar'));
+   const v=voices.find(v=>v.lang.toLowerCase()==='ar-sa')||voices[0];
+   if(!v){stop();retryWelcome=k==='welcome';showNotice(tr('الصوت العربي المحلي غير متاح على جهازك. اضغط لإعادة المحاولة.','Local voice unavailable. Tap to retry.'));return false}
+   const u=new SpeechSynthesisUtterance(text);u.voice=v;u.lang=v.lang;u.rate=.94;
+   active=u;voiceMode=true;key=k;sync();
+   u.onstart=()=>{if(n===epoch){playing=true;retryWelcome=false;sync()}};
+   u.onend=()=>{if(n===epoch)stop()};
+   u.onerror=()=>{if(n===epoch){stop();showNotice(tr('اضغط للاستماع','Tap to listen'));retryWelcome=k==='welcome'}};
+   try{synth.speak(u)}catch(e){u.onerror();return false}
+   return true
+ }
+ function sync(){
+  sound.setAttribute('aria-pressed',String(!muted));
+  sound.setAttribute('aria-label',tr(muted?'تشغيل الصوت':'كتم الصوت',muted?'Enable audio':'Mute audio'));
+  sound.title=sound.getAttribute('aria-label');
+  sound.classList.toggle('is-speaking',playing);
+  document.body.classList.toggle('talking',playing);
+  $('cc').setAttribute('aria-pressed',String(captionEnabled));$('cc').setAttribute('aria-label',tr('إظهار النص الإرشادي','Show guidance text'));
+  $('reportCaption').hidden=!captionEnabled;
+  const selected=services.find(v=>v.id===key);
+  $('reportCaption').textContent=key==='confirm'?$('confirmHeading').textContent+' '+$('confirmHint').textContent:selected?selected.name[lang]+' — '+selected.desc[lang]:tr('من حقك تكون بأمان. إذا صار لك شيء ضايقك أو خوّفك، مو لازم تواجهه لحالك. طلب المساعدة خطوة شجاعة، اختر الجهة اللي تناسب موقفك.','You deserve to feel safe. If something upset or scared you, you don’t have to face it alone. Asking for help is brave. Choose the service that fits your situation.');
+
+  document.querySelectorAll('.service .medal').forEach(b=>b.classList.toggle('is-speaking',b.closest('.service').dataset.serviceId===key&&playing));
+  // Preserve the selected language and mute preference across all route links.
+  $('back').href=url('fay-explore-v20.html',true);
+  $('support').href=url('fay-support-v09.html');$('helpMini').href=$('support').href;
+  const toastLink=$('helpToast').querySelector('a');if(toastLink)toastLink.href=$('support').href;
+ }
+ function stop(){
+  epoch++;let a=active,wasVoice=voiceMode;active=null;key=null;playing=false;voiceMode=false;sound.style.setProperty('--sound-progress','0');
+  if(a){if(wasVoice){if(window.speechSynthesis)window.speechSynthesis.cancel()}else{a.pause();a.removeAttribute('src');a.load()}}
+  notice.hidden=true;sync();
+ }
+ function play(k){
+  if(muted){stop();return false}if(!available(k)&&!speechText(k)){stop();return false}
+  if(active&&key===k)return true;
+  stop();const n=epoch;retryKey=k;if(!available(k)){showNotice(tr('التسجيل غير متوفر','Recording unavailable'));return false}const a=new Audio(available(k));active=a;key=k;sync();
+  a.onplaying=()=>{if(n===epoch){playing=true;retryWelcome=false;sync()}};
+  a.onpause=()=>{if(n===epoch){playing=false;sync()}};
+  a.ontimeupdate=()=>{if(n===epoch&&Number.isFinite(a.duration)&&a.duration>0)sound.style.setProperty('--sound-progress',String(Math.max(0,Math.min(100,100*a.currentTime/a.duration))))};
+  a.onended=()=>{if(n===epoch)stop()};
+  function failure(){if(n!==epoch)return;stop();retryWelcome=k==='welcome';showNotice(tr('اضغط للاستماع','Tap to listen'));}
+  a.onerror=failure;try{const promise=a.play();if(promise)promise.catch(failure)}catch(e){failure()}
+  return true;
+ }
+ function welcome(){attempted=true;if(!muted)play('welcome')}
+ sound.addEventListener('click',()=>{if(active){muted=true;stop()}else {muted=false;welcome()}sync()});
+ $('cc').addEventListener('click',()=>{captionEnabled=!captionEnabled;sync()});
+ notice.addEventListener('click',()=>{muted=false;play(retryKey)});
+ $('language').addEventListener('click',()=>{stop();welcome()});
+ document.addEventListener('pointerover',e=>{
+  if((e.pointerType!=='mouse'&&e.pointerType!=='pen')||modal.open||muted)return;
+  const c=e.target.closest('.service');if(!c||c.contains(e.relatedTarget))return;
+  play(c.dataset.serviceId);
+ });
+ document.addEventListener('focusin',e=>{
+  if(modal.open||muted||!e.target.matches('.medal:focus-visible'))return;
+  const c=e.target.closest('.service');if(c)play(c.dataset.serviceId);
+ });
+ document.addEventListener('click',e=>{
+  const b=e.target.closest('.medal');if(!b)return;
+  e.preventDefault();if(!muted)play(b.closest('.service').dataset.serviceId);
+ });
+ document.addEventListener('pointerdown',e=>{
+  if(muted||!retryWelcome||modal.open||e.target.closest('.service,button,a'))return;
+  retryWelcome=false;welcome();
+ });
+ if(window.speechSynthesis&&window.speechSynthesis.addEventListener)window.speechSynthesis.addEventListener('voiceschanged',()=>{
+  if(!muted&&!active&&!lang&&notice.hidden===false&&retryWelcome)welcome();
+ });
+ window.addEventListener('pagehide',stop);
+ document.addEventListener('visibilitychange',()=>{if(document.hidden)stop()});
+ sync();if(!attempted)setTimeout(welcome,150);
+ return {play,stop,sync};
+})();
+window.reportVoiceReady=reportVoice;
+</script>
+<script>
+(function(){
+ const modal=$('reportConfirm'), yes=$('confirmYes'), no=$('confirmNo');
+ let selected=null, prior=null;
+ function openConfirm(card, trigger){
+   const phone=card.querySelector('.number').textContent.trim();
+   if(!/^\d+$/.test(phone))return;
+   selected=phone;
+   prior=trigger instanceof HTMLElement && trigger.matches('a,button')?trigger:card.querySelector('.call');
+   $('confirmAgency').textContent=card.querySelector('h3').textContent;
+   $('confirmNumber').textContent=phone;
+   yes.href='tel:'+phone;
+   modal.showModal();
+   if(typeof reportVoice!=='undefined')reportVoice.play('confirm');
+   no.focus({preventScroll:true});
+ }
+ function closeConfirm(){if(typeof reportVoice!=='undefined')reportVoice.stop();if(modal.open)modal.close();}
+ document.addEventListener('click',function(ev){
+   const target=ev.target instanceof Element?ev.target:null;
+   const card=target&&target.closest('.service');
+   if(!card||target.closest('.source, .medal'))return;
+   ev.preventDefault();
+   if(!modal.open)openConfirm(card,target.closest('a,button')||target);
+ });
+ no.addEventListener('click',closeConfirm);
+ yes.addEventListener('click',function(ev){
+   if(!selected){ev.preventDefault();return;}
+   // The tel link is activated only by the user's affirmative choice.
+   setTimeout(closeConfirm,0);
+ });
+ modal.addEventListener('close',function(){
+   selected=null;yes.removeAttribute('href');
+   if(typeof reportVoice!=='undefined')reportVoice.stop();
+   if(prior&&prior.isConnected)prior.focus({preventScroll:true});
+   prior=null;
+ });
+})();
+</script>
+<style id="fay-unified-pathway-design">
+html,body{max-width:100%;overflow-x:clip}
+body{margin:0;color:#164537;font-family:"Tajawal","Segoe UI",Tahoma,Arial,sans-serif;background:linear-gradient(180deg,#faf8ef 0%,#edf3e8 37%,#c2dfce 67%,#103e33 100%);min-height:100vh}
+.wrapper,.surface{max-width:none;margin:0;padding:0;background:transparent;min-height:0}
+header.top,header.fay-header{max-width:1240px;margin:0 auto;padding:22px 36px;display:flex;justify-content:space-between;align-items:center;gap:18px;position:relative;flex-wrap:nowrap}
+header .fh-logo{display:flex;align-items:center;gap:10px;font-size:1.35rem;font-weight:800}
+header .fh-logo svg{width:65px;height:52px;display:block}
+header .tools,header .fh-controls{display:flex;align-items:center;direction:ltr;gap:8px}
+header .tool{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;flex-shrink:0;border:1px solid #21785C;background:#21785C;color:#F7F2E8;border-radius:50%;font-size:14px;font-weight:600;padding:0;cursor:pointer}
+header .tool.lang{width:auto;padding:0 13px;font-size:13px;border-radius:22px}
+header .tool svg{width:20px;height:20px}
+header .tool:hover,header .tool[aria-pressed=true],header .tool[aria-expanded=true]{background:#103F35;border-color:#D4AC59;box-shadow:none}
+main,main.shell{max-width:1240px;margin:auto;padding:0 36px}
+.back{display:inline-block;margin:4px 0 18px;text-decoration:none;font-size:.9rem;font-weight:700;padding:0}
+.hero{position:relative;overflow:hidden;isolation:isolate;background:linear-gradient(120deg,#2b8266,#145342 65%,#123f35);border-radius:28px;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);align-items:center;min-height:300px;padding:40px 64px;color:#faf8ee;gap:20px;justify-content:normal;text-align:start}
+.hero:before,.hero:after{content:"";position:absolute;z-index:-1;width:270px;height:270px;border-radius:0 0 100% 0;background:#a5d1ba16;opacity:1;inset-inline-end:-70px;inset-inline-start:auto;top:-100px;bottom:auto}
+.hero:after{inset-inline-start:-100px;inset-inline-end:auto;top:auto;bottom:-120px;transform:rotate(180deg)}
+.hero>div{min-width:0}
+.eyebrow{display:flex;align-items:center;gap:8px;color:#e7c67d;font-weight:800;font-size:1rem}
+.eyebrow svg{width:24px;height:24px;display:block}
+.hero h1{font-size:clamp(2.5rem,5vw,4.15rem);margin:12px 0;font-weight:900;line-height:1.2;color:#f3d58b;overflow-wrap:break-word}
+.hero h2{font-size:clamp(1.25rem,2.2vw,1.75rem);margin:0 0 12px;font-weight:700;line-height:normal;overflow-wrap:break-word}
+.hero p,.hero .call-note{max-width:530px;line-height:1.8;margin:0;color:#fffdf6;font-size:1rem;overflow-wrap:break-word}
+.hero-art{position:relative;justify-self:center;width:min(255px,100%);height:268px;display:grid;place-items:center;animation:fayUnifiedFloat 5s ease-in-out infinite;margin:0;gap:0}
+.hero-art .hero-umbrella{display:block;position:absolute;width:100%;height:auto;top:0;left:50%;right:auto;transform:translateX(-50%);z-index:1}
+.hero-art .robot{position:absolute;display:block;top:68px;left:50%;right:auto;width:70%;height:200px;transform:translateX(-50%);margin:0;animation:none}
+.hero-art .eyes{animation:fayUnifiedBlink 6s infinite;transform-origin:center}
+@keyframes fayUnifiedFloat{50%{transform:translateY(-6px)}}
+@keyframes fayUnifiedBlink{0%,46%,50%,100%{transform:scaleY(1)}48%{transform:scaleY(.1)}}
+body.high-contrast,body.contrast{background:linear-gradient(#fff,#dcece0,#103e33)}
+@media(max-width:900px){.hero{padding:30px 32px}}
+@media(max-width:560px){header.top,header.fay-header{padding:14px 16px;flex-wrap:wrap;gap:10px}header .fh-logo{font-size:1.05rem}header .fh-logo svg{width:44px;height:38px}header .tools,header .fh-controls{gap:6px}header .tool{width:36px;height:36px}header .tool.lang{padding:0 8px;font-size:12px}main,main.shell{padding:0 16px}.hero{grid-template-columns:minmax(0,1fr);padding:27px 22px;text-align:center;gap:5px}.eyebrow{justify-content:center}.hero-art{height:222px;width:200px}.hero-art .robot{height:160px;top:56px}.hero p{margin-inline:auto}}
+@media(max-width:350px){header.top,header.fay-header{padding-inline:12px}}
+</style><style>.service .medal.is-speaking{box-shadow:0 0 0 4px #d4ac5955;border-color:#d4ac59}</style>
+<style id="fay-access-menu-style">
+#accessPanel.fay-access-menu{position:fixed!important;inset:auto!important;top:var(--access-top,72px)!important;left:var(--access-left,16px)!important;width:min(340px,calc(100vw - 24px))!important;max-width:none!important;max-height:calc(100dvh - var(--access-top,72px) - 12px);overflow:auto!important;display:block!important;margin:0!important;padding:16px!important;border:1px solid #b5cbbd!important;border-radius:19px!important;background:#faf8ef!important;box-shadow:0 14px 44px #103f3538!important;z-index:1200!important;text-align:start!important;color:#164537!important;box-sizing:border-box}
+#accessPanel.fay-access-menu[hidden]{display:none!important}
+#accessPanel .fay-access-heading{font:inherit;font-size:1.12rem;font-weight:850;margin:0;padding:0;color:#103f35}
+#accessPanel .fay-access-top{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0 0 12px}
+#accessPanel .fay-access-group{margin:10px 0 0;padding-block-start:10px;border-top:1px solid #d3e0d5;display:grid;gap:6px}
+#accessPanel .fay-access-label{font-size:.8rem;font-weight:800;color:#375e50;margin:1px 0 3px}
+#accessPanel button.fay-access-row,#accessPanel a.fay-access-row{display:flex!important;align-items:center;gap:10px;width:100%;min-height:42px;padding:9px 12px!important;box-sizing:border-box;margin:0!important;border:1px solid #ccddd0!important;border-radius:10px!important;text-align:start;font:inherit;font-size:.93rem;font-weight:600;background:#f1f5ed!important;color:#164537!important;text-decoration:none;cursor:pointer}
+#accessPanel .fay-access-row:is(:hover,:focus-visible){border-color:#b9954d!important;background:#e1eee0!important}
+#accessPanel button.fay-access-row[aria-pressed="true"]{background:#21785c!important;color:white!important;border-color:#21785c!important}
+#accessPanel .fay-access-close{border:0!important;margin:0!important;padding:0!important;background:transparent!important;color:#164537!important;font-size:25px;line-height:1;width:35px;height:35px;border-radius:50%;cursor:pointer}
+#accessPanel .fay-access-icon{width:25px;height:25px;display:grid;place-items:center;flex:none;border-radius:7px;color:#21785c;font-size:.85rem;font-weight:800;border:1px solid #a2c2b1}
+#accessPanel .fay-access-future{padding:7px 10px;color:#576e64;font-size:.83rem;display:flex;justify-content:space-between;gap:9px}
+#accessPanel .fay-access-future span:last-child{color:#7c602b;font-weight:700}
+</style>
+
+<script id="fay-access-menu-script">
+(function(){
+var panel=document.getElementById('accessPanel'),trigger=document.getElementById('access')||document.getElementById('accessBtn'),cc=document.getElementById('cc')||document.getElementById('captionBtn');
+if(!panel||!trigger)return;
+var size=document.getElementById('size')||document.getElementById('textBtn'),contrast=document.getElementById('contrast')||document.getElementById('contrastBtn'),motion=document.getElementById('motion')||document.getElementById('motionBtn');
+var lang=()=>document.documentElement.lang==='en'?'en':'ar';
+function el(tag,cls,ar,en){var n=document.createElement(tag);if(cls)n.className=cls;if(ar){n.dataset.fayAr=ar;n.dataset.fayEn=en;n.textContent=lang()==='en'?en:ar}return n}
+var heading=el('h3','fay-access-heading','إمكانية الوصول','Accessibility');heading.id='fayAccessTitle';
+var top=el('div','fay-access-top'),close=el('button','fay-access-close');close.type='button';close.textContent='×';top.append(heading,close);
+function group(ar,en){var g=el('section','fay-access-group');g.append(el('div','fay-access-label',ar,en));return g}
+function row(tag,icon,ar,en){var n=el(tag,'fay-access-row'),i=el('span','fay-access-icon'),label=el('span','',ar,en);i.textContent=icon;i.setAttribute('aria-hidden','true');n.append(i,label);if(tag==='button')n.type='button';return n}
+var hearing=group('الصم وضعاف السمع','Deaf and hard of hearing'),captions=row('button','CC','عرض النصوص الصوتية','Show audio text');hearing.append(captions);
+var future=el('div','fay-access-future');future.append(el('span','','لغة الإشارة','Sign language'),el('span','','قريبًا','Coming soon'));hearing.append(future);
+var speech=group('صعوبات النطق والتواصل','Speech and communication'),write=row('a','⌨','التواصل بالكتابة','Communicate by typing');speech.append(write);
+var visual=group('تخصيص العرض','Display preferences');
+[size,contrast,motion].forEach(b=>{if(b){b.classList.add('fay-access-row');if(!b.hasAttribute('aria-pressed'))b.setAttribute('aria-pressed','false');visual.append(b);b.addEventListener('click',()=>{setTimeout(()=>{if(b===size){var root=document.documentElement;var on=root.classList.contains('large-text')||parseFloat(root.style.getPropertyValue('--scale')||'1')>1;b.setAttribute('aria-pressed',String(on))}else{var body=document.body,root=document.documentElement;var classes=b===contrast?['contrast','high-contrast']:['reduced','reduce-motion'];b.setAttribute('aria-pressed',String(classes.some(c=>body.classList.contains(c)||root.classList.contains(c))))}},0)})}});
+panel.replaceChildren(top,hearing,speech,visual);panel.classList.add('fay-access-menu');panel.setAttribute('role','region');panel.setAttribute('aria-labelledby',heading.id);document.body.appendChild(panel);
+function sync(){
+ panel.querySelectorAll('[data-fay-ar]').forEach(n=>n.textContent=lang()==='en'?n.dataset.fayEn:n.dataset.fayAr);
+ close.setAttribute('aria-label',lang()==='en'?'Close accessibility options':'إغلاق خيارات الوصول');
+ var p=new URLSearchParams(location.search),q=new URLSearchParams({lang:lang(),muted:p.get('muted')==='1'?'1':'0',input:'text'});if(p.get('demo')==='1')q.set('demo','1');write.href='fay-explore-v20.html?'+q.toString();
+}
+function place(){if(panel.hidden)return;var r=trigger.getBoundingClientRect(),w=Math.min(340,window.innerWidth-24);panel.style.setProperty('--access-left',Math.max(12,Math.min(r.left,window.innerWidth-w-12))+'px');panel.style.setProperty('--access-top',Math.max(12,Math.min(r.bottom+11,window.innerHeight-160))+'px')}
+function hide(focus){panel.hidden=true;trigger.setAttribute('aria-expanded','false');if(focus)trigger.focus({preventScroll:true})}
+close.addEventListener('click',()=>hide(true));
+captions.addEventListener('click',()=>{hide(false);if(cc){if(cc.getAttribute('aria-pressed')!=='true')cc.click();else cc.focus({preventScroll:true})}});
+trigger.addEventListener('click',()=>{sync();place();if(!panel.hidden)close.focus({preventScroll:true})});
+document.addEventListener('pointerdown',e=>{if(!panel.hidden&&!panel.contains(e.target)&&!trigger.contains(e.target))hide(false)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!panel.hidden){hide(true);e.preventDefault()}});
+window.addEventListener('resize',place);window.addEventListener('scroll',place,{passive:true});
+if(typeof MutationObserver!=='undefined'){new MutationObserver(()=>{place()}).observe(panel,{attributes:true,attributeFilter:['hidden']});new MutationObserver(sync).observe(document.documentElement,{attributes:true,attributeFilter:['lang']})}
+trigger.setAttribute('aria-controls','accessPanel');sync();
+// A deliberate choice of written communication opens the actual text-input mode.
+if(new URLSearchParams(location.search).get('input')==='text'&&location.pathname.endsWith('fay-explore-v20.html')){var textMode=document.querySelector('[data-mode="text"]');if(textMode)textMode.click()}
+})();
+</script>
+</body><script id="fay-demo-stats">(function(){if(!/^https?:$/.test(location.protocol)||new URLSearchParams(location.search).get('demo')!=='1')return;function send(event,item){fetch('api.php?action=demo',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({event,item,language:document.documentElement.lang==='en'?'en':'ar',synthetic:true})}).catch(()=>{})}send('page_open','report');document.addEventListener('click',function(e){var b=e.target.closest('button,a');if(!b)return;var m={size:'larger_text',textBtn:'larger_text',contrast:'contrast',contrastBtn:'contrast',motion:'reduced_motion',motionBtn:'reduced_motion',cc:'captions',captionBtn:'captions'};var k=m[b.id];if(!k&&b.closest('#accessPanel')){var t=b.textContent;if(/عرض النصوص الصوتية|Show audio text/.test(t))k='captions';if(/التواصل بالكتابة|Communicate by typing/.test(t))k='writing'}if(k)send('access',k)})})();</script></html>
